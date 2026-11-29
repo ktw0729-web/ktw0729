@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 09:20 KST",
+ "updated": "2026-11-29 10:20 KST",
  "cats": {
   "속보": [
    {
@@ -7,6 +7,12 @@
     "src": "문화일보",
     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BaC13ZVFXQTBZZGZNSUcyU0JwOV85eUt6d0tHdVh4SS00N3YyWnplb3RPSHJ1bGRmR2FsalhxM1NrRG0wWGkyRjZySm5fWVBR?oc=5",
     "pub": "2026-11-28T22:14:38+00:00"
+   },
+   {
+    "h": "[속보] 2037년부터 정년 65세 가나",
+    "src": "한경매거진",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JRlFrUEVnRnNDaV9SdVIzOE1TM3g5QTAtZENwMUZ5U0JfOEdyX0d3RXF6VHpGUGMyQmx2YkhKTE5iYzFObGF6aGdqWTlIM3FnUUI3ejJIVVhldTFZc0xtQ2lUQmswVHJrYkhlSA?oc=5",
+    "pub": "2026-11-29T00:29:00+00:00"
    },
    {
     "h": "[속보] 美 LA 인근 5.0 강진 발생",
@@ -33,6 +39,12 @@
     "pub": "2026-11-28T22:53:37+00:00"
    },
    {
+    "h": "[속보] 인천 옹진군 영흥면 산불 주불 5시간 31분 만에 진화",
+    "src": "국제뉴스",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVcFZBMUNKeUJSd3JaeGhJSGxybVVJUjJDNmFDVnVZR0xTc3VRZVVGaGhKYkh0WHBtNGJQTXBsWjhDQ0NiSXNzd0F0aVpMdlZ2MzdpWkUtcEpieGNhZ1RqZ1U1bVpNYWlVTUlJVkl3?oc=5",
+    "pub": "2026-11-29T00:22:38+00:00"
+   },
+   {
     "h": "[속보3] 오전11시 41분, LA 맨해튼비치 해상 규모 4.6 강한 여진…두 시간 넘게 지진 잇따라",
     "src": "라디오코리아",
     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nWk5BTWxCQ3BHMkxsZGF0NnJNSnUxcmNvOVgtRXF5c1FTWFo1MWN2OGxlQ3FiQm8wakwtWnpDNWZzWmxQdTBBRHJwNkY1dGlSLUpVNkFZV1V6SmY4U1RyYmxhZXY?oc=5",
@@ -45,22 +57,10 @@
     "pub": "2026-11-28T22:15:56+00:00"
    },
    {
-    "h": "레이크우드 한인당구장앞 총격 중태 남성 결국 사망 &gt; 시애틀 뉴스/핫이슈",
-    "src": "SeattleN",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5oY0pFSjZLbHpweHR3NGZ4OGoyUjRuRnpXYVM4YlNYQmhjNlFBb1A3R1FGVWtvbXdOZTV0VHU1NW1YeVZLWWtmN05zTjNnTFcwcVBtZW1nZ0pLSHg2VkhjRmZtSjhXNGROUmRoQnpRVzQ?oc=5",
-    "pub": "2026-11-28T18:49:26+00:00"
-   },
-   {
     "h": "[속보] 다저스 또 뺏겼다…‘불펜 핵심’ 베시아, 메츠와 3년 3900만 달러 합의…스쿠발 이어 뉴욕의 거침없는 돈잔치",
     "src": "MHN스포츠",
     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5LczhWcXUwU3dUdnd1T0dXdXRfY0Y4bks2cmpnTEh1UXVzU1BGa1ZzTl9VY3BFdUVsTEszNDZnQ3lBVzRlWVBuelE3OUk0bmx3YkJCNzRCcm9GVGpBSXFhZklyQQ?oc=5",
     "pub": "2026-11-28T23:51:58+00:00"
-   },
-   {
-    "h": "[단독] 어린이 화상영어 나오나우 해킹…해커, 수업 예약 무단 취소하고 잔여 수업 횟수도 변경",
-    "src": "데일리시큐",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUVFNBV01NV0t6OTBxZ05zeHQyV3pkMXp1dDlGMXBELVhlOXpLNmVlbTU4TC1Tc2QteUJLMldmbVA4ZEVJZ3dMTU5KR0ZHbFdGSG1FSmpDalFfU1MwVmZET05wX1BqclR6WV9UXw?oc=5",
-    "pub": "2026-11-28T20:26:14+00:00"
    }
   ],
   "종합": [
@@ -71,16 +71,28 @@
     "pub": "2026-11-29T00:13:00+00:00"
    },
    {
-    "h": "강금실 “中특별고문, 박근혜 정부 당시 친선 무보수 명예직”…‘친중’ 공세에 첫 반박",
-    "src": "동아일보",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBUTTdEUGMtYmJHVEw4ajY0S3RzQWNJQ19qSXk4VXZFcHhhRkpnSnVfYmhOR3JNRHFxNm1wZ3pDbHV4WTFodFZtRjN1VzVNU05CelZLajVuQUIzVGJqQjVpS2g1d2t4UDZlSzA5aHkyZS1jYjZVQmhz0gFmQVVfeXFMT1g1Z3M5VW1adGRjenFlLUxnWnZraXRsbU5lem1FT3ZvcHZIMTJRRWVnTmRPWmVvd256V1hXWUp5RU9XVFAwUElqUkdtLXFDRnpjRkUyTzluOWxJTy0xV0NyeGNsVlVB?oc=5",
-    "pub": "2026-11-28T10:00:00+00:00"
-   },
-   {
     "h": "스페인 총선 돌입…보수·극우 연합에 정권 교체 유력",
     "src": "연합뉴스TV",
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YMVd1Q2xsUl83Nk5nMHZvS3JBYXlEdGs1SE1SR0pEVzBsX1JFT3ZYNThuRGtTajdxX0pxa2JxdXF4SWRYc25zNGtETlFmQmg4QVljZ0MxSnlJWHpkQk9GOFd1T3BJcE0?oc=5",
     "pub": "2026-11-28T23:58:00+00:00"
+   },
+   {
+    "h": "하루 새 10도 ‘뚝’ 최저기온 영하권…감기 조심하세요~",
+    "src": "한겨레",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9FTGVtYmNwYnhfS0Y0MW5LZUczdnZ5eXhYWDNJVWpBY1FFM3NjRDlCbDBKN0owVnFGZjVkay1MQklXYWYzRUxScVRKRS1XcTZYcDN3cnRfMkF0NVdpOW42cHVvWUNCUHZXNGJ6YlNVVEhJZw?oc=5",
+    "pub": "2026-11-29T00:12:00+00:00"
+   },
+   {
+    "h": "경찰, ‘전 연인 협박·스토킹’ 남경필 전 경기지사 아들 구속영장 신청",
+    "src": "경향신문",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ERm9ZVUdKUEc5bjJlSy05OExxOENGRFg1dXUyWDhRdHVjUWU1YnhMNUxQbnNYNm1Lb1pRdjgxcXJRc2pmVnBKSC1RZ3R5YVBZNlNlWnM5a3VwQdIBX0FVX3lxTE5HY0Jtd1ZQSDB6amNlN2JDOFdJdG9SWDU5R1E2NkhoNllESFNZcTN5enNEaVAxZkRxdGd3cjVtV0VwN0h3SUJ0Q1pxbWhYdFBnbDFPUVkxTzItSmRsN0tz?oc=5",
+    "pub": "2026-11-28T10:31:00+00:00"
+   },
+   {
+    "h": "“다음 내 차례?” 폭풍전야 사법부…사법파동 조짐도",
+    "src": "에너지경제신문",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1UY2V5VGhaUkdESS1ydHc0TDlLMElWUXZMUFV2VzhnT1VZVkVOOEQ0RzlIeE5mNXJWd2IteWk5bUZFdnhZY0JwY2xIdkFRQzQ4WWphREQ3a3dXbzFONXJVdlUtcw?oc=5",
+    "pub": "2026-11-28T20:00:00+00:00"
    },
    {
     "h": "최민희 당원권 2년 정지… 김민석 ‘신천지’ 경징계 땐 전면전 불가피",
@@ -89,28 +101,10 @@
     "pub": "2026-11-27T15:47:09+00:00"
    },
    {
-    "h": "국민의힘 “민주당 조희대 탄핵안 발의 시, 국회 일정 전면 보이콧도 검토”",
-    "src": "KBS 뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOdko4VHNqVkNUSDFOeWRIajZrVl8wQjhlOUxtbnV1dlRUemc1V0huaUEzZDlId2lqaHhOMzE2QTJKX3U4WDFSczBucmJ2U0xUUnVpdHhZa2d4RG8?oc=5",
-    "pub": "2026-11-28T04:12:00+00:00"
-   },
-   {
-    "h": "마약 투약 이어 스토킹·협박의혹까지...남경필 장남 또 구속기로",
-    "src": "YTN",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBqUTNEUFZmRWNUSklIYnVpRTBvRG01ZHRyRDJ5YWszUUpZRGRzM3ZGMV9CZE9WTmdzdUpad192SUtRaVN0eHJ0eGFUcVpxTkRPUlM5N1VuRTd2Z1FNTmc?oc=5",
-    "pub": "2026-11-28T16:04:00+00:00"
-   },
-   {
-    "h": "경북 경주 양남면서 산불…대응 1단계 발령",
-    "src": "연합뉴스TV",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Vakk5LTJIN1JkVkU3YUpFczVvZDBnUko5ZVVUc25GRk0tUV8ybjdFN242RUZGSi10UXNJNEhWWEVsU0VTTEljMjEtSmlZbXlJQkZyeFg1NXVPSWM2cW1hVl9ReDRFNzA?oc=5",
-    "pub": "2026-11-28T19:28:00+00:00"
-   },
-   {
-    "h": "[오늘 날씨] 대구·경북 맑고 &#x27;아침 영하권&#x27;...곳곳 비·눈",
-    "src": "경북신문",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ETUx5SmhFTG4zbmU4Q1VqR05SNFRCNzk4eHk3MExXbmdtMXlkcmVfdksxWV9jdHgzdlJVSml5LWI0MUFmbFJfdzBNZ256N0UyVWQ5ZmpQNFU?oc=5",
-    "pub": "2026-11-28T22:32:00+00:00"
+    "h": "강금실 “중국 특별고문, 박근혜 정부 때 무보수 명예직”…‘친중’ 논란 반박",
+    "src": "한겨레",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLWDZpZkl5UFhuWGROaWU1eDlqWnoySkU4cWxMZDJqVFNyOEFZX1ZFc0RXbWNMc001cE5EZzVQWERDWmtTRzgzWWFEUVdlV3doM1JmR2hxSFhLcW1nOENOeXFZX3lOamhjRGtZ?oc=5",
+    "pub": "2026-11-28T12:50:00+00:00"
    },
    {
     "h": "제주, 기온 낮고 곳에 따라 강한 바람",
@@ -123,9 +117,21 @@
     "src": "YTN",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBFd0RjbUFmNVZySnRidUhYb29fanlOaTluX1RWaVYwLVNJRnlZVlNyM2RFRkZZWUNQOFctak1nMHczakZJX3RKVkEwWXU4MWoxRVo2Zzhub2Q1ZlkxTFE?oc=5",
     "pub": "2026-11-28T21:16:00+00:00"
+   },
+   {
+    "h": "&#x27;2037년 65세 정년&#x27; 입법 초읽기…청년고용·양극화 해소 과제",
+    "src": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50clUyZmE0RTVwbnpKNF8zbVlZTzJfMGNwTWQ4a1dTcGxiQ2xqdDR3cjNKRVpQemU4NFBRc2hRYm9KbnlTVGFtM0tQWmdZZWpJMVJiVWEyenQ5QVXSAWBBVV95cUxOTGwxZEN5blN5ckYtVDBkekl5b25KMFRPeDJmMzIteDIySTgwRjNnakUwc3lmQ1prZ2FPQVVMX0tQVk1qbGFramlIWjBDNkZ1cFVUUmxXTW1iZmtFOGU3V3M?oc=5",
+    "pub": "2026-11-28T21:02:00+00:00"
    }
   ],
   "경제": [
+   {
+    "h": "경제 상황 나쁘다 67.8% … 30대서는 부정 77.9%",
+    "src": "뉴데일리",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1HYXJHcmhQV2RKSTZIYkVkQTZCblM5TDBMemlITjhQZGl2X1JRT0JIV3QzU2pBNFZJV3ZkMTlYZlpIZS1ZdGNmZVVrVGpCSHpMUUVleThIMFdQRDM5MkFtMjF3M3VpNjNnYWo5RUhXV0NCOUk0ZHdHSk00RdIBgAFBVV95cUxPTWpKRFJnYmF1LWZtOG10WVM3VUJMUGo3LUtPcjFoekVPV3hVT0I5YnpsR2NFUjVPalJsS1ZQTVF6M044VlBDVnJLNzVNZDhyaUlqd1RMQjM1TmxjUFBQbDRVemdlMEdHMUxSRF90bWtEY1dnVEt1dlp1VkR5NmZSTg?oc=5",
+    "pub": "2026-11-27T06:32:00+00:00"
+   },
    {
     "h": "李 &quot;올해 경제지표 역사적 이정표 세워‥&#x27;7대 시드&#x27; 속도 내야&quot;",
     "src": "MBC 뉴스",
@@ -141,7 +147,7 @@
    {
     "h": "“노후 준비는 40부터”…가장 확실한 전략은? [경제한방]",
     "src": "KBS 뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LOThCaE90YzNxLXcyVnI4RjZrODgwU0NMTTRteXdybS1GQlpNSXRoQzE0SmpwN05lanRIM25qVi1MVVNNbE1JbkR4akF2c3gxQnp6SU40Q2lDaXU4MGFLd2dVbFVHZw?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KdVh1aXJXZTRtRC1wemc1eXhkY2hWaVNNbXVoclhqeU0xN0ktdGtVZm05cENuYXJHNzFBdlE0bm5ka09YcGhYQTlMWk5lY2xCMGp3NFpvbzZNeTA?oc=5",
     "pub": "2026-11-29T00:02:00+00:00"
    },
    {
@@ -155,12 +161,6 @@
     "src": "조선일보",
     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNHhXNVlQSEszMGl6Mm1hN2ZsYkhici1WV0FBdzNWV21abzBDWDU1aXJFUnFqZ2xMVVF4b2J2NG0yaHo4RTJNMkxxUzJCMXU1NFNNQ1Z4OGY5aUdWNktqbGZrU3pTa0QzMWZKQ1Q4ZXlmcldUbGxjZERfeGZ5ZnVDOHF3c1M?oc=5",
     "pub": "2026-11-27T15:30:00+00:00"
-   },
-   {
-    "h": "(설명) 한국경제(온라인),&quot;&quot;연속 야간근무 3일로 제한&quot;...새벽배송 빗장 거나&quot; 기사 등 관련",
-    "src": "대한민국 정책브리핑",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xSmFGeV9oREg5XzRNc0lWYklsMXlsdHM1alJxVml4N051V1FHNzlnelBVVWZJcXlYUUR0Vzk4Ml91NXZFQnpJblZyVXBQTlFnSUZqcktQWTM4SDJJTldTMjh0TjJTdUJvRWpMMmV3NA?oc=5",
-    "pub": "2026-11-27T22:22:52+00:00"
    },
    {
     "h": "추락하는 루피아화 인도네시아 경제 폭망한 이유",
@@ -201,12 +201,6 @@
     "pub": "2026-11-27T02:59:15+00:00"
    },
    {
-    "h": "송광헌 피씨엔 대표, 행안부 장관상 수상 ··· AI 기술 혁신으로 IT 발전 기여",
-    "src": "데이터넷",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IRGdpSWE1OEJrc0pWb0FEMm52MHF3bGJqOWo1TzQ3RWhiNlYzT0p4b2o2eUVTN21SXzJqck1ZWkZjN0FRMjB5dXdaeDN5U0pVQ0Y0dUVHZy1Odmc1OGpmQS12ZUNvQXZaUHF5Vw?oc=5",
-    "pub": "2026-11-25T05:52:26+00:00"
-   },
-   {
     "h": "과학기술정보통신부, 제5회 K-디지털 그랜드 챔피언십 개최… 대한민국 대표 인공지능 창업 초기 기업 발굴·육성",
     "src": "한경일보",
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xN1lET2I0bHhROWRkVU9tYzAtN2xOc0I3dlIwUFU2bnk4ZVpvRTY2dTN6ZnM0bzg2bXhYeFZlQURsa2RPMVAzWTFra1pzSzlPc3JZNm1CYlJnOVFwb2RiZVN1TS1ia1k?oc=5",
@@ -219,22 +213,16 @@
     "pub": "2026-11-27T00:28:29+00:00"
    },
    {
-    "h": "KT, 정부혁신박람회서 공공기관 AX 기술 선봬",
-    "src": "뉴스락",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1odUw4M0lsZTk3eXRVOVJidmlfay1ubnM4VEFrVk1iVzN2ZnRiTUlGZVFVbWhGTkk2M0NWeEZ0QnBOZFdSbmNvNUhFNEd0TWpaZVRmOVJTZGxkczMzMVlJREJVRTNOeUZpWUJmZQ?oc=5",
-    "pub": "2026-11-25T06:18:13+00:00"
-   },
-   {
     "h": "팀쿠키, 한국PR대상 IT/기술 부문 우수상 수상",
     "src": "동아일보",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hdEdtVzd1Vkc5OFRVMTJQRExBazdYMGNycC1KeDZMU1hhcGxwYVF1c0lCR1JuTFY0UUQydmhmSEdlaWUxcFRfSmk3cjVyc1JWdTk4TzVkNjE0d3pNRERTbDNYS2tNMlQteDJXNnlkZDdwTE9jLWfSAWZBVV95cUxPTVdZTFloQU5Ka3lBeFl1SWFlQjdaWGNkZmw4SWRYZFdaamtQWWQ2ZktHeTlFNGRwUHM2cWJCc2NNazE0X2h1dkR3eENJUXdNNUxHUzdsY0FxRzJDZERYMGF5cnBGTVE?oc=5",
     "pub": "2026-11-17T08:00:00+00:00"
    },
    {
-    "h": "신세계아이앤씨, AI 기술 혁신 성과 인정…과기정통부 장관상 수상",
-    "src": "지디넷코리아",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83WEJFSXNvamhra3pGRkdHblc0MkgwcjVkVGNkQk5YV1VPZVlIMlIzQmFwNjdnYURwcWZGbThSRjV0SXV5UUpDVW15UXlNNzROZzV4dlJn?oc=5",
-    "pub": "2026-11-26T05:09:38+00:00"
+    "h": "“5G보다 데이터 업로드 용량 최대 4.9배”…KT·LG전자, 6G 핵심 기술 검증",
+    "src": "더퍼블릭",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBBczFrV2dnNW1VdU9ROWYtS0MzNE5pRjNEYmtPYzBoZHB1aGEyN2w5SkRsblg2LUpjVTlpc01Ea3NUUEtUTTNKV3BVRm11SWdXMHFHVDIxdmxqUXEtc2NRUUx2UWxsb3ZEelZR0gFvQVVfeXFMT2tROUw3WkFkWHNRUWRFTWIwYWhZU0FSZzJJS3FUWHUtTGxhZHlVMmJHdXNscjZLR0tCVGFXdVh6ODJUcGFSMktzeHd5aVoyZ0ZObWhINHdBUFV3YS1GdzBLMElIUTJEQzMxU1JIdG5N?oc=5",
+    "pub": "2026-11-25T12:17:29+00:00"
    },
    {
     "h": "AI 교육부터 생태계 복원까지…IT 기술로 사회문제 푼다",
@@ -247,6 +235,18 @@
     "src": "굿모닝베트남미디어",
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45bHc1ZGctZkIySnNhTWdwbzAtT3RNLWd0VEp6M1V5TER3VkdlZ084ZnBaVWVsY05qWnNsUkE2RWdRU0lYRGJ4b3FyQ1JXb3ZELU8tejczOXBfNTNTYWFlOFRaQ0N5REoxRy1qcHUxRWw?oc=5",
     "pub": "2026-09-04T07:00:00+00:00"
+   },
+   {
+    "h": "개발원, &#x27;IT기술 활용 공공서비스 촉진&#x27; 주관기관 공모",
+    "src": "지디넷코리아",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93SG40emNTa1RtdGFMa1J1MUp0Zm5pUzBDMXBLeldPaF8tQ2V3bGtFZTl4MG1aSWNKZkxSVm1ZeWhRM0JjQUNEWTlFTHBpNEJ6bzdDdzZR?oc=5",
+    "pub": "2026-10-29T07:00:00+00:00"
+   },
+   {
+    "h": "중국 IT 기술의 최선봉 ‘선전’ 기행… 전세계 사람과 돈이 몰려든다",
+    "src": "동아일보",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uVmVIOThpM2s2MVRkT2NPZFF3RjJrQ0NnaDJMZEhvLXl3T0ZqZll5bjdUeGdYZ3lmcS0wazl4UGVDcVBmMkE4eXQyZFUtUHVDSE5saVNoRkhGMjFlbFpzbzM4QTg3SnpKV2loVmVKVnlIWG1SYlHSAWZBVV95cUxPczU5Y0VjV1VaRVhLNXd0WTVaaTlreW5xaVgxblFZeUtaSTVjTGVfYTJqMXlmeEtjdmZIUmN3RTJCdEpLT094bmRreTRpQ1RGenhWaU9SZVg4Z0dXS29FWnRhR3NITnc?oc=5",
+    "pub": "2026-06-15T07:00:00+00:00"
    }
   ],
   "스포츠": [
@@ -255,6 +255,12 @@
     "src": "머니투데이",
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rY3ZZMnZyRS1uaTZ5OGJNVlRaU2U1dFhhTmdtT01fLVV3eTVQM01QVV85Qk9IVGR5VUpINXBCQVlvMmhGcEtnYjNya0VMeDFVdUZ6d0U4MEk4cTJvYjl0cU5QS1QySEtZY0HSAW9BVV95cUxOWWJDanBtYUtGY1ZORkFyV21vT0JUSng0Y0ttamhqdGJsVnp6RW9DdURhQ0Z1cHg4MnpzV3lfcUljWEt6M1dTM2RjeW5fNGp0MlZSbWlEdS1vUXdZSkx4LVFDdzUyUnhtOTZYYlUxdjA?oc=5",
     "pub": "2026-11-28T23:57:00+00:00"
+   },
+   {
+    "h": "&#x27;31위 주제에&#x27; U-17 월드컵 32강 길목에서 성사된 한-일전...가까스로 통과한 일본은 &quot;대진운 좋았다&quot;, &quot;스페인 피했다&quot; 오히려 환호",
+    "src": "조선일보",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM3A3YTFYbHJFNTVLd1FqaWRwcW8xWTBvMThSblBwMlJvYkplS0xLWlNfR3VsRC1NMXpLSzZEdnhwVVZHUWlnbGRYbjU1bi1sTHlqbFR1Q1RsM2w0WVl1ZlloMS1yZ2NqY0lKNjlHejNUOURyc2ZIT0NBZTNMcXNLak1iTQ?oc=5",
+    "pub": "2026-11-29T01:07:46+00:00"
    },
    {
     "h": "[컬처인사이드] 연예가 핫클립 - 두뇌 서바이벌과 스포츠를 통한 도전",
@@ -287,28 +293,22 @@
     "pub": "2026-11-28T03:19:20+00:00"
    },
    {
-    "h": "[사진]우승 헹가래 받는 GS스포츠 여은주 대표이사",
-    "src": "조선일보",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNm9UemxVWXh6Z1lGQUZfZUlHYWZSUDhUZUdwTW9JM0Jmc1FlOWotVVBvUnNIN3VHVTlMV2c4OGg1dWthM2RGbXQ2eUdYd2hIbnNQazZGVFAxcWNoRnp5WWV3b3FUSnJsSUVodnRJcl8yOGJyS0dER0dIMU1raUlydGtkbEFqNTha?oc=5",
-    "pub": "2026-11-28T08:45:00+00:00"
-   },
-   {
     "h": "[첼시 노팅엄] 멀티골 터트린 깁스-화이트",
     "src": "국제뉴스",
     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE40Z0NaMUhEanZzLXY3ME55b0ozZ2lRTHp4TzJJQ3ZkVF9zclhBWm43RWNnbzhuSzNscWxHNG5SMHJpUGFZOW5CMVNXWnROTjFQZDE0b2ZQZmFvcjVkUjhUYUZrS2J4UTl2VmZDUXhn?oc=5",
     "pub": "2026-11-28T23:16:17+00:00"
    },
    {
-    "h": "광주 ‘클라우드’·여수 ‘샤벨’, 젠지서 한솥밥…지역 e스포츠 눈길",
-    "src": "진일보 | 전남일보",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9OaHduV0FLMWNTWU81OEpyRWVpVWlqQmhrMFA4bVNkZmxMaWw0U25nbU1EQUtkZ0tUclctLWxaUk51bEpyN0lNenBrdm52eUtGdUFLVFNFX1U3Umh2dkhOT2dYMEdjYk02WmF6R3dFdw?oc=5",
-    "pub": "2026-11-28T07:19:50+00:00"
-   },
-   {
     "h": "이상일 시장의 ‘스포츠 도시’ 승부수 통했다…용인FC, 첫해부터 흥행 대박",
     "src": "아시아경제",
     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YekVnQVdhb2MwdHhhTVNBbnBXTE0ydFl1V2FfY1IzdUZlSDU4M1VxeWM5bUVJY2dOT2t5Y3RFVVVVczAyM0xPbkxVMHlFc3BUOV9IZDg2Ui0xUmlDQXBHQg?oc=5",
     "pub": "2026-11-28T12:47:10+00:00"
+   },
+   {
+    "h": "아디다스코리아, 한국대학스포츠협의회와 발달장애 청소년 위한 ONE TEAM 스페셜 챌린지 개최",
+    "src": "아주경제",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTc3FvQmZNZ1JBOS1ybUJKVTZfdWMwamNueW01M3d1LTZFLXg4MGo0ZmJTVDJKTXNFSlNZc0hkTXNsUzFwS3ZaWjY4YkdUd3BtMmh5WnByblpQQdIBWEFVX3lxTE9zUGlUVUxVWVBZaWlNTXNMclRqN1B3WnR0ZG1Bdk9IZVNkS09RanlNd0VBNFozV2NnNE84b3BEeVo3TnctQ05wWjQ5bTdaaGozTFc2NlFJQWQ?oc=5",
+    "pub": "2026-11-29T00:59:46+00:00"
    }
   ]
  }
