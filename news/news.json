@@ -1,48 +1,12 @@
 {
- "updated": "2026-11-30 20:20 KST",
+ "updated": "2026-11-30 21:20 KST",
  "cats": {
   "속보": [
    {
-    "h": "[속보] 李대통령, 조작기소 특검에 ’與 추천’ 이임성 임명",
-    "src": "연합뉴스TV",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52SkRFS01NUHk2TDctMU1KN2RNNHJ3ZFlvTVhnRzQxc1VIZUZNSGpHY2MzQmZNT2hJQ0syajlaeGE5SUItMHFCcFFjNlhuNjcwLWJUX193ODhzV3AteWdsN1lLLTBvX2s?oc=5",
-    "pub": "2026-11-30T09:54:00+00:00"
-   },
-   {
-    "h": "[속보] 이 대통령, ‘조작 기소 특검’에 민주당 추천 이임성 변호사 임명",
+    "h": "[속보] 법관대표회의 “사법권 흔드는 부당 탄핵 반대…삼권분립 위협 우려”",
     "src": "KBS 뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KR1lpR0hDY3dyUHpCbmJRalRCVXUyVDA5bTNUbDZoV09IbG9xSGVhNjdXVXcwSWpTRm5FSUlVWWNINUMxeEZsNlJnTkVGQmJ5WFVBN3B1ZjBxbEU?oc=5",
-    "pub": "2026-11-30T09:51:00+00:00"
-   },
-   {
-    "h": "[속보] 전국법관대표회의 “재판 독립 흔드는 부당한 탄핵 시도 반대”",
-    "src": "법률신문",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5RTV9HUk5tTUc3UkhQYktMMWtNSFVocDN4MXc2d1NVRDdjcnlCZ1ByZExYbkEtM182Skl2MFJjVkY4a2pQanE4bDdhMlUxdVk0V0hTSUU1V0NRWDFZSkQzeUlfeVRNZWx1ZG45UlhB0gFyQVVfeXFMTTYzM2VxRFQ1eFdvRUxvcmVxdjRSLXlrMVQtb0VqVHFnY0VqeUtkbzBITnhpSWNSQkNYVllqQWgwdjZJS3RTN2J5eHRGSy1TcjI1LWVrZ29BYVZWV0lsMmQtWllLcVNxVGlYY3V3YzEyV2Nn?oc=5",
-    "pub": "2026-11-30T11:02:50+00:00"
-   },
-   {
-    "h": "[속보] 이 대통령, &#x27;조작기소 특검&#x27;에 여당 추천 이임성 임명",
-    "src": "MBC 뉴스",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9vLXZYWmNhQ3JjeVVBazRJR1ZNWDFrZTcwaXQzOEhBRFplN3dJYzR5c2JzUXhlSko5SnZqa1NoWTRJX0tlb0kzN3lzcDZMM1hUamhiZkhvYUowQU93dk5VLXFzeFAwQXR5ZDB6M2VldGNzSTcxd1BSa9IBeEFVX3lxTE4zVTdpRl9iRDcyRmFqV2lGMXNKT1hNYVBhd1FqNGZDUHMwemtLQ3JScm5tc1M3Y0hTVXZDa0hnbEF6TjN0czVQQVZJQjkwQjQwN09iQlVhc09oUlRjcURCLUVseGZENjg1OXlmQlpLaXRuNDZJQlVweg?oc=5",
-    "pub": "2026-11-30T09:53:34+00:00"
-   },
-   {
-    "h": "[속보] 법관대표들 “재판독립 흔드는 부당한 탄핵 등 정치적 시도 반대”",
-    "src": "중앙일보",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE85RExhZ1JPZC05R002ZEJTbkkwN0lla09Rd0Rabi1sY2JKZ1QtMkRmS0xlOEdPaXV4ekJFTUFJVDFqRl81Wkl0akk5YUhWTWxaV3g0Q3JR?oc=5",
-    "pub": "2026-11-30T10:39:01+00:00"
-   },
-   {
-    "h": "[속보] 전국법관대표회의 “탄핵제도, 삼권분립·법치주의 위협 도구 우려”",
-    "src": "강원일보",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53NGVuU2xWcXR1MTVjNEJuSm9jaTlWeUVuWi1OaE55cU9tZEpRZ2MxcXpfOVNlUXJqeWtWblkyYWxCOEMydTVfSEpKa3NreHNZU2xxazBBSW9XbDA?oc=5",
-    "pub": "2026-11-30T10:47:43+00:00"
-   },
-   {
-    "h": "[속보] 공소청, &#x27;AI 커닝&#x27; 세무사 수석 구속영장 청구",
-    "src": "연합뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ONGU4a1k1T3EwSWpOMmhUbzgxeGdMdDlZOUpleDVnWXpPV2lIVTBwUjFOeEVFNnpHRnoxQi1UNGJ1SmlUZFM3ZmNLRDdUTHcxaGJycENhNUdIYzTSAWBBVV95cUxOS0pKNUlpdjMySTVucGMwdEhTVGR2YnJ5c3AtR0dtQUR3eVNtN0RTTzZjN1hpdFJYT0I3a2FMMHhXcWRFRHBMWjVYZHFmNmZoYS1CazFaWXpsczZ0QUhQTEQ?oc=5",
-    "pub": "2026-11-30T08:56:02+00:00"
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QT2VaNjRTUldXSlNDdk8xZ3ZHaFRYREFsYnlDdm8zQ1VxYk9ESGxGZFdXd2tzZkxvbnMtcy1WYTJRQXZzbE9pRWZoMll0WElGVUFjSTRCY2tVTW8?oc=5",
+    "pub": "2026-11-30T10:51:00+00:00"
    },
    {
     "h": "[속보]이 대통령, 조작기소 특별검사에 이임성 임명",
@@ -51,24 +15,60 @@
     "pub": "2026-11-30T09:59:00+00:00"
    },
    {
-    "h": "[속보] 법관대표회의 &quot;탄핵제도, 삼권분립·법치주의 위협 도구 깊이 우려&quot;",
-    "src": "조선일보",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZjFnbnM0blEtUXBKeVhrRHAtT2E2cl91NFlPNzhwZTl6eTRRR0kxY3Y1dTVvZThXRktFdXowb0Ftd250aXl5TnNoVnJidEl6WFRiQTQzSmpSN1RwcUFYQlBsYnBuZVI5X29KSEJDZ29pR2twZGxjakc4WTN3NU1qRGdCWExaTTg?oc=5",
-    "pub": "2026-11-30T10:48:00+00:00"
+    "h": "[속보] 李대통령, 조작기소 특검에 ’與 추천’ 이임성 임명",
+    "src": "연합뉴스TV",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52SkRFS01NUHk2TDctMU1KN2RNNHJ3ZFlvTVhnRzQxc1VIZUZNSGpHY2MzQmZNT2hJQ0syajlaeGE5SUItMHFCcFFjNlhuNjcwLWJUX193ODhzV3AteWdsN1lLLTBvX2s?oc=5",
+    "pub": "2026-11-30T09:54:00+00:00"
    },
    {
-    "h": "[속보]이 대통령, 조작기소 특검에 ‘與 추천’ 이임성 임명",
-    "src": "문화일보",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qc3daNUVWdmExbTg5QXFCNko4REhHTy11YU9KR3N3R0JuLW9BeWNJcUgwQ0pXeWhNMkFtNzVlTFJMWGN4akhXSy1SN0VHamty?oc=5",
-    "pub": "2026-11-30T10:50:54+00:00"
+    "h": "[속보] 법관대표회의 “재판독립 흔드는 탄핵 등 정치적 시도 반대”",
+    "src": "한겨레",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Yb2lQMkwxRlVHdXNMV0JENjVVa3EyYnQxaGdiOGQ3bHM0QjE3QWFLcVlob29NZkdTLUxDVmhtZ05vTFBkMGRIc2kyQlFEYjFaYTU0UFJPMVNwRmhXRFowOGpTQW5BMmlmSW1UMVVrc01sQQ?oc=5",
+    "pub": "2026-11-30T10:53:00+00:00"
+   },
+   {
+    "h": "[속보] 법관대표들 “재판독립 흔드는 부당한 탄핵 등 정치적 시도 반대”",
+    "src": "중앙일보",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE85RExhZ1JPZC05R002ZEJTbkkwN0lla09Rd0Rabi1sY2JKZ1QtMkRmS0xlOEdPaXV4ekJFTUFJVDFqRl81Wkl0akk5YUhWTWxaV3g0Q3JR?oc=5",
+    "pub": "2026-11-30T10:39:01+00:00"
+   },
+   {
+    "h": "[속보] 전국법관대표회의 “재판 독립 흔드는 부당한 탄핵 시도 반대”",
+    "src": "법률신문",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5RTV9HUk5tTUc3UkhQYktMMWtNSFVocDN4MXc2d1NVRDdjcnlCZ1ByZExYbkEtM182Skl2MFJjVkY4a2pQanE4bDdhMlUxdVk0V0hTSUU1V0NRWDFZSkQzeUlfeVRNZWx1ZG45UlhB0gFyQVVfeXFMTTYzM2VxRFQ1eFdvRUxvcmVxdjRSLXlrMVQtb0VqVHFnY0VqeUtkbzBITnhpSWNSQkNYVllqQWgwdjZJS3RTN2J5eHRGSy1TcjI1LWVrZ29BYVZWV0lsMmQtWllLcVNxVGlYY3V3YzEyV2Nn?oc=5",
+    "pub": "2026-11-30T11:02:50+00:00"
+   },
+   {
+    "h": "[속보] 전국법관대표회의 &quot;법관 탄핵 등 정치적 시도 반대&quot;",
+    "src": "YTN",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OTXdzQ1BrZkJScl8wNU5wVzlXZnRFMjFyenJKeVNRa05rTHFaRFZPX0pjYWwwdUItX0g5anhWQV9WbGJuQnlXbW04eXp4czBLVzBOSGJPSGdDazVLZWNvalJ1SURSa3A3SHJfUEdGYw?oc=5",
+    "pub": "2026-11-30T10:54:00+00:00"
+   },
+   {
+    "h": "[속보] 전국법관대표회의 “탄핵제도, 삼권분립·법치주의 위협 도구 우려”",
+    "src": "강원일보",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53NGVuU2xWcXR1MTVjNEJuSm9jaTlWeUVuWi1OaE55cU9tZEpRZ2MxcXpfOVNlUXJqeWtWblkyYWxCOEMydTVfSEpKa3NreHNZU2xxazBBSW9XbDA?oc=5",
+    "pub": "2026-11-30T10:47:43+00:00"
+   },
+   {
+    "h": "[속보]법관대표회의 &quot;조희대 탄핵 추진 반대…재판 독립 훼손 우려&quot;",
+    "src": "KBC광주방송",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10alRfelQyNi00bGE1MlFVYjBXTE9PR2hOal9NWWVwTWxVSFNnd2FfWnIxZVpaVklXa0V4ejY4WU0zUkNBV1ZpTFR6VFV0Z1dUcVhhaDU3X2NsQW1MUzZLSw?oc=5",
+    "pub": "2026-11-30T11:20:41+00:00"
+   },
+   {
+    "h": "[속보] 법관대표들 “재판독립 흔드는 부당한 탄핵 등 정치적 시도 반대”",
+    "src": "동아일보",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ieHRTa1pqdDlUalhuSXdJQUxIaTA2a0ZteFVMcEZyUDFCOWxmeWN4V2I5UHZtbXN1QW1qeUFrR1hNcGRGQ1NqaW5PVTJteXB4cS1HaC1sNkFXNFo1WmE0T2lUeWh5NHRoX0N6N3ctWFFfazctbE1n?oc=5",
+    "pub": "2026-11-30T11:03:02+00:00"
    }
   ],
   "종합": [
    {
-    "h": "‘조희대 탄핵 5당 연대’ 공식화…“사법정의 바로 세우고자 뜻 모아”",
-    "src": "한겨레",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VYUJmeFFYaEpBTkZjZkQteWt1aTdtSV9uM1VvTVZlSk5pcDRuWXBfMHhHd3NBaElFbElJUXg2LUt2ZDItWlNPaTd0cjhQUlBfV2REb3ppcEVlRExIc3FYdjZwZHBObUpjUmgzLTd0b0pJdU1H?oc=5",
-    "pub": "2026-11-30T08:26:00+00:00"
+    "h": "법관대표회의 &quot;재판독립 뿌리째 흔드는 부당한 정치적 탄핵 반대&quot;",
+    "src": "조선일보",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZjFnbnM0blEtUXBKeVhrRHAtT2E2cl91NFlPNzhwZTl6eTRRR0kxY3Y1dTVvZThXRktFdXowb0Ftd250aXl5TnNoVnJidEl6WFRiQTQzSmpSN1RwcUFYQlBsYnBuZVI5X29KSEJDZ29pR2twZGxjakc4WTN3NU1qRGdCWExaTTg?oc=5",
+    "pub": "2026-11-30T11:31:00+00:00"
    },
    {
     "h": "[속보]‘헌법재판관 미임명’ 한덕수, 1심 징역 3년…법원 “윤석열 임기 중단 막으려 의무 불이행”",
@@ -77,40 +77,40 @@
     "pub": "2026-11-30T06:21:00+00:00"
    },
    {
-    "h": "李대통령, 조작기소 특검에 與추천 이임성 임명",
-    "src": "조선일보",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeDY5QmRDYnhhLUdRUHRXckdXLWVTQTVubkstQmQtVGRYWVZsMjBGWUtYdERxdDlORmhsVDktNkhjSFZMMjkzZVlUWElVeTk4X3ZiSVgzSXNiaWsydFBtbnItd3l2YXJDelRZSkl6X05sLVV5bGI1aTBDQ2l2ZEF0OWRrN2ZTdnJmYXVzeU1jQ0E?oc=5",
-    "pub": "2026-11-30T10:25:00+00:00"
-   },
-   {
     "h": "흉기 들고 가슴보다 낮은 ‘중학교 담’ 넘었나…문 3개, 지킴이는 1명",
     "src": "한겨레",
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xNWxjSVNPal9EOVBhY2hJWmJzMUEyUnBzdFBsOF9BdEZKdmh2Mnk4dTBvWUNtTjdSRGhNci1Ccld3bWxxaWQ0YVYxRDZ0WGg4QlliZWctejJ1VlpvWmpOam5rOVZPdjRv?oc=5",
-    "pub": "2026-11-30T09:15:00+00:00"
+    "pub": "2026-11-30T11:18:00+00:00"
    },
    {
-    "h": "[사설]김정은 국빈 방중, 전략적 가치 키우는 북에 냉철하게 대응해야",
-    "src": "경향신문",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rWTlOeFlxdmlIam5WLWZwcm5kWE9BbTNsMWxHX0g1c1ZEYTI4YXNWWk9uS0FwUnVONmF4TXMwTF96R3Q2c01mV1NfNXlTQUlNYldvdUxKMXpaQdIBX0FVX3lxTFBycVRmelA2QVZMV1ZHWmw1TDd6TWZZQTZqTUR4MjEybXhwc2NqUjVUSlZHRnN0cExaWlVJNzZfbWE0MDMxelEwRU1qUzhXMV9FVUFPdnMtelNCMjBFd3hJ?oc=5",
-    "pub": "2026-11-30T09:10:00+00:00"
+    "h": "북, 미-중 경쟁 속 ‘중국편 서겠다’ 과시…경협 강화도 예고",
+    "src": "한겨레",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QTGVJTURwR3FQcFBhMmx5UTgxMnU5RFF5QlQ0T2pvMEVEdzJSNHdlWUhLNHBDZFBqek9JMThpQkVSNWN5S1FQblNaV3l3X0lJaUJDMDVIUmtFNElNUzBGaWRxbnhncjZnQjQxejc1bGVCclRt?oc=5",
+    "pub": "2026-11-30T11:31:00+00:00"
    },
    {
-    "h": "국힘 당권파 “복당·통합 주장하는 자가 바로 배신자”",
-    "src": "동아일보",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1LNXVoOGltOUw3YS0yWmE2QlhRbVMwdkdkSTdub2I5NnM2RTc1UjRBYzdDSVdsNUw5UHEtY09ic3VEeEgxa1JuZUxBVU5QbGNVNVRzTXlYTFBfSVJ2OFRQQlV6WkFTOFNvUDJKWGNKYjEwUjRyUGIw0gFmQVVfeXFMUEwzSldHTkxLSS10WG9DWV9qSWJ3TGk0TjZoV1hWa1JST094bi10Q0hYaldhakFaWkhaV0h6SXpuY2QxOGhaN0g0aVhvVzgteEdaVXpZdzk2YXVTc1VmTkZjVUNPV2tR?oc=5",
-    "pub": "2026-11-30T06:01:00+00:00"
+    "h": "[속보] 이 대통령, ‘조작기소 특검’에 민주당 추천 이임성 변호사 임명",
+    "src": "한겨레",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9iWDZ1NXlEb1BmdkJWRVJsMUpqbFF2ekJLNk9GZ05GbzlGREtBN3EwVm9RUktVR285OTZ0TExudGpwYW03OWpCRGhTazI4TVJBaWdwRmhyOWFwUm1ncDE4MzBnbkVsMnQ1Ql9V?oc=5",
+    "pub": "2026-11-30T11:27:00+00:00"
    },
    {
-    "h": "경기 김포 야산서 신원미상 유골 다수 발견‥&quot;인근 묘지서 유실 가능성&quot;",
-    "src": "MBC 뉴스",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3dWRMNFJueVFMRHExb1BLWGl0OU9MczJqZzJjWW1xcEczQzRmTURuVklrdEl2TC1pcGFOTV9KNUpoZWpwRTdnWmgzQkNCR0VZa2lSZjNoMFN6TVBfWm5hQlRlcE4zNHpGT1JsajRPbGZ3eG5ESEtB0gF3QVVfeXFMTjl0MmFYWjhtei1nU25NOUpSNlA4Z0h4cm0zQWNXM19oVGpmRWpXQzJwSzMydnFxMS1EMUM0UlZsSkM3VjBycW9ZcW56RVBJcUM2X2M3V253ODF5cl9qM2hNUUJySUlzMlRtUU9leTFwQkxUVDV6U0E?oc=5",
-    "pub": "2026-11-30T08:26:58+00:00"
+    "h": "‘골프 실력’ 공개한 이 대통령…“난 백돌이”",
+    "src": "한겨레",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tdnFXaElsZE50Y3I1Sy00TGVCaUJRUDhXZmZINHFWUDdvV3FGdjhNakVRQUVTZWhTVHFHc2syTmJKNTYwNkJjcjhCdjJnd0lwZUlwY3B4QV9wY1NxcV9DRWZEcmEwUGlud0VsMHdfcTd3ZHIt?oc=5",
+    "pub": "2026-11-30T02:46:00+00:00"
+   },
+   {
+    "h": "이 대통령 &quot;마약 제로 대한민국 위해 전 부처가 한몸처럼 대응해야&quot;",
+    "src": "대한민국 정책브리핑",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWTFfSVhoaGFPcFVaZGxLWW9SZjRaallyak5GbFFnTHozN2JKSTFZSFR3S29MTWI5b2hPSnlmTGNUWkxhOVJHSHdybGp6Vnc0bmNLaUU4T1NQY0FDa1lDOVQ0Ri1kbVQ4V2ItS3B5UU5fLVpwOXZRekJ6N3FsbHlDTWlnUDQ2LXctTlE?oc=5",
+    "pub": "2026-11-30T11:03:45+00:00"
    },
    {
     "h": "경찰, ‘정원오 출장 의혹’ 김재섭 의원 송치",
     "src": "조선일보",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZndRVkVYQVVvU2RaWk9RdWM0X0tHUVlTbU04Q2l3SUtxZ1l6UzJRTTROMUM1UHJvTlA5MmZ1Y1czZU90SkE2eU5qQUx2dTl5QlVXV3I5MFdBS2pib1o0d250WjFWQXJCRWRJMjRCR2FkVGFCMkdIY1VINnQ3R1lTZ3d1TmdZTnpmVjM3VmRvc2Q?oc=5",
-    "pub": "2026-11-30T05:39:00+00:00"
+    "pub": "2026-11-30T05:44:07+00:00"
    },
    {
     "h": "리트 만점자 고대 합격 수능 시험지는 폐기…세무사 ’가짜 수석’, 공소청 면담",
@@ -127,28 +127,16 @@
   ],
   "경제": [
    {
-    "h": "[제민포럼] 제주 경제의 내일, 소상공인의 내실에서 시작된다",
-    "src": "제민일보",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1VWXhMYnRja3Y5blJaanBFbkJFb01mWWZlVzNCNGlIamNvWVVjUC14b3NLQnh0TnpWa1A3RlRtWi1XTWxMaXFsR0RDcEhrdG1fcnpKQ1NKSEdjUXlTRlI0SndRTW9iSkE?oc=5",
-    "pub": "2026-11-30T11:13:02+00:00"
+    "h": "금융권, 10조7600억 증안펀드 자금 납입 결정…20조 확대도 검토",
+    "src": "헤럴드경제",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GR2paZUdWeDFMWlRJOHEtd3BJYUZwZGhDQjVjNFRIQk41cnFDUmlSMnViQ2hYRGI1THFKNXg1UkxDa1RqZmxTckVDbkFaOVcxeE1ZMXZR?oc=5",
+    "pub": "2026-11-29T10:44:57+00:00"
    },
    {
-    "h": "코스피 상승률 10분 새 4.8→6.2% … 이유 봤더니",
+    "h": "돈 펑펑 쓰던 &#x27;사우디 왕세자&#x27; 이럴 줄은…&#x27;쇼크&#x27; 덮쳤다",
     "src": "한국경제",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5meFpKV09sMW52ZmhDN1ZLWkRRU1pmSjEzak1rYjF5NFRyYl9FM0RDME52ZXBkZ29ZbDluS1VzZmJUREhtRG5fNUI5MHFoZW9LODUxdGdmMzlZZw?oc=5",
-    "pub": "2026-11-30T08:04:53+00:00"
-   },
-   {
-    "h": "[경제쏙] &quot;아파트값 갈수록 양극화&quot;‥부동산 통계 매주 발표, 어떤 효과?",
-    "src": "MBC 뉴스",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9VRlc5OURLMXBhcGhudXlfR2xMR1IwaXBmM3JNbDhGMVUwbVU2c3FQVENHS2JzUGRzNVhnbjM3MjVDRDhvdU9SV2dwQ1l0X2VuU0VITHg4dXNNaGNVSW9sLTRJa2pUMUhwbmZ3bkFqZGJiVW5kUDB6SNIBeEFVX3lxTE1VYUtyck9XRzk0cHpYbkN3YkJMa3phZWk3MXJBTXBhVzJYa0JDU3lGcUk1VHBMS1gwSTZSQVAwbjBlR3ZrUE1uVnJHSjJ1cFRjSmM0UXB4dGQxd0p3cHA2ZzJqVEl6dkl0R3E4bEllQldRWm5EOVZZTQ?oc=5",
-    "pub": "2026-11-30T06:16:04+00:00"
-   },
-   {
-    "h": "[경제읽기] 美훈풍·증안펀드 기대감에…코스피 5,000선 탈환",
-    "src": "연합뉴스TV",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5GTTRVVjRqcW5DaUJQOTBTenMxSmxiVGRNZG5qNHB4VGdfZ3diUTVnVmpvZGxiZVFWRnR3UGxmOHVqZXlISFp1OFREb1RZTFQ5SmxKUlBNQkZFOWEyQmU1aURJaHRlaGs?oc=5",
-    "pub": "2026-11-30T04:12:00+00:00"
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaYXZzWjNYaTVqUWVobEtoYVFtbmNBdkljOGktTlZDNlZwZ0dDQ1hYOWtnQVFOM1d6UlZEcld6UmhMNGRDRk9yTF9VM1BMSHBUamY1aDZpSFFtZw?oc=5",
+    "pub": "2026-11-30T08:42:08+00:00"
    },
    {
     "h": "한·인니 경제협력위 3년 만에 재개…경제협력 2.0 본격화",
@@ -157,34 +145,46 @@
     "pub": "2026-11-30T08:00:00+00:00"
    },
    {
-    "h": "한-인니 경제협력 3년 만에 재가동…핵심광물·배터리 협력 확대",
-    "src": "머니투데이",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9HaUFTTXJmcGEwM09wcWhodkZtQWhNdFZBTXlRaEpXTHFOOW5iMnNLYUt5WGFNOFZ4ZWtZdWt3WE1pbV8xMGxFUDZwTUwtbFVSQzZPNVVob2xqSmFTVXJiYjJVOWJzcktFbkow0gFwQVVfeXFMTkR2WjBITkFkdnZWMmpsUEI3LXoxWEhMSC1fa2I4ZUNkX2VYUlBMcWRxT3d0a2pUR0dhZXMxSi1rWHRWMjVINnJ3N0dzZ3J1SUZMdWkxOThfeUpIQURVVDg1NFdjUUFrRDFjRmtVcVBwUw?oc=5",
-    "pub": "2026-11-30T08:00:00+00:00"
+    "h": "[키워드로 읽는 경제] 미리 읽는 2027년",
+    "src": "톱클래스",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rVFpyek92TEJJM0lLTWNtRF9CS2toUTkwUF9XZnh3ZG8wbnV2R3lfZUZRajNtcU1vRHR2d0R0ajBiWS01NmVCNVRtcnpJSUxCSGFVclp6OEo2U1ljZHNiaDRyRkRKMmg2bGFMNdIBcEFVX3lxTE1rdDI3UzVfQ3NTOGtIMWI1LS1nWXhiVnQ0NXU1MnpHSVZOeVZ1eDdWWWExRW5BN1VvMEVqWV9zeVppbmFPMEV3dmppSjVKYktOODFMT1owOHFYVjdWT25RTHBCNlFnQkRlM1JRdnRqU3E?oc=5",
+    "pub": "2026-11-24T08:00:00+00:00"
    },
    {
-    "h": "한·인니, 3년만에 경제협력위…첨단산업·핵심광물 협력 강화",
-    "src": "연합뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qaXNwZmZYLWdmZ2VwNnZ0R05aZ0hyRWJoeHJjMWpENFFhZnZMY1FoRFpUOTlMSVcyaVJkZllneFVkTWtkR0RrZmRsQllzaWE5ZjE2X2JCRlVWVlHSAWBBVV95cUxQeExUY0cxZmczX3gzWHM4S1dtNnZncmJlU1lmNXNwdHphMlRyVldsTTdHX05QREZhX0VaUVpSWTRKLUs2bUxSU2pMN0g3cW1BOWh6NzF5Z0tXOUdjQXR6VTk?oc=5",
-    "pub": "2026-11-30T08:00:10+00:00"
+    "h": "[아시아경제-리얼미터 11월 4주 차 정기조사 주간 동향] 李 대통령 국정수행 긍정 평가 36.3%(1.0%P↓) 국힘 42.6%(0.1%P↑), 민주 31.8%(3.8%P↓)",
+    "src": "리얼미터",
+    "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNSWVZSU5SR29RS19ha3F1ZjBrRGczdDNzcGJUejU3Wm9OX2ppR2hCbWxPX2tuMHVTTUZ1Rlk5SU9YbS1yVVpudGZXZWVtTkxDZ1htZ2QtbjA1bEdvYzhYNzN4V3VKaHRYeGdjZ0NiaERJVzhYc0hyMEJtR2Zmc09sdktYSXc5NExkU2NteXhEMzZ0UWUtblltY1Y4eGxYMWRPcGJkY1hHRnN1STZOWVUtTy1BZlNJUG1LUldKUHFOTDQ4cS16dXlnMVlsVE5lZWZ1RmZMb2E0a2U5SzhaVmVGOEMzMkc1bDJVU3FrZ0FNRlVhYmJVaU1oZG1zMDhId1pBZklSUW5weVF0dnR0eFlRVGM0WDN3QlRxTUpnTmN5dUZPU0RGUkwtc1hzS1REX0R6cnN2NUFaY2ZaMlp0?oc=5",
+    "pub": "2026-11-30T00:31:45+00:00"
    },
    {
-    "h": "한일·일한의원연맹, 경제협력 특별결의문 첫 채택",
-    "src": "YTN",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jOWhvQ1FLdjVIeGMwaWhVYkEwTDNSQ1pQS01RQmVlNUo0WXRfbXFXOEFfUmxOR0ZzVWZKQ3ZZanpvZWRyR3dZcG4tLXE2Qkd1c25INGRPWXFVUjhXQ2c?oc=5",
-    "pub": "2026-11-30T10:26:00+00:00"
+    "h": "[제민포럼] 제주 경제의 내일, 소상공인의 내실에서 시작된다",
+    "src": "제민일보",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1VWXhMYnRja3Y5blJaanBFbkJFb01mWWZlVzNCNGlIamNvWVVjUC14b3NLQnh0TnpWa1A3RlRtWi1XTWxMaXFsR0RDcEhrdG1fcnpKQ1NKSEdjUXlTRlI0SndRTW9iSkE?oc=5",
+    "pub": "2026-11-30T11:13:02+00:00"
    },
    {
-    "h": "한일 경제연대 속도 붙는다…양국 의원연맹 &#x27;첫 특별결의문&#x27; 채택",
-    "src": "머니투데이",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51VDlGcEZoSFVqN0tXb0J6eW90Mm5KcFdqMmVfOGwxaWo0SUttZ0xJeDlvQmJ1SngySk1OR2pGcHZ1dGlXTk1KY2lXYWVmZ2tVaEs1c2RuODVzblRUdndmYklZOFpzTjBlNzJ3d9IBckFVX3lxTFBkZkxVblZJRlhsTU81WG8wQXFTRjR4SUdHY0YwVWJJRXlia3dpamNtSm5ScjZ2TDF0TzlpalhkZjFDNldXTjFYQ21ka3BDZUptWmRiclY2emllSHYtVHpxTmdTS3g2b2NGbzFXVU90akxqQQ?oc=5",
-    "pub": "2026-11-30T08:56:28+00:00"
+    "h": "“노후 준비는 40부터”…가장 확실한 전략은? [경제한방]",
+    "src": "KBS 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LOThCaE90YzNxLXcyVnI4RjZrODgwU0NMTTRteXdybS1GQlpNSXRoQzE0SmpwN05lanRIM25qVi1MVVNNbE1JbkR4akF2c3gxQnp6SU40Q2lDaXU4MGFLd2dVbFVHZw?oc=5",
+    "pub": "2026-11-29T00:02:00+00:00"
    },
    {
-    "h": "최태원 ‘한일 경제연대’ 첫발 뗐다…경협강화 특별결의문 채택",
-    "src": "경기일보",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3Y01raDYyYlZhcWtLR1ZlSXBSdTFqcGVDSUxvbGhjVHNTNDVNUExiZlFmcVI0V3FMZDVFWFdMbHVEaC1hU3lndFVnZDlVbTV5dTZlR05KRW83dU0?oc=5",
-    "pub": "2026-11-30T10:48:07+00:00"
+    "h": "&quot;K-보너스? 경제 실패에 분노한 국민에 &#x27;마취제&#x27; 놓는 값싼 정치&quot;",
+    "src": "뉴데일리",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRZ3dldnc5dEV4cWFaZlpla01WT1cteTVyNEtjNDgtT1VVM3djdFM0aTRMUVhzTFRBS3Iyd3dtc3dwdF9GUUptekRlUzQ2dWNhV3p4dkxLRHRvRnpKUkJfMXhQdHJxbzE2dzNQVzRHeTNMRkJZTl8tenA4WdIBgAFBVV95cUxNblNnWFhLREpnMGhwS1lRYVRIS1ExcU5UVzdCNzVCS3JDaGtXMFJYaHd6NWZ0RW5HNTNYUC1TTDBYYXJDQUhDSV8wNVJlN1pESzNHUWtwdWFyTmpBRGhZUFZTazRSSThRZ3ctUzZqRHlkM0NzVTAyOUMzdUoyUy1mbg?oc=5",
+    "pub": "2026-11-30T08:36:00+00:00"
+   },
+   {
+    "h": "강영구 예천군의원, 축제 방문객·경제효과 산정 문제 지적…“통계부터 정확해야”(2)",
+    "src": "예천연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lSmNiR0ZJQnM5YnN0VjZmZG9qeUNHdlBSN2VfUXYxdVdsT1dHaXMxN0RVdGptYWJkNm9pSHdxYnUteVNTNzd5VWJ4R1lEVDRNZVN4LU9iVGNIbXBQbHpRcTRFNUxSVjBM?oc=5",
+    "pub": "2026-11-30T03:05:45+00:00"
+   },
+   {
+    "h": "경남 경제단체 차기 회장에 쏠린 눈",
+    "src": "경남신문",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCc2R1SGFTVm1rUjZFeXMwMUtORVgzeW5XN0wwV0ZZVDFFX09GaS1IeUkzSmx3TlladTRjQ0VyODhjZ2Y1cXM3WEFFdW9zb1RYbU9mNmItdXhKRHNWc2ljbnNHNk9LTjJ4OU0w?oc=5",
+    "pub": "2026-11-29T10:57:20+00:00"
    }
   ],
   "IT": [
@@ -201,16 +201,16 @@
     "pub": "2026-11-30T05:29:33+00:00"
    },
    {
-    "h": "해군 해양정보에 AI 접목···작전·구조 지원 기술 개발",
-    "src": "더리포트",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1hdTdpWHBGS2pfWXJmTFM5NW43dzg5UllaVUFLdXN1VmNMSTY4aFpHRTlVWkNTSnZfXzI3bnkwXzE4aDhpZTdhWUZzNm9nMXltbEZpUUZVTGptaFF2eW05Z1ZkdklaZjZ3UU1YOGlR?oc=5",
-    "pub": "2026-11-30T02:10:00+00:00"
-   },
-   {
     "h": "SK브로드밴드, 와이파이 스스로 진단·조치하는 기술 특허 출원",
     "src": "이로운넷",
     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFByUGpvekJkZnlOQmZKbUV2UWRIOEtQelh0WEIwM3RvOGhaSXBhYWJLN2pUcjh1ZVpxQWthQUlCUUl4eDN1cmI3QnNneW9xM2t5cERWc0o0RWdzQnNFUFlwSzdqd2pNUQ?oc=5",
     "pub": "2026-11-30T00:15:05+00:00"
+   },
+   {
+    "h": "해군 해양정보에 AI 접목···작전·구조 지원 기술 개발",
+    "src": "더리포트",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1hdTdpWHBGS2pfWXJmTFM5NW43dzg5UllaVUFLdXN1VmNMSTY4aFpHRTlVWkNTSnZfXzI3bnkwXzE4aDhpZTdhWUZzNm9nMXltbEZpUUZVTGptaFF2eW05Z1ZkdklaZjZ3UU1YOGlR?oc=5",
+    "pub": "2026-11-30T02:10:00+00:00"
    },
    {
     "h": "[찌릿찌릿(知it智it) 전기 교실]기술을 만드는 힘, 기준을 만드는 힘",
@@ -231,12 +231,6 @@
     "pub": "2026-11-27T12:20:07+00:00"
    },
    {
-    "h": "팀쿠키, ‘한국PR대상’ IT/기술 부문 우수상",
-    "src": "중앙일보",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LUXJWN1NlR2RsVjNTd1VXaDNleWFPZko2VEtCY3hpbTR3aVM0Y3AzNDdNdlU5Mk53N29EcHpxRXFaY2xEcTIwbFFKenFPWGdEeDN2NTlB?oc=5",
-    "pub": "2026-11-17T08:00:00+00:00"
-   },
-   {
     "h": "삼성전자, 로봇 다리·손·두뇌 원천 기술 확보… “생산현장에 우선 상용화”",
     "src": "Chosunbiz",
     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcUlfSklHNWh1SUxBQVZSY01HNU85cFdlUmg5NkJQR3FVX0c4RkM1V0V4dVVqUXNHd3lPSzNnUmh6blRzdWNtN2RkZnBmaUhrUEJ0R2p4S0xLLUdCblBDbDdrZHEyU05UdVpfbHk4ZDVaalRnN2VCZmNXU0s5TVVxd1RB0gGWAUFVX3lxTE1HNEZkbG5NcHRLeU50azlUTTVqY2RxdGVlUUdKQlBOREJMVVNwajZ1NjFTZzFnQlEwUmw2WWdNaWhxalJXSmZqV3ByTktvaVhTMHlkVHdMNEpwSVJBek9jd3d2ODFMdHVTRTF1Y0RwNE9hQWNJTGxxY3REUHFXTXhrNklzcHlhVUU2a1l2dHVDdlZwR044QQ?oc=5",
@@ -247,20 +241,20 @@
     "src": "동아일보",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hdEdtVzd1Vkc5OFRVMTJQRExBazdYMGNycC1KeDZMU1hhcGxwYVF1c0lCR1JuTFY0UUQydmhmSEdlaWUxcFRfSmk3cjVyc1JWdTk4TzVkNjE0d3pNRERTbDNYS2tNMlQteDJXNnlkZDdwTE9jLWfSAWZBVV95cUxPTVdZTFloQU5Ka3lBeFl1SWFlQjdaWGNkZmw4SWRYZFdaamtQWWQ2ZktHeTlFNGRwUHM2cWJCc2NNazE0X2h1dkR3eENJUXdNNUxHUzdsY0FxRzJDZERYMGF5cnBGTVE?oc=5",
     "pub": "2026-11-17T08:00:00+00:00"
+   },
+   {
+    "h": "개발원, &#x27;IT기술 활용 공공서비스 촉진&#x27; 주관기관 공모",
+    "src": "지디넷코리아",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93SG40emNTa1RtdGFMa1J1MUp0Zm5pUzBDMXBLeldPaF8tQ2V3bGtFZTl4MG1aSWNKZkxSVm1ZeWhRM0JjQUNEWTlFTHBpNEJ6bzdDdzZR?oc=5",
+    "pub": "2026-10-29T07:00:00+00:00"
    }
   ],
   "스포츠": [
    {
-    "h": "뮤즈엠, 격투기 대회로 스포츠 엔터 진출…바이포엠과 콘텐츠 동맹",
-    "src": "매일경제 마켓",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHM09TVm5xRkFySjhLcHgyVE9rMkdBa0J4TS0tck9CY2lTSzFvVERvRy13ZkNTeklydDlJZnNReVBJbzlkUEdINGxRTHl5SkJWMmc?oc=5",
-    "pub": "2026-11-30T10:43:08+00:00"
-   },
-   {
-    "h": "제주도장애인체육회 제6기 임원진 출범",
-    "src": "제민일보",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBHaElxZ1draFIwSW9SakhyT3dSNVJuV3dTM1lINzlKSG5iamREb2prbXNqMEc2R0ZGN0Z3cW03R1otUGR2dkIxcEsxMmV1ekdiajRvMU1zWG1RVUNmd3lJeVgtelFPRlk?oc=5",
-    "pub": "2026-11-30T08:54:44+00:00"
+    "h": "[기획] “갈등 넘어 화합으로”상주시, ‘스포츠 메가시티’ 닻 올리고 경제 지형 바꾼다",
+    "src": "스트레이트뉴스",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5YbFVuOVE2RTV2RFZDN25RNFBIX0xPcWRocnprdlNfYlhHYUZGaFV6VERWbXgwdE9hRW5nVGhKRmp2OUgtVld4eHd6TUhqNzR3aXBRLW41TXVGSFgwVHZjeDNfYkpfZHZTOTlPRmVXaXE4Y0XSAXdBVV95cUxOYjVkd3EyX2VNLVFjZUwzQ3RwTlhFUEZBYmw3aXFObi1GSllJbU1xRDkzdF80VFVjZWh6MldnemFDMEc3LTBzRjRfVEI2OUZjeTRXYTZ2NUROVnVNRVFLUEJzNlhWeXJjdEJaSjNMbmM3amRVTnRIUQ?oc=5",
+    "pub": "2026-11-30T12:01:02+00:00"
    },
    {
     "h": "[특파원 리포트] 日 명문고의 하루 3시간 스포츠",
@@ -269,10 +263,22 @@
     "pub": "2026-11-29T14:48:00+00:00"
    },
    {
+    "h": "뮤즈엠, 격투기 대회로 스포츠 엔터 진출…바이포엠과 콘텐츠 동맹",
+    "src": "매일경제 마켓",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHM09TVm5xRkFySjhLcHgyVE9rMkdBa0J4TS0tck9CY2lTSzFvVERvRy13ZkNTeklydDlJZnNReVBJbzlkUEdINGxRTHl5SkJWMmc?oc=5",
+    "pub": "2026-11-30T10:43:08+00:00"
+   },
+   {
     "h": "아시안게임 e스포츠 금메달리스트 &#x27;제카&#x27;, 고향 포항 알린다",
     "src": "연합뉴스",
     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CZTVoNW1vazJnRllmRUV1aTRTelJiazVKNklPM2tkU3c5WlRPTlExTVJ0SlQ2TVRJVmQwQl9PWm42YVlfcnNnLUN6ejd2aDVnVmM1V1ZnanFyM2_SAWBBVV95cUxPT2J0em9KRm4wR0FQejU2VjkzS3ZVWERiLS1PVnlmWHBRc0JkbDJFeVV6LTFIRVlZR3B4QnBUQWZTRmp3c0NBbjJMVzQ2eTJmbjlBdnRmTDVkWC11NFVpWk0?oc=5",
     "pub": "2026-11-30T07:30:18+00:00"
+   },
+   {
+    "h": "제주도장애인체육회 제6기 임원진 출범",
+    "src": "제민일보",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBHaElxZ1draFIwSW9SakhyT3dSNVJuV3dTM1lINzlKSG5iamREb2prbXNqMEc2R0ZGN0Z3cW03R1otUGR2dkIxcEsxMmV1ekdiajRvMU1zWG1RVUNmd3lJeVgtelFPRlk?oc=5",
+    "pub": "2026-11-30T08:54:44+00:00"
    },
    {
     "h": "[스포츠 영상] 신생팀 SOOP, 개막 8경기 만에 &#x27;창단 첫 승리!&#x27;",
@@ -293,22 +299,16 @@
     "pub": "2026-11-30T04:36:36+00:00"
    },
    {
-    "h": "“선수도 교수대로”…이란의 반체제 스포츠인 탄압, 국제체육계는 왜 침묵하나",
-    "src": "경향신문",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRTlVNX0hBTHJXRWV3RU9GS3JnWjFhaXlTUGFzMW5uaDNUZmNsQXdsVFlCcW1pX2hJUHdZSGVESlBUVDFTT1lUQ05QWFFyM01JdUZQcm0xdkR4Z9IBX0FVX3lxTE92bGtyOHpXdDRwNGdGWG5aV2p0ME11bDlzS01zbUsyVEF6OE9NeVFvOTZQYWdkcU84WHdvb0l4djFNbnowV0hRWmp1VEt4a2x0c2xjeU9leTNfVnl0T1lz?oc=5",
-    "pub": "2026-11-28T23:33:00+00:00"
-   },
-   {
     "h": "대한체육회, &#x27;2026년 지정스포츠클럽 우수성과 공유대회&#x27; 개최... 우수사례 38편 시상 및 현장 노하우 공유·지역 체육 활성화 모색",
     "src": "머니투데이",
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiS0gtZHR5VlgyWjJYcGxUbTBPTVZ4c0d3V0J5dW5QLVR5QlBWaGR3bDc0R0JqS0RzZlcwQmN3TnQzUTZKb0tnTGhoTHhFMlJIY2JKa0d1elVKTjVfQXVqbGlvRnpLcExYNVHSAW9BVV95cUxQZ0pLMDhHR3VXdnNWZVp3QmhqNER0NUlrV3lOWl84eml4WUtwanpLX3RZbTY3ODZVNkZQdU5kX0NBN3ViRGc1TV8xdkVJWk1aQlpyVDVPZ09yU2F4dEtIVl9nbWNkajJIcE9oQzZyWVU?oc=5",
     "pub": "2026-11-30T07:21:46+00:00"
    },
    {
-    "h": "문순규 창원시의원 &quot;문화복합타운, e스포츠 전환 중단을&quot;",
-    "src": "뉴시스",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxNm9aVXdYbzN6TjFRWWJ0cVEtamMxSUluSHBLN3FUaWtkanI5QzFpNE1jUEdSS0U5dk1CZE1aQi02amFkcVdOUTdIb09mVDd5clBtUFpYRmw3OElQZFM1T9IBeEFVX3lxTE50S2ZHOGtKam00QWVuS1dROTZqRkFTc1JHOTE2WTJHVzRjOEtKMVFKY25ISUR2bGJFRW5mV0xZM1ZfMGx4clotX2NPMll2UmV0UFNZdDRFaGhLUHNDQnJXcmV4UWdGVEljWnFQb0pvOFFTYlVWSF91cw?oc=5",
-    "pub": "2026-11-30T06:56:05+00:00"
+    "h": "“선수도 교수대로”…이란의 반체제 스포츠인 탄압, 국제체육계는 왜 침묵하나",
+    "src": "경향신문",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRTlVNX0hBTHJXRWV3RU9GS3JnWjFhaXlTUGFzMW5uaDNUZmNsQXdsVFlCcW1pX2hJUHdZSGVESlBUVDFTT1lUQ05QWFFyM01JdUZQcm0xdkR4Z9IBX0FVX3lxTE92bGtyOHpXdDRwNGdGWG5aV2p0ME11bDlzS01zbUsyVEF6OE9NeVFvOTZQYWdkcU84WHdvb0l4djFNbnowV0hRWmp1VEt4a2x0c2xjeU9leTNfVnl0T1lz?oc=5",
+    "pub": "2026-11-28T23:33:00+00:00"
    }
   ]
  }
