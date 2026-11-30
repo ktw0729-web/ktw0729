@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-01 04:20 KST",
+ "updated": "2026-12-01 05:20 KST",
  "cats": {
   "속보": [
+   {
+    "h": "[속보] 강원도 강릉시 야산에서 산불…‘긴급 대피’ 명령",
+    "src": "KBS 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1pU1UxQWpSU2c4MGpRWU85Q0JFQ2VMMDNHcnNNTTB1dzZBOHdJT3hkTGxabUhQSnBLc0ZPR0poQTM5ZFBzVmRvTkItMUJOZWZVYV9pS3pEcWs4MG1RaGtWZU5FM1hzWi1QelJ6dUlR?oc=5",
+    "pub": "2026-11-30T19:32:00+00:00"
+   },
+   {
+    "h": "[속보]강릉 성산면 금산리 일대 산불....주민대피령",
+    "src": "강원일보",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKczhyWElrTUdHaEtfeXp2MW4yQmxsTENkMVNyRFMtNVM5aktRekxIaV8yUmR2U0V0T282eFZBTGlOYnZMQzRGZjVtZ3RhNVdyQlBDakYxQTZWMUk?oc=5",
+    "pub": "2026-11-30T19:25:48+00:00"
+   },
    {
     "h": "[속보] &#x27;제자 성폭행 혐의&#x27; 남경주 1심서 징역 1년 6개월",
     "src": "연합뉴스",
@@ -9,22 +21,28 @@
     "pub": "2026-11-30T16:07:56+00:00"
    },
    {
-    "h": "[속보] 김정은 전용열차 중국 단둥 통과한 듯…압록강 철교 부근 경비 병력 철수·통제 해제",
-    "src": "KBS 뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IbFdPN2tVMVRZZVlfb05CVFVrVm5vZEJSNEd6WmlZWkJ1Qlp4Yk9ORnRVZDFWZzhQNC1JbklUVEwyQTJWaEN5TDZZMlZoZGtqSHdnQzU1a2ZrRHM?oc=5",
-    "pub": "2026-11-30T17:18:00+00:00"
+    "h": "[속보]10월 생산 2.1%↓소비4.2%↓투자0.9%↓&#x27;트리플 감소&#x27;",
+    "src": "머니투데이",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HeEYtd0wtYUh2cnFtNlVXa0REdDN2eEkyc04yWlpBdTc0M1JkMDJfWUJXVVRTVTc4UDVUdFlsOUVNTHV5UmxSYncxNVd4WlNsSGpOZ2tCUGhiNEwxeTZwTk51LW5xRFAtVmpz0gFwQVVfeXFMTy0xRXd1aDZNOGhsMXEzcDB0SUhJZFE1dDkySmVPcVFrNXc5YWlLbGwyUHBSRjhTa0laTGNUaGZ1V09ZWlJZdldtbTlsQlNyQ1JYZi0zWVR1eDhVOTRzQkxMWlpHWjk5RlJNWWlRVDBKbg?oc=5",
+    "pub": "2026-11-30T18:17:56+00:00"
+   },
+   {
+    "h": "[속보]&quot;김정은 전용열차, 오늘 오전 1시께 中 진입한 듯…국경 교량 경비 해제&quot; 日 FNN",
+    "src": "뉴시스",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ObzJKcnMtdHludFF0ODJpV0EybmhpRTM5ZzBCaUhkd3BkM3dKWXJ2aEFRZEE4RVFqQVFNeFYwRlRaNDljbDdfRGtFSl9EMkp5ekRrY2tMRmttdHJKVUY2bNIBeEFVX3lxTE1kbmVPUGxLVkZZQWxnSjlXMG9Hb05odjd5VXZKSHhDTVJzbUdDOS0zTVhPai1WNGFsZlJuUEtaQWVDQmxtVTZQMkVYQlA3X1JldkpGQkctZm1rMWhqWjZoWlBWTS1wbnVjUWlmTXNlTUNIMV8wYXZDbg?oc=5",
+    "pub": "2026-11-30T17:51:35+00:00"
+   },
+   {
+    "h": "[속보] 강릉 성산면 산불 확산…인근 주민에 긴급 대피명령",
+    "src": "뉴스1",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FWWw2R0l0Y3F5SElmMVB0NUZmQ0NTNjZ5VTVHZkFhbVpsdl92V2lQVUVVbmhDVDViWnpvaGNLVGtOLTIwbjBKMVFoWTRZa1U3YllHbA?oc=5",
+    "pub": "2026-11-30T19:22:47+00:00"
    },
    {
     "h": "[속보] ‘제자 성폭행 혐의’ 남경주 1심서 징역 1년 6개월",
     "src": "미주중앙일보",
     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wSTdZeUtYYkd6X050TXhjS0R4aDdFV0I1WVhQUm9DWDZBN2JYRHlyMU1hMmJOaG8zR3dIb3ZxeTNaM3pGSE16R3hpTkhSZXV5ODZkdU1DNlZfaTJCeHNWVW1B?oc=5",
     "pub": "2026-11-30T16:09:00+00:00"
-   },
-   {
-    "h": "[속보]&#x27;제자 성폭행&#x27; 혐의 남경주, 1심서 징역 1년 6개월 실형",
-    "src": "뉴시스",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtZjlQQS0tQmVvRWNSSFFQQ1BQQTFUTWo2d2JFWkphQmd2YUVZTElSOExQS081LUVZSWwyR0FSSlhBLWxJcnpFVUY0R2dfdWtWcGsxUy1BRXpsbVVIYkRMRNIBeEFVX3lxTE4tYUx6Sk82elpBcTYzZ21fYlE1aGhJZk9HdFNHdHFPMnZkMmZEU2lvYk1vYmswNlY3RGJZZ2F2Nk5ZbWxfZU0yM00xZHZadFZpX2Q3V3pJVWgwQ245UE9ZVGRDYkZjb3FKc1pJSUZZUmo1RVVDMWhxQw?oc=5",
-    "pub": "2026-11-30T16:08:56+00:00"
    },
    {
     "h": "[속보] &#x27;제자 성폭행&#x27; 혐의 남경주, 1심서 징역 1년 6개월",
@@ -39,28 +57,10 @@
     "pub": "2026-11-30T17:28:33+00:00"
    },
    {
-    "h": "[속보] &#x27;제자 성폭행 혐의&#x27; 남경주, 징역 1년 6개월 선고",
-    "src": "뉴스1",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1ZFYtc0VURm5LUzRldE9Pbk9LWkRya0dBaDJzc3ViYzYzUzVHTTlGd3VhTllVX3Fyei1sc21ESEw3aHdIblVVWHFxM1I1cTBBbWRPMTMyd3dnOGxDOS0yWi1wcnY?oc=5",
-    "pub": "2026-11-30T16:10:48+00:00"
-   },
-   {
-    "h": "[속보] ‘제자 성폭행’ 남경주 1심 징역 1년6개월…배심원 만장일치 유죄",
-    "src": "www.dt.co.kr",
-    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE95ckpMbTc4UHQ5N09VX19CUzBWWVRoQkpNanV0MWRIT0JxLWQtbmJwUlBqYXNQZjQ4ZHpKZEtsaWt0WllJT2dJNHd1TzNTUQ?oc=5",
-    "pub": "2026-11-30T16:47:47+00:00"
-   },
-   {
-    "h": "[속보] ‘제자 성폭행’ 남경주 1심 징역 1년 6개월…“배심원 만장일치 유죄”",
-    "src": "www.twig24.com",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE52c1BOcHZ1Szh3VzFNak5jRmp5Vnh6REo1NWRHeVFuVmZ6MUp5c3ZQdEJKMzlOU3Y2R0l0b2dKTGVFbEVGem9GMGVHN0xEZlFVbUJlOUJhcXF1VF91dmdPR292cEN1OXVIeGNkck9wZ1g3YXhUT1lrWA?oc=5",
-    "pub": "2026-11-30T16:36:11+00:00"
-   },
-   {
-    "h": "[속보]남경주, 국민참여재판서 징역 1년6개월…배심원 만장일치 유죄",
-    "src": "이데일리",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOU2l4SU0tUGVvc3U1ZTl4Qm1fMWl1UG5jbHVEUlluVGxESzVyWWx0am9kMHh5clg4eFNDSTgxLVY1czRLY3pVdmxOVVNoOUtPSnBWZ3pXM2M4VjAzc19idXh1dTdmT1dMSFV0MjdIekJkZmZlMk5BNDMzNFBseU5kMg?oc=5",
-    "pub": "2026-11-30T16:09:46+00:00"
+    "h": "[속보] 강릉 금산리 산불 강풍 타고 확산…인근 주민 대피 명령",
+    "src": "노컷뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TVzJuR05BMVY0TUhhdkZJTmw1eU51UXdvcVJLMTd2THBjai16MEZSemEyOUxUSUN6azBkeFJudnlZbEdaT0VRWWpoS1A4M2Zvcnc?oc=5",
+    "pub": "2026-11-30T19:37:44+00:00"
    }
   ],
   "종합": [
@@ -71,10 +71,10 @@
     "pub": "2026-11-30T15:44:00+00:00"
    },
    {
-    "h": "대법원, 한덕수 ‘계엄 전 행위’에 무죄 취지... 가장 무거운 혐의가 흔들렸다",
-    "src": "뉴스타파",
-    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9aYlJJZ24zdk5fLTlCT0hVZHprQmkzMXRONk5LZFFRSjI5UUlVb1hJVjh1Z25oU3U2ZWdXUHJSOWd1OS1kZkNtUzBB?oc=5",
-    "pub": "2026-11-30T06:30:00+00:00"
+    "h": "전문가 “김정은 방중, G20 앞두고 대미 전략 조율…미북 대화 중국 역할 전망 엇갈려”",
+    "src": "VOA 한국어 홈페이지",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSG9iZlRlajlJREw5M3FXU1FkSU5TZ3NwUk02bDdqQUtFVW5pbmUzSEdaOVBaMWxhY0RrSW1WVjlEUlpXYTdJRXhCXy1iSjRyNmV1U0ZTTnVhQloyWmlBVzQtU2VPekVvZ1VZNFQ5cXhqNWxyT1NQbi1hS3hhM2NIWnln0gGEAUFVX3lxTE9hMXE4eTJ0cE04bWxDeGYyVGVnYTdiRTdsVTJuWnFjVUZqOHhIWlFzV3IyaVhoMGpSWHc4andxVF9tNWluWFpPelJmODRaY2dWQ1lpRzJDVUpZOGZKcEdTREhBV2duVXV1WkhOejVoWVotUGlkOVZrdDRaOW5JNkJIcEtYeQ?oc=5",
+    "pub": "2026-11-30T17:04:06+00:00"
    },
    {
     "h": "흉기 들고 가슴보다 낮은 ‘중학교 담’ 넘었나…문 3개, 지킴이는 1명",
@@ -95,22 +95,10 @@
     "pub": "2026-11-30T16:01:00+00:00"
    },
    {
-    "h": "전문가 “김정은 방중, G20 앞두고 대미 전략 조율…미북 대화 중국 역할 전망 엇갈려”",
-    "src": "VOA 한국어 홈페이지",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSG9iZlRlajlJREw5M3FXU1FkSU5TZ3NwUk02bDdqQUtFVW5pbmUzSEdaOVBaMWxhY0RrSW1WVjlEUlpXYTdJRXhCXy1iSjRyNmV1U0ZTTnVhQloyWmlBVzQtU2VPekVvZ1VZNFQ5cXhqNWxyT1NQbi1hS3hhM2NIWnln0gGEAUFVX3lxTE9hMXE4eTJ0cE04bWxDeGYyVGVnYTdiRTdsVTJuWnFjVUZqOHhIWlFzV3IyaVhoMGpSWHc4andxVF9tNWluWFpPelJmODRaY2dWQ1lpRzJDVUpZOGZKcEdTREhBV2duVXV1WkhOejVoWVotUGlkOVZrdDRaOW5JNkJIcEtYeQ?oc=5",
-    "pub": "2026-11-30T17:04:06+00:00"
-   },
-   {
-    "h": "&#x27;제자 성폭행 혐의&#x27; 남경주에 징역 5년 구형…&quot;위력으로 간음&quot;",
-    "src": "연합뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yX2k2NUZxbHNWWmRxWXBJSU9EdW1kcmxhNDhsZGtZSWE1Zy1vM1Jjam9QUlFRWmc4blJzZDhvNXBoZUtMaXlENk8tVnlxOElnRGNrNElWdHJtM1XSAWBBVV95cUxOMXp2OUdTTUFnZWt4WHZWRk11OG5BRTlyUWpQZmhjdTBWanpEdk1EUDVsWWZVb3Vrbi14LWRyc2p0Qk1QeEswTk9Mb013cEJxX1Zoam9YbVpMdktHWVRJSEg?oc=5",
-    "pub": "2026-11-30T11:13:34+00:00"
-   },
-   {
-    "h": "李 &quot;마약과 전면전, 현재 속도로는 안 돼‥전 부처 한 몸처럼 대응&quot;",
-    "src": "MBC 뉴스",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBUVTNnUVRzZlJIWGNzMjViMDBnTndyOExjRlE2cTVTbUhmVUV3LXJDbjc3UTV3dEh4Tmw4Wnh0M044MFBhUEhkX01YTi1OR2R2VTB2ZERDYVZwbkhiQmdPVzZlVElKSndmMi1fNEpuVjFTMHJFYU5tbdIBeEFVX3lxTE50UVhTTVc2T3B1ZENPVTVXSVJOb3pfWkFCUF9UTGxtelpkczRtRm92a1h2Si1walpBbFI0Q3Z1RDItMFlCUDFTMU5BMnp6RVpWdXRBcnFkZTNnOHdsZXJydmJkSlBSQzZXQmxLY3F4bU9BUWtRM0JZZQ?oc=5",
-    "pub": "2026-11-30T10:02:51+00:00"
+    "h": "대법원, 한덕수 ‘계엄 전 행위’에 무죄 취지... 가장 무거운 혐의가 흔들렸다",
+    "src": "뉴스타파",
+    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9aYlJJZ24zdk5fLTlCT0hVZHprQmkzMXRONk5LZFFRSjI5UUlVb1hJVjh1Z25oU3U2ZWdXUHJSOWd1OS1kZkNtUzBB?oc=5",
+    "pub": "2026-11-30T06:30:00+00:00"
    },
    {
     "h": "[날씨] 12월 첫날 &#x27;포근&#x27;‥낮 최고 서울 13도·부산 20도",
@@ -119,18 +107,30 @@
     "pub": "2026-11-30T15:03:21+00:00"
    },
    {
-    "h": "李, 본인 사건 수사할 특검에 경기 고문변호사였던 이임성 임명",
-    "src": "조선일보",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeDY5QmRDYnhhLUdRUHRXckdXLWVTQTVubkstQmQtVGRYWVZsMjBGWUtYdERxdDlORmhsVDktNkhjSFZMMjkzZVlUWElVeTk4X3ZiSVgzSXNiaWsydFBtbnItd3l2YXJDelRZSkl6X05sLVV5bGI1aTBDQ2l2ZEF0OWRrN2ZTdnJmYXVzeU1jQ0E?oc=5",
-    "pub": "2026-11-30T12:57:39+00:00"
+    "h": "경찰, 우상호 도지사 허위 사실 공표 혐의 송치",
+    "src": "KBS 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YdVZYc0JkVkE5SUk5ck5RdVctYWhEQUJHUW1TdkQ3Y1lncnhiUF9sUV9IaWZzdXlsc2xiNDJQd3NCRFB1OHUwb09keTlWbEhyenRLejcwSE1ESWs?oc=5",
+    "pub": "2026-11-30T12:43:00+00:00"
+   },
+   {
+    "h": "이 대통령 &quot;마약 제로 대한민국 위해 전 부처가 한몸처럼 대응해야&quot;",
+    "src": "대한민국 정책브리핑",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWTFfSVhoaGFPcFVaZGxLWW9SZjRaallyak5GbFFnTHozN2JKSTFZSFR3S29MTWI5b2hPSnlmTGNUWkxhOVJHSHdybGp6Vnc0bmNLaUU4T1NQY0FDa1lDOVQ0Ri1kbVQ4V2ItS3B5UU5fLVpwOXZRekJ6N3FsbHlDTWlnUDQ2LXctTlE?oc=5",
+    "pub": "2026-11-30T11:04:49+00:00"
+   },
+   {
+    "h": "이 대통령, ‘조작기소 특검’에 민주당 추천 이임성 변호사 임명",
+    "src": "한겨레",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9iWDZ1NXlEb1BmdkJWRVJsMUpqbFF2ekJLNk9GZ05GbzlGREtBN3EwVm9RUktVR285OTZ0TExudGpwYW03OWpCRGhTazI4TVJBaWdwRmhyOWFwUm1ncDE4MzBnbkVsMnQ1Ql9V?oc=5",
+    "pub": "2026-11-30T14:20:00+00:00"
    }
   ],
   "경제": [
    {
-    "h": "&#x27;장모님이 아내가 됐다&#x27;…막장 드라마인 줄 알았더니",
-    "src": "한국경제",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxbWVjMVdVODhXclpsczl4UVptbHdfTWdFbHZoSV9pa1E2S0NRV2RrOFp6RjVNM05mRER6czYwUU1GYzB2UjJWUmMwLXU4NkpiYnpuVU1HUnpiZw?oc=5",
-    "pub": "2026-11-29T09:58:15+00:00"
+    "h": "순천 “우주-문화-생태로 경제도시 도약”",
+    "src": "동아일보",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HMXgzUmFObWZpd1RzNFpYcmlPa2Nydlc5cHRTMlR4SS1FYldnODQ1MXZqaHZ2ZFBpYUFMUXg3Y3ozU1gyTkNjR2JLZ0FMbU03TTdwbUNrZzZpLW5MS1IyNWVvQlIwcEZPMHlHRGkwVDYzbTFpcVHSAWZBVV95cUxPQjdkQjRaNmRKWFlNd0xEQ0xaemFwbW9wZ1l4SGJublRGVy1zcm5qanFocnlqV2dwRXRHaTZ0SXNxcllBdWl1ejFQQkdYTDNfV2NBU3ViOVI0WElnWG02elliLTVCT1E?oc=5",
+    "pub": "2026-11-30T19:30:00+00:00"
    },
    {
     "h": "한·인니 경제협력위 3년 만에 재개…경제협력 2.0 본격화",
@@ -149,6 +149,12 @@
     "src": "연합뉴스",
     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qaXNwZmZYLWdmZ2VwNnZ0R05aZ0hyRWJoeHJjMWpENFFhZnZMY1FoRFpUOTlMSVcyaVJkZllneFVkTWtkR0RrZmRsQllzaWE5ZjE2X2JCRlVWVlHSAWBBVV95cUxQeExUY0cxZmczX3gzWHM4S1dtNnZncmJlU1lmNXNwdHphMlRyVldsTTdHX05QREZhX0VaUVpSWTRKLUs2bUxSU2pMN0g3cW1BOWh6NzF5Z0tXOUdjQXR6VTk?oc=5",
     "pub": "2026-11-30T08:00:10+00:00"
+   },
+   {
+    "h": "코스피 상승률 10분 새 4.8→6.2% … 이유 봤더니",
+    "src": "한국경제",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5meFpKV09sMW52ZmhDN1ZLWkRRU1pmSjEzak1rYjF5NFRyYl9FM0RDME52ZXBkZ29ZbDluS1VzZmJUREhtRG5fNUI5MHFoZW9LODUxdGdmMzlZZw?oc=5",
+    "pub": "2026-11-30T08:04:53+00:00"
    },
    {
     "h": "김정은·시진핑 만나면 경제협력부터? 북·미 대화 논의?",
@@ -175,12 +181,6 @@
     "pub": "2026-11-30T12:40:07+00:00"
    },
    {
-    "h": "SK하이닉스, 美 오하이오 D램 팹 연내 착공 추진",
-    "src": "매일경제",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PS1dWamo4YlplUS1FV2tsUEZOcmR5UXRtdlM0bHRERmt2Z1lDMjhJUFNia3pUNndVTjNHc2JyaDZNdlIxU1FDUy05bzJqdkpOQ1dXcW1B?oc=5",
-    "pub": "2026-11-30T08:01:00+00:00"
-   },
-   {
     "h": "[인사] 한국농촌경제연구원",
     "src": "연합뉴스",
     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93blFBcnVtekRpeXpoaWc3ekZMV0ZEZ2YxS18yMHRwLXBwV3F6QUZjcjRqZDB6M1p6TTJfLUM0REJTUWN5dzdJdEQySjNSLWdHM1BFWi1EdWthRU3SAWBBVV95cUxQaTAzNDJLMjUwUFZYbjRDZVNQN1Iwb3FKX1BCZ1d0TC1zVnNvVGZpUTBNZVNNVlFSS2xrVHRVX09CQzNyWWdpVVhmTzBCdlFCaDdvQkVqSzRTWjhiSFdyNS0?oc=5",
@@ -188,6 +188,12 @@
    }
   ],
   "IT": [
+   {
+    "h": "[업체탐방/ ㈜맨엔텔] &quot;첨단 IT기술과 의료의 융합으로 미래를 열다&quot; |",
+    "src": "강원지방신문",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5BeWptaWxkOW4ySVB5ZVlyU3hjY2k0R0NJTnFmY1FHeDlqYWJQcExlUnJtTlhTVUhjQnFGWC1JYWREYm9fWTFOUFlKSFl1M2QxWmZDQllPazhKVGo3cWR0YmRSeHRteTdTWUM4RFF3?oc=5",
+    "pub": "2026-11-30T18:35:47+00:00"
+   },
    {
     "h": "[IT/과학기술] 한국 정부 지원 AI 에이전트 내달 출시… &#x27;피클(Pickle)&#x27;과 본격 경쟁 예고",
     "src": "굿모닝베트남미디어",
@@ -207,6 +213,12 @@
     "pub": "2026-11-30T05:29:33+00:00"
    },
    {
+    "h": "물류센터 신축 부담 커지자…IT·자동화 기술로 눈 돌리는 물류기업",
+    "src": "지디넷코리아",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QbU5aMnl5SlB1U2k1V0FxTnpGcmFXNjV2amthdndOdk1pbko4R1llaU54bTZiWWJzdU44ZkZSRnExTnR3Y3RIQ25BVm1fYW9CYjJuQUxR?oc=5",
+    "pub": "2026-11-29T00:00:01+00:00"
+   },
+   {
     "h": "SK브로드밴드, 와이파이 스스로 진단·조치하는 기술 특허 출원",
     "src": "이로운넷",
     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFByUGpvekJkZnlOQmZKbUV2UWRIOEtQelh0WEIwM3RvOGhaSXBhYWJLN2pUcjh1ZVpxQWthQUlCUUl4eDN1cmI3QnNneW9xM2t5cERWc0o0RWdzQnNFUFlwSzdqd2pNUQ?oc=5",
@@ -217,12 +229,6 @@
     "src": "더리포트",
     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1hdTdpWHBGS2pfWXJmTFM5NW43dzg5UllaVUFLdXN1VmNMSTY4aFpHRTlVWkNTSnZfXzI3bnkwXzE4aDhpZTdhWUZzNm9nMXltbEZpUUZVTGptaFF2eW05Z1ZkdklaZjZ3UU1YOGlR?oc=5",
     "pub": "2026-11-30T02:10:00+00:00"
-   },
-   {
-    "h": "물류센터 신축 부담 커지자…IT·자동화 기술로 눈 돌리는 물류기업",
-    "src": "지디넷코리아",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QbU5aMnl5SlB1U2k1V0FxTnpGcmFXNjV2amthdndOdk1pbko4R1llaU54bTZiWWJzdU44ZkZSRnExTnR3Y3RIQ25BVm1fYW9CYjJuQUxR?oc=5",
-    "pub": "2026-11-29T00:00:01+00:00"
    },
    {
     "h": "컨설팅업체 액센추어, 폭스바겐 엔지니어링 자회사 인수…피지컬 AI 노린다",
@@ -241,12 +247,6 @@
     "src": "중앙일보",
     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LUXJWN1NlR2RsVjNTd1VXaDNleWFPZko2VEtCY3hpbTR3aVM0Y3AzNDdNdlU5Mk53N29EcHpxRXFaY2xEcTIwbFFKenFPWGdEeDN2NTlB?oc=5",
     "pub": "2026-11-17T08:00:00+00:00"
-   },
-   {
-    "h": "삼성전자, 로봇 다리·손·두뇌 원천 기술 확보… “생산현장에 우선 상용화”",
-    "src": "Chosunbiz",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcUlfSklHNWh1SUxBQVZSY01HNU85cFdlUmg5NkJQR3FVX0c4RkM1V0V4dVVqUXNHd3lPSzNnUmh6blRzdWNtN2RkZnBmaUhrUEJ0R2p4S0xLLUdCblBDbDdrZHEyU05UdVpfbHk4ZDVaalRnN2VCZmNXU0s5TVVxd1RB0gGWAUFVX3lxTE1HNEZkbG5NcHRLeU50azlUTTVqY2RxdGVlUUdKQlBOREJMVVNwajZ1NjFTZzFnQlEwUmw2WWdNaWhxalJXSmZqV3ByTktvaVhTMHlkVHdMNEpwSVJBek9jd3d2ODFMdHVTRTF1Y0RwNE9hQWNJTGxxY3REUHFXTXhrNklzcHlhVUU2a1l2dHVDdlZwR044QQ?oc=5",
-    "pub": "2026-11-29T02:07:00+00:00"
    }
   ],
   "스포츠": [
