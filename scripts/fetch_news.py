@@ -12,6 +12,7 @@ CATS = {
     "경제": "https://news.google.com/rss/search?q=" + urllib.parse.quote("경제") + "&hl=ko&gl=KR&ceid=KR:ko",
     "IT": "https://news.google.com/rss/search?q=" + urllib.parse.quote("IT 기술") + "&hl=ko&gl=KR&ceid=KR:ko",
     "스포츠": "https://news.google.com/rss/search?q=" + urllib.parse.quote("스포츠") + "&hl=ko&gl=KR&ceid=KR:ko",
+    "연예": "https://news.google.com/rss/search?q=" + urllib.parse.quote("연예") + "&hl=ko&gl=KR&ceid=KR:ko",
 }
 
 def fetch(url):
