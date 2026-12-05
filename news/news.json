@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-05 23:20 KST",
+ "updated": "2026-12-05 23:24 KST",
  "cats": {
   "속보": [
    {
     "h": "[속보] 기상청＂울릉 시간당 100㎜ 상당 강한한 비＂",
     "src": "연합뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DUVlfQ0FJeDZlU2FKUVhoU3R3VG1ielZJUzRVYnlUc0dod2p0enpwODEweDdoQ2dUUlpFZUJpem01Y0d3LU5nVG1id3hWaWFKUTBCTW9fanlFMVFrMjByYdIBYEFVX3lxTE5DUVlfQ0FJeDZlU2FKUVhoU3R3VG1ielZJUzRVYnlUc0dod2p0enpwODEweDdoQ2dUUlpFZUJpem01Y0d3LU5nVG1id3hWaWFKUTBCTW9fanlFMVFrMjByYQ?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42d3l3a0VEd1ZVNk80d00tVzZXVV85a0pZVlNzYW5qQWFRWndwQ2lsSExobS12angwZmVNS216bU0wdHgtYkgtYVRaVVBqS2lSZFRnODJhU2VSRzDSAWBBVV95cUxOQ1FZX0NBSXg2ZVNhSlFYaFN0d1RtYnpWSVM0VWJ5VHNHaHdqdHp6cDgxMHg3aENnVFJaRWVCaXptNWNHdy1OZ1RtYnd4VmlhSlEwQk1vX2p5RTFRazIwcmE?oc=5",
     "pub": "2026-12-05T12:21:25+00:00"
    },
    {
@@ -27,12 +27,6 @@
     "pub": "2026-12-05T12:16:00+00:00"
    },
    {
-    "h": "[속보] 맨유, 경기도 못 뛸 위기! 복면 쓴 팬들 &#x27;충격 버막&#x27;...&quot;어디에도 가지 못하게 해라&quot; 시위→포체티노 직접 내렸다",
-    "src": "머니투데이",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xNEJSZEo2WWxJX2FLdThYY0pEWklUMHBlTmZsWUpuUjVSN016dkdteEJjWkFiakdxR1R3S0Q5elBsRkh5THNfMFAwWGlvMTdwb1pvNk9TQmtjN1ZGSW5UZVdxRVllN3BseUHSAW9BVV95cUxQcmFUT2tvc3dQN3JWVE1tQTE2ZVpMSXBKZXlmUC0xWko2cTlOU21RV29KalVGZGFyenNRdGhENml3ZXFhbkwySGJ4Tm95djl5VFotdUZEZ0Jmb3pZd21CNUZ5RDdGYjBRUUh2NjJYRkk?oc=5",
-    "pub": "2026-12-05T14:03:00+00:00"
-   },
-   {
     "h": "[속보] 대구 신천대로 가로등 쓰러져 차량 정체…북대구IC→침산교 방향 &quot;우회 당부&quot;",
     "src": "매일신문",
     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0xb0N0al80RjMyMFpHaXdyOHY4WjJHZjRWc3pzZ25SLWdjMmpqRDQyd3NKQ09wSUVBU2t0c0xOVTgzck9ON1BtYVl1Q3o3V3IzUTh5TmZTLUlNMUdHZmc1RHV3?oc=5",
@@ -51,21 +45,27 @@
     "pub": "2026-12-05T09:40:24+00:00"
    },
    {
+    "h": "[속보] 맨유, 경기도 못 뛸 위기! 복면 쓴 팬들 &#x27;충격 버막&#x27;...&quot;어디에도 가지 못하게 해라&quot; 시위→포체티노 직접 내렸다",
+    "src": "머니투데이",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xNEJSZEo2WWxJX2FLdThYY0pEWklUMHBlTmZsWUpuUjVSN016dkdteEJjWkFiakdxR1R3S0Q5elBsRkh5THNfMFAwWGlvMTdwb1pvNk9TQmtjN1ZGSW5UZVdxRVllN3BseUHSAW9BVV95cUxQcmFUT2tvc3dQN3JWVE1tQTE2ZVpMSXBKZXlmUC0xWko2cTlOU21RV29KalVGZGFyenNRdGhENml3ZXFhbkwySGJ4Tm95djl5VFotdUZEZ0Jmb3pZd21CNUZ5RDdGYjBRUUh2NjJYRkk?oc=5",
+    "pub": "2026-12-05T14:03:00+00:00"
+   },
+   {
     "h": "[속보] 李대통령 ＂사욕을 가치로 포장…극좌·극우선동 사익 연합 심각＂",
     "src": "한국경제TV",
     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5XUkd1ZzRMRHRHOElLenZHSkw2U1lCME9yT2MtaFZEZXh0U2NGMER3cW9hUVpIWFpuUVpqX3U4dTB2dVAyQ2JXeS1fWXNac3o2aXY0emwtVDVIV3BRZ21oRmFEM2J1MmZfM1gwQlMyV2c1ZTk2bU40?oc=5",
     "pub": "2026-12-05T12:36:00+00:00"
    },
    {
-    "h": "[속보] 기상청＂울릉 시간당 100㎜ 상당 강한 비…안전 확보해야＂",
-    "src": "서울경제",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vdU9ZZU5nM3FZN0RxZ1B0MlpqTkJBcUxLaXNiWGZ3TGxxMWdqNXJrN0pudXBTTjdhaGFZMXR6SW9yOUZuZmFjYVdod2dUbFQ3Q2fSAVNBVV95cUxNTTRCLWlrcVlvNmxJdUZIV3F6cGY1OEFMdnRfUVVQdnpaektFdVBrcDQyai1yOHJXcUZIdVZDbzQwUFVzTVlKZm53MzFCWlNNVUlZbw?oc=5",
-    "pub": "2026-12-05T12:39:27+00:00"
+    "h": "[속보] ‘대위기’ 리그 19위 맨유, 분노한 팬들 ‘버스 막기’ 시위 중···경기 시작 눈앞에 두고 발생한 ‘...",
+    "src": "스포츠경향",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GSzVpcHRGU3ZkeThMVFNVdUxzbVFYald1MjFFdG9uVVZLVlRVM0EzSm1heU9UeHh0SjI2d1FsTjZvMExfZkJEOVV1My1uQzZPZjZRUHM4QWE5c3BnSmfSAWNBVV95cUxOUlNwWnBoWjNMNTg2cU8wQlJhOHdYSjRJZ0h2ZDN4LTdmTkt2Q1NVVXd2dF9XQkd0Rk9nZUp5T3hCc29RdmRCeFd1SjdEd05zLVVIRUVqb25fYWFvUHF2MzVsT0k?oc=5",
+    "pub": "2026-12-05T13:40:00+00:00"
    }
   ],
   "종합": [
    {
-    "h": "수도권 곳곳 이례적 ‘겨울 폭우’... 12월 하루 강수량 기록 깼다",
+    "h": "이례적 겨울비... 수도권 곳곳서 12월 일강수량 경신",
     "src": "조선일보",
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWDI1Sm05QVZsc0EwSk5WellJckhOZ2czNFZvc015WjlLT1dyZ05mS2xMWGItbkw2V015Q0p0RDdLUHBaRDdTc3FhcHFwTjhINDJyLWhjdlQwOVdCWExqWDU4WmtJc0NWTDZ6aFU1cG1OZS1pcklWdDdMSW03dnRjSk9HTG9tUG1nZVU5MEE3a25CX1hIS0FR?oc=5",
     "pub": "2026-12-05T13:13:00+00:00"
@@ -77,10 +77,10 @@
     "pub": "2026-12-05T13:03:00+00:00"
    },
    {
-    "h": "이 대통령 &quot;극좌·극우 &#x27;사익 연합&#x27; 시도가 가장 심각한 문제&quot;",
-    "src": "MBC 뉴스",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1rZ0pnOWRNUTlsMFZsaEYzOWRPR3VNblVZWHMxRDhHLVV3N3pVRldqS3JIUXl6SEZ2eUs4UWZBOVhZMl9uc0toeWFSTG8ySG82SFU3ZUlZMlJGQjN6aWNWMTFaNzJvS3l1RkhiblpFVXM4aEJpYWJTVdIBeEFVX3lxTE1jUUFQNkhEWjBiOU93THdUczdnRnlLX3VyU1FTVTlNTWl3ZjREUFJsNHhVTnBlc3RQUlk0M214cmVRTmlfX2Y1Z2hZQkFXNDZBQ3haRlQ1eldPMS1GcF9CMXZxMkM3UlFVSGFZSmNtejVqMmlUR3dLNg?oc=5",
-    "pub": "2026-12-05T03:01:59+00:00"
+    "h": "이 대통령 “사욕을 가치로 포장…극좌·극우 만난 ‘사익연합’ 심각”",
+    "src": "경향신문",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hbk1FUmoxWHhpak1KSFJ6UVVyR0IyeWo2dlEwUFFWR3kwTnNFZ29UclpTREhTU0dfTXJPMXgxSXRNYkJPUU1ZejNXb0J5dHZxQkRIeUNZOUJ2d9IBX0FVX3lxTE1Sa3pCOFN0N0UzMDYxYlA3MjZPZnFLWVFacS1UenNGT2l2YnZIY29MeUtpRFNZY05rS1dJVnBFemprY19hYmdKZlNBX3p1bEFaRGFNNUZRQVZwQjdMX3BB?oc=5",
+    "pub": "2026-12-05T06:30:00+00:00"
    },
    {
     "h": "제주, 강풍에 전선 보호 덮개 파손…주택가·상가에 파편 날려",
@@ -98,7 +98,7 @@
     "h": "“더러운…” 한준호 ‘인종 비하’ 발언, 홍콩 언론도 보도",
     "src": "한겨레",
     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1DRGwzMVlFUjcxdTFpRWFnNnhZUGdtblEtckdVUXdmN1huN2hGT3NFdGc4TmZGdm5TRXdUUXRYQ29YUF9IaTJ1bUMyNXJ1cXpxcFlNb1NCYlk2WFRuMXpFMTN6LXJrR2xrNjN4UjBVTDZxZ2d2?oc=5",
-    "pub": "2026-12-05T13:01:00+00:00"
+    "pub": "2026-12-05T12:21:00+00:00"
    },
    {
     "h": "민주당 “내란 땐 침묵한 법원장들, 탄핵엔 단호히 반대···정치를 그만두라”",
@@ -119,10 +119,10 @@
     "pub": "2026-12-05T01:43:00+00:00"
    },
    {
-    "h": "한동훈 “‘조작제명’으로 모욕 겪었지만 복귀할 것... 보수, 합쳐야 이긴다”",
-    "src": "조선일보",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSHJtSzFoUWd6SkROekZwakJiMTFybkhxVmlRNGxFNUNFb2NiYTAxTEZUMko4SExNcnlIUjdWU2hmd0w1YkZFQTJvTjUtSGprUGtZWUxtRGpsb2hSR1hmcnRudVNBLXhVSnhtTmhIRmZpQThXMnN5N3c4U1Z5Ymt5TDVfSG5LUQ?oc=5",
-    "pub": "2026-12-05T06:55:20+00:00"
+    "h": "장동혁·한동훈, 오늘 각각 TK 찾아 &#x27;조희대 탄핵 추진&#x27; 규탄",
+    "src": "MBC 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5OMEtUTlAwbkMxVXJvU0oteTA4WXgxRFdxTXZKYm9Dd21kVEc3XzNYYXRNelhfWW5zZm93UVU3c0wwSkZfLXFWVnkwTmEyeVBBWG9xZnplZDNVZkJZSy03V2lCRjZuNVliU0xfZkQxU195czdNVDhTNdIBeEFVX3lxTE12TFI3SWgyZWtJZTVNTFlwNmJhNDNVbVB5SzE2Q3dObndlTXJmdVo3bXJPUTM4NmFMYXkwOHVzLUhaaHpvcDQ0YXM2dVJNYXQwZXprbl9WZ3FEZlV4ajhGOFg5RmF3cHg0cDZQbDkyV0trRXNOLUVYdQ?oc=5",
+    "pub": "2026-12-05T10:59:09+00:00"
    }
   ],
   "경제": [
@@ -349,10 +349,10 @@
     "pub": "2026-12-04T23:54:48+00:00"
    },
    {
-    "h": "백지영♥정석원, 한 달간 생이별 끝 재회..공항서 보자마자 입맞춤",
+    "h": "정석원, 한 달만 맛보는 백지영 집밥에 감탄..“감동이다, 고마워 여보”",
     "src": "미주중앙일보",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE00eVNsWDRnUy0zUWhmTWhydUwyS05zeFJGSTJtX1h1V0doNFhURDhSZkZCWjEtWExkTnlaenB1cjgxYzc4UGdXYlVaLUxrQkxhYTE0MTFzeDA4S2gzbGJLeF9R?oc=5",
-    "pub": "2026-12-05T02:58:00+00:00"
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBGcTFhYm13c2twZkxvNUtCdVNqWXkzbFVnVG9vNHdsOVBlQ01pS2F5YnBWTDZRd1puXzkyVzg4WTluQWR2enBKNk1vUUZQanlhc1VPZFNYN2ZiMmlwbVVfOWxn?oc=5",
+    "pub": "2026-12-05T03:21:00+00:00"
    },
    {
     "h": "[오늘의 운세] 12월 6일 일요일 (음력 10월 28일) 띠별 운세",
@@ -367,10 +367,10 @@
     "pub": "2026-12-05T13:08:00+00:00"
    },
    {
-    "h": "폭풍전야 ‘어벤져스:둠스데이’ 24시간만 예매량 32만장 돌파",
-    "src": "JTBC",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ORjl4UmNpOGFtOFVwcU5KM3V3ZU81dlhaVEZlNkJvUHROZ0pSTzdndTNuNHFsbG96bndnMjZieW5MUDVBU0hFcFF3Y0NVcTAxNUo3Wg?oc=5",
-    "pub": "2026-12-05T04:00:00+00:00"
+    "h": "[컬처인사이드] 김용빈 &quot;나의 성공, 돌아가신 할머니가 가장 기뻐할 것&quot;",
+    "src": "YTN",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUNmU0ZUN6VTcwUVRYOXJJV01WZlVwUmJ3WE1ESXpqcERZNzBNUmZVMzFXWW9RNVAwXzNxYjJTYlBPNy11b0w1ME1zUjhGMHRCUURVUExLVFhzUTl2Wnc?oc=5",
+    "pub": "2026-12-05T12:29:00+00:00"
    }
   ]
  }
