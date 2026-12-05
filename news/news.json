@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06 07:19 KST",
+ "updated": "2026-12-06 07:20 KST",
  "cats": {
   "속보": [
    {
@@ -21,16 +21,16 @@
     "pub": "2026-12-05T19:27:15+00:00"
    },
    {
+    "h": "[속보] 삼성전자 3분기 반도체 부문",
+    "src": "이투데이",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJcXh2ejJPSWdKVGVuTUtnMUJBaF8tLWdyM0RhZUhkM1hCVE4wSFBybHlFZEpYeXN3YjlHbjh1bWVEZ3VVYi1TVmdTeTR3aEFBdWY0Mlp3VjF2NFpfdDlkaUw5NjB6MG1r?oc=5",
+    "pub": "2026-12-05T20:39:17+00:00"
+   },
+   {
     "h": "[속보] 레바논 시위사태로 진압군 인력 80여명 부상--총리",
     "src": "뉴시스",
     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMOTJSM1FqLU5MVnRMSlI0THVKdTR1cURxVGVIcDlNVC1ZU2U4SlZocWwyLUR5VjI5d3YyLXNjdjllTV9tYmg2RXJ5X21IcGlBYnpNVGMyd19oQ0dDZEFfTFJ3?oc=5",
     "pub": "2026-12-05T21:58:24+00:00"
-   },
-   {
-    "h": "[속보] 올림픽공원 핸드볼경기장 내",
-    "src": "이투데이",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xVnJNejl2Q3dab0YyMzM4RlozSTNjMVp2cFpvT1RacUljMW1ra0pEaVo4N2xMTHdubEEydzJNaWhOYUNKX1VObUl2TWFldUUwMzVQaFJkS21IM2kxbllQZlp0dFVVZ3dn?oc=5",
-    "pub": "2026-12-05T18:11:42+00:00"
    },
    {
     "h": "속보: 팬들이 맨체스터 유나이티드 선수단 버스를 에워쌌습니다. 오후 10시에 예정된 코벤트리전이 연기될 수도 있습니다.",
@@ -45,6 +45,12 @@
     "pub": "2026-12-05T18:29:24+00:00"
    },
    {
+    "h": "[속보] 올림픽공원 핸드볼경기장 내",
+    "src": "이투데이",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xVnJNejl2Q3dab0YyMzM4RlozSTNjMVp2cFpvT1RacUljMW1ra0pEaVo4N2xMTHdubEEydzJNaWhOYUNKX1VObUl2TWFldUUwMzVQaFJkS21IM2kxbllQZlp0dFVVZ3dn?oc=5",
+    "pub": "2026-12-05T18:11:42+00:00"
+   },
+   {
     "h": "[속보] 李대통령 &quot;YS가 꿈꾼 해양강",
     "src": "이투데이",
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VckJ6V3dEX1pLMlRxRW9LUDlqcVNhNUNlekNQN1VFSlJ5c3BXU3Z3Y0VGZ3p4T0t0dkhxV29qbFVPQkhRa01Nc0RQNE9hd2lEa01kX2VQWmVDazJRdWtBZWNMWVp1N0FG?oc=5",
@@ -55,12 +61,6 @@
     "src": "이투데이",
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LVnRaUy1OSmc0UHUxWmlhVHhkRF9vWGU0eGc0LThLQ3VuLS1fRlhZbFh3cWNOV0JKOWhoczMyVkRGVk9qUGhyWUpvSmY3RjM1OWhUQXFiWmluSlhyT1kyeVNyRGtoNDVi?oc=5",
     "pub": "2026-12-05T18:14:15+00:00"
-   },
-   {
-    "h": "[속보] &#x27;미공개정보 주식거래&#x27; LG家",
-    "src": "이투데이",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpWHphR1YyZGx4QlJaN2d2bC1zWlFsSmV5UlBPSFlkRE9kUjhyLXM2aFVMM3pVbm50aXRTUFdzendLOU01S0w4amhaNGpkMnc0MW9udUFoQTVSVmo4QU1GdFVZSFNNeDhQ?oc=5",
-    "pub": "2026-12-05T17:47:13+00:00"
    }
   ],
   "종합": [
