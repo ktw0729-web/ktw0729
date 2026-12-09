@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Google News RSS를 서버(GitHub Actions)에서 받아 news/news.json으로 저장.
 브라우저는 같은 사이트의 JSON만 읽으므로 외부 중계(프록시) 없이 동작한다."""
+import re
 import json, html, os, sys, urllib.request, urllib.parse
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
@@ -39,11 +40,33 @@ def parse(xml_bytes, limit=10):
             break
     return out
 
+def toks(h):
+    # 같은 사건을 다룬 기사의 제목끼리 비교하기 위한 단어 집합 ([속보] 같은 머리표·기호 제외)
+    h = html.unescape(html.unescape(h))  # RSS 제목이 이중으로 이스케이프된 경우가 있음
+    h = re.sub(r"\[[^\]]*\]|\([^)]*\)", " ", h)
+    return {w for w in re.findall(r"[0-9A-Za-z가-힣.%]+", h) if len(w) >= 2}
+
+def same_story(a, b):
+    n = len(a & b)
+    return n >= 2 and n / min(len(a), len(b)) >= 0.4
+
+def pick(items, seen, n=10):
+    out = []
+    for it in items:
+        t = toks(it["h"])
+        if any(same_story(t, o) for o in seen):
+            continue
+        seen.append(t)
+        out.append(it)
+        if len(out) >= n:
+            break
+    return out
+
 def main():
-    cats, failed = {}, []
+    cats, failed, seen = {}, [], []  # seen: 앞 탭에서 이미 나온 기사(탭 간 중복 제거)
     for name, url in CATS.items():
         try:
-            items = parse(fetch(url))
+            items = pick(parse(fetch(url), limit=100), seen)
             if not items:
                 raise ValueError("empty")
             cats[name] = items
