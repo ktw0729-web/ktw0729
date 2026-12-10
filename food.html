@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>맛집·카페 찾기</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, "Malgun Gothic", sans-serif; height: 100dvh; display: flex; flex-direction: column; }
+  header { display: flex; gap: 6px; padding: 8px; background: #fff; border-bottom: 1px solid #ddd; }
+  header button { flex: 1; padding: 10px; border: 1px solid #ccc; border-radius: 8px; background: #f5f5f5; font-size: 15px; }
+  header button.on { background: #fee500; border-color: #e0c800; font-weight: bold; }
+  #map { flex: 1; position: relative; min-height: 50%; }
+  #research, #locate { position: absolute; z-index: 10; border: none; border-radius: 20px; box-shadow: 0 2px 6px rgba(0,0,0,.3); font-size: 14px; }
+  #research { top: 10px; left: 50%; transform: translateX(-50%); padding: 9px 16px; background: #2b6cff; color: #fff; display: none; }
+  #research:disabled { background: #888; }
+  #locate { bottom: 14px; right: 10px; width: 44px; height: 44px; background: #fff; font-size: 20px; }
+  #list { height: 38%; overflow-y: auto; margin: 0; padding: 0; list-style: none; border-top: 1px solid #ddd; }
+  #list li { padding: 10px 12px; border-bottom: 1px solid #eee; }
+  #list .name { font-weight: bold; cursor: pointer; }
+  #list .meta { color: #666; font-size: 13px; margin: 3px 0 6px; }
+  #list a { display: inline-block; margin-right: 6px; padding: 4px 10px; border-radius: 6px; font-size: 13px; text-decoration: none; color: #000; }
+  .kakao { background: #fee500; } .naver { background: #03c75a; color: #fff !important; }
+  #status { padding: 8px 12px; color: #555; font-size: 13px; background: #fafafa; }
+  footer { font-size: 11px; color: #999; padding: 4px 12px; }
+</style>
+</head>
+<body>
+<header>
+  <button data-code="FD6" class="on">🍚 맛집</button>
+  <button data-code="CE7">☕ 카페</button>
+</header>
+<div id="map">
+  <button id="research">🔄 이 지역 다시검색</button>
+  <button id="locate" aria-label="내 위치로 이동">📍</button>
+</div>
+<div id="status">불러오는 중…</div>
+<ul id="list"></ul>
+<footer>장소 검색: 카카오맵 오픈 API · 평점은 각 링크에서 확인</footer>
+
+<script>
+// Kakao JS 키는 도메인 제한으로 보호되므로 브라우저에 보관해도 됨
+let KEY = localStorage.getItem('kakaoJsKey');
+if (!KEY) {
+  KEY = (prompt('카카오 JavaScript 키를 입력하세요 (한 번만 입력)') || '').trim();
+  if (KEY) localStorage.setItem('kakaoJsKey', KEY);
+}
+const s = document.createElement('script');
+s.src = `https://dapi.kakao.com/v2/maps/sdk.js?appkey=${encodeURIComponent(KEY)}&libraries=services&autoload=false`;
+s.onload = () => kakao.maps.load(init);
+s.onerror = () => {
+  localStorage.removeItem('kakaoJsKey');
+  document.getElementById('status').textContent = '지도 로딩 실패: 키 또는 도메인 등록을 확인하세요. 새로고침하면 키를 다시 묻습니다.';
+};
+document.head.appendChild(s);
+
+const MAX_LEVEL = 6; // 이보다 축소하면 결과 45개 한도 때문에 일부만 보임
+const esc = t => String(t).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+function init() {
+  const $ = id => document.getElementById(id);
+  const map = new kakao.maps.Map($('map'), { center: new kakao.maps.LatLng(36.3504, 127.3845), level: 4 });
+  const ps = new kakao.maps.services.Places();
+  const info = new kakao.maps.InfoWindow({ removable: true });
+  let code = 'FD6', markers = [], places = [], searchId = 0;
+
+  function search() {
+    if (map.getLevel() > MAX_LEVEL) { $('status').textContent = '지도를 조금 더 확대한 뒤 다시검색하세요.'; $('research').style.display = 'block'; return; }
+    const id = ++searchId;
+    markers.forEach(m => m.setMap(null)); markers = []; places = []; $('list').innerHTML = '';
+    $('research').style.display = 'none';
+    $('status').textContent = '검색 중…';
+    ps.categorySearch(code, (data, st, page) => {
+      if (id !== searchId) return; // 새 검색이 시작되면 이전 결과 무시
+      if (st === kakao.maps.services.Status.ZERO_RESULT) { $('status').textContent = '이 지역에 결과가 없습니다.'; return; }
+      if (st !== kakao.maps.services.Status.OK) { $('status').textContent = '검색 오류가 발생했습니다.'; return; }
+      data.forEach(add);
+      $('status').textContent = `${places.length}곳` + (page.hasNextPage ? ' (더 불러오는 중…)' : (page.totalCount > places.length ? ` / 전체 ${page.totalCount}곳 중 최대 45곳만 표시 — 확대하면 더 정확` : ''));
+      if (page.hasNextPage) page.nextPage();
+    }, { useMapBounds: true });
+  }
+
+  function add(p) {
+    const pos = new kakao.maps.LatLng(p.y, p.x);
+    const m = new kakao.maps.Marker({ map, position: pos, title: p.place_name });
+    const show = () => { info.setContent(`<div style="padding:6px 8px;font-size:13px;white-space:nowrap">${esc(p.place_name)}</div>`); info.open(map, m); };
+    kakao.maps.event.addListener(m, 'click', show);
+    markers.push(m); places.push(p);
+    const naver = 'https://map.naver.com/p/search/' + encodeURIComponent(p.place_name + ' ' + (p.road_address_name || p.address_name));
+    const li = document.createElement('li');
+    li.innerHTML = `<div class="name">${esc(p.place_name)}</div>
+      <div class="meta">${esc(p.category_name.split(' > ').slice(1).join(' > '))} · ${esc(p.road_address_name || p.address_name)}${p.phone ? ' · ' + esc(p.phone) : ''}</div>
+      <a class="kakao" href="${esc(p.place_url)}" target="_blank" rel="noopener">카카오맵 평점</a>
+      <a class="naver" href="${esc(naver)}" target="_blank" rel="noopener">네이버 평점</a>`;
+    li.querySelector('.name').onclick = () => { map.panTo(pos); show(); };
+    $('list').appendChild(li);
+  }
+
+  document.querySelectorAll('header button').forEach(b => b.onclick = () => {
+    document.querySelectorAll('header button').forEach(x => x.classList.toggle('on', x === b));
+    code = b.dataset.code; search();
+  });
+  $('research').onclick = search;
+  kakao.maps.event.addListener(map, 'dragend', () => $('research').style.display = 'block');
+  kakao.maps.event.addListener(map, 'zoom_changed', () => $('research').style.display = 'block');
+
+  let me;
+  function locate(first) {
+    if (!navigator.geolocation) { if (first) search(); else alert('이 브라우저는 위치 기능을 지원하지 않습니다.'); return; }
+    navigator.geolocation.getCurrentPosition(g => {
+      const pos = new kakao.maps.LatLng(g.coords.latitude, g.coords.longitude);
+      if (me) me.setPosition(pos); else me = new kakao.maps.Circle({ map, center: pos, radius: 15, strokeWeight: 3, strokeColor: '#fff', fillColor: '#2b6cff', fillOpacity: 1 });      map.setLevel(4); map.setCenter(pos); search();
+    }, () => { if (first) search(); else alert('위치 권한을 허용해 주세요.'); }, { enableHighAccuracy: true, timeout: 8000 });
+  }
+  $('locate').onclick = () => locate(false);
+  locate(true);
+}
+</script>
+</body>
+</html>
