@@ -548,7 +548,7 @@
         .then(function (md) { render(md, box, upd, stack); })
         .catch(function () { box.textContent = "파일을 불러오지 못했습니다. 잠시 후 새로고침해 주세요."; });
     }
-    load("latest.md", "g2bBody", "g2bUpdated");
+    load("latest.md", "g2bBody", "g2bUpdated", true);
     load("extra.md", "g2bExtraBody", "g2bExtraUpdated", true);
   })();
   </script>
