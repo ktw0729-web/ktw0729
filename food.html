@@ -52,18 +52,13 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('food-sw.js')
 let installEvt;
 addEventListener('beforeinstallprompt', e => { e.preventDefault(); installEvt = e; document.getElementById('install').hidden = false; });
 addEventListener('appinstalled', () => document.getElementById('install').hidden = true);
-// Kakao JS 키는 도메인 제한으로 보호되므로 브라우저에 보관해도 됨
-let KEY = localStorage.getItem('kakaoJsKey');
-if (!KEY) {
-  KEY = (prompt('카카오 JavaScript 키를 입력하세요 (한 번만 입력)') || '').trim();
-  if (KEY) localStorage.setItem('kakaoJsKey', KEY);
-}
+// Kakao JS 키는 등록한 도메인에서만 작동하므로 공개 코드에 넣어도 됨
+const KEY = 'bd6058d468507b3f104787dab487f4ee';
 const s = document.createElement('script');
 s.src = `https://dapi.kakao.com/v2/maps/sdk.js?appkey=${encodeURIComponent(KEY)}&libraries=services&autoload=false`;
 s.onload = () => kakao.maps.load(init);
 s.onerror = () => {
-  localStorage.removeItem('kakaoJsKey');
-  document.getElementById('status').textContent = '지도 로딩 실패: 키 또는 도메인 등록을 확인하세요. 새로고침하면 키를 다시 묻습니다.';
+  document.getElementById('status').textContent = '지도 로딩 실패: 카카오 디벨로퍼스의 도메인 등록·카카오맵 사용 설정을 확인하세요.';
 };
 document.head.appendChild(s);
 
