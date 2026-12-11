@@ -4,6 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>오늘의 브리핑</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#1E1B16">
+<link rel="apple-touch-icon" href="icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -551,6 +554,10 @@
     load("latest.md", "g2bBody", "g2bUpdated", true);
     load("extra.md", "g2bExtraBody", "g2bExtraUpdated", true);
   })();
+  </script>
+  <script>
+  // 설치 가능 조건용 최소 서비스워커(캐시 없음, 항상 네트워크). 맛집 페이지와 같은 파일을 쓴다.
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('food-sw.js');
   </script>
   <!-- ===== /추가 ===== -->
 
