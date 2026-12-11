@@ -77,7 +77,7 @@ function init() {
   const BRANDS = ['스타벅스','메가MGC','메가커피','컴포즈','이디야','투썸','빽다방','할리스','폴바셋','커피빈','엔제리너스','파스쿠찌','탐앤탐스','더벤티','매머드','공차','커피베이','요거프레소','카페베네','드롭탑','블루보틀','감성커피','텐퍼센트','하삼동','커피에반하다','바나프레소','셀렉토','달콤커피','토프레소','더리터','카페봄봄','빈스빈스','그라찌에','커피스미스','팀홀튼','던킨','설빙','디저트39','와플대학','벌크커피','블루샥','청자다방','카페게이트','읍천리','우지커피','커피명가','봉명동내커피','커피니','해이커피'];
   const isChain = n => { n = n.replace(/\s/g, '').toLowerCase(); return BRANDS.some(b => n.includes(b.toLowerCase())); };
   const CAFE = ['전체', '프랜차이즈', '개인카페'];
-  let cafe = '', sub = '', code = 'FD6', markers = [], places = [], searchId = 0;
+  let locNote = '', cafe = '', sub = '', code = 'FD6', markers = [], places = [], searchId = 0;
 
   function search() {
     if (map.getLevel() > MAX_LEVEL) { $('status').textContent = '지도를 조금 더 확대한 뒤 다시검색하세요.'; $('research').style.display = 'block'; return; }
@@ -94,6 +94,7 @@ function init() {
           .filter(p => code !== 'CE7' || !cafe || (cafe === '프랜차이즈') === isChain(p.place_name)).forEach(add);
       if (!places.length && !page.hasNextPage) { $('status').textContent = '이 지역에 결과가 없습니다.'; return; }
       $('status').textContent = `${places.length}곳` + (page.hasNextPage ? ' (더 불러오는 중…)' : (page.totalCount > places.length ? ` / 전체 ${page.totalCount}곳 중 최대 45곳만 표시 — 확대하면 더 정확` : ''));
+      $('status').textContent += locNote;
       if (page.hasNextPage) page.nextPage();
     };
     const opt = { useMapBounds: true, bounds: map.getBounds() };
@@ -147,8 +148,8 @@ function init() {
     navigator.geolocation.getCurrentPosition(g => {
       const pos = new kakao.maps.LatLng(g.coords.latitude, g.coords.longitude);
       try { localStorage.setItem('foodLastPos', JSON.stringify([g.coords.latitude, g.coords.longitude])); } catch (e) {}
-      if (me) me.setPosition(pos); else me = new kakao.maps.Circle({ map, center: pos, radius: 15, strokeWeight: 3, strokeColor: '#fff', fillColor: '#2b6cff', fillOpacity: 1 });      map.setLevel(4); map.setCenter(pos); search();
-    }, () => { if (first) { search(); $('status').textContent += ' · 내 위치를 못 가져와 ' + (last ? '마지막 위치' : '대전시청') + ' 기준으로 표시'; } else alert('위치를 가져오지 못했습니다. 브라우저 설정에서 이 사이트의 위치 권한을 허용해 주세요. (카카오톡·네이버 앱 안 브라우저에서는 안 될 수 있어 크롬·삼성인터넷으로 열어 주세요)'); }, first ? { maximumAge: 600000, timeout: 10000 } : { enableHighAccuracy: true, timeout: 10000 });
+      if (me) me.setPosition(pos); else me = new kakao.maps.Circle({ map, center: pos, radius: 15, strokeWeight: 3, strokeColor: '#fff', fillColor: '#2b6cff', fillOpacity: 1 });      locNote = ''; map.setLevel(4); map.setCenter(pos); search();
+    }, () => { if (first) { locNote = ' · 내 위치를 못 가져와 ' + (last ? '마지막 위치' : '대전시청') + ' 기준'; search(); } else alert('위치를 가져오지 못했습니다. 브라우저 설정에서 이 사이트의 위치 권한을 허용해 주세요. (카카오톡·네이버 앱 안 브라우저에서는 안 될 수 있어 크롬·삼성인터넷으로 열어 주세요)'); }, first ? { maximumAge: 600000, timeout: 10000 } : { enableHighAccuracy: true, timeout: 10000 });
   }
   $('locate').onclick = () => locate(false);
   locate(true);
