@@ -36,6 +36,7 @@
   <button data-code="FD6" class="on">🍚 맛집</button>
   <button data-code="CE7">☕ 카페</button>
   <button id="locate" class="loc">📍 내 위치</button>
+  <button id="install" hidden onclick="installEvt && installEvt.prompt()">📲 설치</button>
 </header>
 <div id="sub"></div>
 <div id="map">
@@ -46,7 +47,11 @@
 <footer>장소 검색: 카카오맵 오픈 API · 평점은 각 링크에서 확인</footer>
 
 <script>
-if ('serviceWorker' in navigator) navigator.serviceWorker.register('food-sw.js', { scope: './food' });
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('food-sw.js');
+// 설치 가능해지면 상단에 설치 버튼 표시
+let installEvt;
+addEventListener('beforeinstallprompt', e => { e.preventDefault(); installEvt = e; document.getElementById('install').hidden = false; });
+addEventListener('appinstalled', () => document.getElementById('install').hidden = true);
 // Kakao JS 키는 도메인 제한으로 보호되므로 브라우저에 보관해도 됨
 let KEY = localStorage.getItem('kakaoJsKey');
 if (!KEY) {
