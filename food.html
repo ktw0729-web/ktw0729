@@ -23,6 +23,7 @@
 
   #list { height: 38%; overflow-y: auto; margin: 0; padding: 0; list-style: none; border-top: 1px solid #ddd; }
   #list li { padding: 10px 12px; border-bottom: 1px solid #eee; }
+  #list li.sel { background: #fff8c4; }
   #list .name { font-weight: bold; cursor: pointer; }
   #list .meta { color: #666; font-size: 13px; margin: 3px 0 6px; }
   #list a { display: inline-block; margin-right: 6px; padding: 4px 10px; border-radius: 6px; font-size: 13px; text-decoration: none; color: #000; }
@@ -106,7 +107,12 @@ function init() {
     const pos = new kakao.maps.LatLng(p.y, p.x);
     const m = new kakao.maps.Marker({ map, position: pos, title: p.place_name });
     const show = () => { info.setContent(`<div style="padding:6px 8px;font-size:13px;white-space:nowrap">${esc(p.place_name)}</div>`); info.open(map, m); };
-    kakao.maps.event.addListener(m, 'click', show);
+    // 마커를 누르면 아래 목록에서 그 업체로 스크롤하고 강조
+    kakao.maps.event.addListener(m, 'click', () => {
+      show();
+      document.querySelectorAll('#list li.sel').forEach(x => x.classList.remove('sel'));
+      li.classList.add('sel'); li.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    });
     markers.push(m); places.push(p);
     const naver = 'https://map.naver.com/p/search/' + encodeURIComponent(p.place_name + ' ' + (p.road_address_name || p.address_name));
     const li = document.createElement('li');
