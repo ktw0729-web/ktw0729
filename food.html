@@ -4,6 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>맛집·카페 찾기</title>
+<link rel="manifest" href="food.webmanifest">
+<meta name="theme-color" content="#fee500">
+<link rel="apple-touch-icon" href="food-icon-192.png">
 <style>
   * { box-sizing: border-box; }
   body { margin: 0; font-family: -apple-system, "Malgun Gothic", sans-serif; height: 100dvh; display: flex; flex-direction: column; }
@@ -43,6 +46,7 @@
 <footer>장소 검색: 카카오맵 오픈 API · 평점은 각 링크에서 확인</footer>
 
 <script>
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('food-sw.js', { scope: './food' });
 // Kakao JS 키는 도메인 제한으로 보호되므로 브라우저에 보관해도 됨
 let KEY = localStorage.getItem('kakaoJsKey');
 if (!KEY) {
