@@ -67,7 +67,9 @@ const esc = t => String(t).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>'
 
 function init() {
   const $ = id => document.getElementById(id);
-  const map = new kakao.maps.Map($('map'), { center: new kakao.maps.LatLng(36.3504, 127.3845), level: 4 });
+  // 위치를 받기 전까지는 마지막으로 확인한 내 위치(없으면 대전시청)에서 시작
+  let last; try { last = JSON.parse(localStorage.getItem('foodLastPos')); } catch (e) {}
+  const map = new kakao.maps.Map($('map'), { center: new kakao.maps.LatLng(...(last || [36.3504, 127.3845])), level: 4 });
   const ps = new kakao.maps.services.Places(map); // useMapBounds는 map을 넘겨야 동작
   const info = new kakao.maps.InfoWindow({ removable: true });
   const SUBS = ['전체', '한식', '중식', '일식', '양식', '분식', '치킨', '패스트푸드', '아시아음식', '술집'];
@@ -144,8 +146,9 @@ function init() {
     if (!navigator.geolocation) { if (first) search(); else alert('이 브라우저는 위치 기능을 지원하지 않습니다.'); return; }
     navigator.geolocation.getCurrentPosition(g => {
       const pos = new kakao.maps.LatLng(g.coords.latitude, g.coords.longitude);
+      try { localStorage.setItem('foodLastPos', JSON.stringify([g.coords.latitude, g.coords.longitude])); } catch (e) {}
       if (me) me.setPosition(pos); else me = new kakao.maps.Circle({ map, center: pos, radius: 15, strokeWeight: 3, strokeColor: '#fff', fillColor: '#2b6cff', fillOpacity: 1 });      map.setLevel(4); map.setCenter(pos); search();
-    }, () => { if (first) search(); else alert('위치를 가져오지 못했습니다. 브라우저 설정에서 이 사이트의 위치 권한을 허용해 주세요. (카카오톡·네이버 앱 안 브라우저에서는 안 될 수 있어 크롬·삼성인터넷으로 열어 주세요)'); }, { enableHighAccuracy: true, timeout: 8000 });
+    }, () => { if (first) { search(); $('status').textContent += ' · 내 위치를 못 가져와 ' + (last ? '마지막 위치' : '대전시청') + ' 기준으로 표시'; } else alert('위치를 가져오지 못했습니다. 브라우저 설정에서 이 사이트의 위치 권한을 허용해 주세요. (카카오톡·네이버 앱 안 브라우저에서는 안 될 수 있어 크롬·삼성인터넷으로 열어 주세요)'); }, first ? { maximumAge: 600000, timeout: 10000 } : { enableHighAccuracy: true, timeout: 10000 });
   }
   $('locate').onclick = () => locate(false);
   locate(true);
