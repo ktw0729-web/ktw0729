@@ -73,25 +73,27 @@ function init() {
   const map = new kakao.maps.Map($('map'), { center: new kakao.maps.LatLng(...(last || [36.3504, 127.3845])), level: 4 });
   const ps = new kakao.maps.services.Places(map); // useMapBounds는 map을 넘겨야 동작
   const info = new kakao.maps.InfoWindow({ removable: true });
-  const SUBS = ['전체', '한식', '중식', '일식', '양식', '분식', '치킨', '패스트푸드', '아시아음식', '술집'];
+  const SUBS = ['전체', '한식', '중식', '일식', '양식', '분식', '치킨', '패스트푸드', '아시아음식', '술집', '회·수산'];
+  const SEA = '회·수산', SEA_RE = /회|수산|해물|생선/; // 카카오가 음식점이 아닌 수산물 판매로 등록한 횟집까지 포함
   // shortcut: 이름에 브랜드가 들어가면 프랜차이즈로 봄. 목록에 없는 브랜드는 개인카페로 잘못 분류됨 → 발견 시 추가
   const BRANDS = ['스타벅스','메가MGC','메가커피','컴포즈','이디야','투썸','빽다방','할리스','폴바셋','커피빈','엔제리너스','파스쿠찌','탐앤탐스','더벤티','매머드','공차','커피베이','요거프레소','카페베네','드롭탑','블루보틀','감성커피','텐퍼센트','하삼동','커피에반하다','바나프레소','셀렉토','달콤커피','토프레소','더리터','카페봄봄','빈스빈스','그라찌에','커피스미스','팀홀튼','던킨','설빙','디저트39','와플대학','벌크커피','블루샥','청자다방','카페게이트','읍천리','우지커피','커피명가','봉명동내커피','커피니','해이커피'];
   const isChain = n => { n = n.replace(/\s/g, '').toLowerCase(); return BRANDS.some(b => n.includes(b.toLowerCase())); };
   const CAFE = ['전체', '프랜차이즈', '개인카페'];
+  const seen = new Set();
   let locNote = '', cafe = '', sub = '', code = 'FD6', markers = [], places = [], searchId = 0;
 
   function search() {
     if (map.getLevel() > MAX_LEVEL) { $('status').textContent = '지도를 조금 더 확대한 뒤 다시검색하세요.'; $('research').style.display = 'block'; return; }
     const id = ++searchId;
-    markers.forEach(m => m.setMap(null)); markers = []; places = []; $('list').innerHTML = '';
+    markers.forEach(m => m.setMap(null)); markers = []; places = []; seen.clear(); $('list').innerHTML = '';
     $('research').style.display = 'none';
     $('status').textContent = '검색 중…';
     const cb = (data, st, page) => {
       if (id !== searchId) return; // 새 검색이 시작되면 이전 결과 무시
-      if (st === kakao.maps.services.Status.ZERO_RESULT) { $('status').textContent = '이 지역에 결과가 없습니다.'; return; }
+      if (st === kakao.maps.services.Status.ZERO_RESULT) { if (!places.length) $('status').textContent = '이 지역에 결과가 없습니다.'; return; }
       if (st !== kakao.maps.services.Status.OK) { $('status').textContent = '검색 오류가 발생했습니다.'; return; }
       // 키워드 검색은 이름에만 걸린 곳도 섞이므로 카카오 분류(2단계)로 한 번 더 거름
-      data.filter(p => code !== 'FD6' || !sub || p.category_name.split(' > ')[1] === sub)
+      data.filter(p => code !== 'FD6' || !sub || (sub === SEA ? SEA_RE.test(p.category_name) : p.category_name.split(' > ')[1] === sub))
           .filter(p => code !== 'CE7' || !cafe || (cafe === '프랜차이즈') === isChain(p.place_name)).forEach(add);
       if (!places.length && !page.hasNextPage) { $('status').textContent = '이 지역에 결과가 없습니다.'; return; }
       $('status').textContent = `${places.length}곳` + (page.hasNextPage ? ' (더 불러오는 중…)' : (page.totalCount > places.length ? ` / 전체 ${page.totalCount}곳 중 최대 45곳만 표시 — 확대하면 더 정확` : ''));
@@ -99,11 +101,13 @@ function init() {
       if (page.hasNextPage) page.nextPage();
     };
     const opt = { useMapBounds: true, bounds: map.getBounds() };
-    if (code === 'FD6' && sub) ps.keywordSearch(sub, cb, { ...opt, category_group_code: 'FD6' });
+    if (sub === SEA && code === 'FD6') ['횟집', '수산'].forEach(q => ps.keywordSearch(q, cb, opt));
+    else if (code === 'FD6' && sub) ps.keywordSearch(sub, cb, { ...opt, category_group_code: 'FD6' });
     else ps.categorySearch(code, cb, opt);
   }
 
   function add(p) {
+    if (seen.has(p.id)) return; seen.add(p.id); // 여러 키워드 검색에서 같은 곳 중복 방지
     const pos = new kakao.maps.LatLng(p.y, p.x);
     const m = new kakao.maps.Marker({ map, position: pos, title: p.place_name });
     const show = () => { info.setContent(`<div style="padding:6px 8px;font-size:13px;white-space:nowrap">${esc(p.place_name)}</div>`); info.open(map, m); };
