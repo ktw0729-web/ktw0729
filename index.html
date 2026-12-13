@@ -546,7 +546,7 @@
     }
     function load(file, boxId, updId, stack) {
       var box = document.getElementById(boxId), upd = document.getElementById(updId);
-      fetch("https://raw.githubusercontent.com/ktw0729-web/7am-briefing/main/g2b/" + file, { cache: "no-store" })
+      fetch("https://raw.githubusercontent.com/ktw0729-web/7am-briefing/main/g2b/" + file + "?t=" + Date.now(), { cache: "no-store" })
         .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
         .then(function (md) { render(md, box, upd, stack); })
         .catch(function () { box.textContent = "파일을 불러오지 못했습니다. 잠시 후 새로고침해 주세요."; });
