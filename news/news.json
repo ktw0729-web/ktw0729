@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 14:20 KST",
+ "updated": "2026-12-18 14:26 KST",
  "cats": {
   "속보": [
    {
@@ -9,16 +9,22 @@
     "pub": "2026-12-18T02:45:25+00:00"
    },
    {
-    "h": "[속보] 대동 “서울회생법원에 회생절차 개시 신청”",
-    "src": "중앙일보",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tbHBEN2F5UTRRM1RldzNvU3U2MGN2V2xSdlhNakdhT09rYVVIVkdrR0JNU3AwTDEtMHFrbmxjU0ZfcVBTbUxJbU90c0ZxSXZBSU1QbkZB?oc=5",
-    "pub": "2026-12-18T04:41:57+00:00"
-   },
-   {
     "h": "[속보]정성호 “조희대 탄핵 기각되면 김민석 책임질 수밖에”",
     "src": "문화일보",
     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBTQ2doYnVWWExtMnFoTUFrdFkyRzdiN1hHMEtNQmpRdUlLazF1TmMwdURtYlJVTmRES1J6U2VzcXhpV1U3ZTQ5LUc3ZDZkVmIw?oc=5",
     "pub": "2026-12-18T03:58:22+00:00"
+   },
+   {
+    "h": "[속보] 일본은행, 기준금리 1.5%로 인상…31년 만에 최고",
+    "src": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94T0ZWd21lVUZIOGx6ZW5sM1JPRW9YN2ZUaDJNX0tFb0VTMlBDMEtVVEdNWnBHRTA3TVdkdE1ra25NWEpvVzkzcHhjc1lqdUVFLXg2TnJzR0hKS0XSAWBBVV95cUxPU1hjU2d3ckVhY3pTNkxEdTBGMjNIZDRFNS1zVUhvd3BMcUgzczdCbndablBISmlwdjZNcFNfR2MwcnN0VWZsZXo3akVMVm4zWmNnemRVU3dISEdodE9GaUs?oc=5",
+    "pub": "2026-12-18T02:57:48+00:00"
+   },
+   {
+    "h": "[속보] 대동 “서울회생법원에 회생절차 개시 신청”",
+    "src": "중앙일보",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tbHBEN2F5UTRRM1RldzNvU3U2MGN2V2xSdlhNakdhT09rYVVIVkdrR0JNU3AwTDEtMHFrbmxjU0ZfcVBTbUxJbU90c0ZxSXZBSU1QbkZB?oc=5",
+    "pub": "2026-12-18T04:41:57+00:00"
    },
    {
     "h": "[속보] 이 대통령 지지율 31% 기록...부정평가 경제 11%, 부동산 6% [한국갤럽]",
@@ -33,10 +39,16 @@
     "pub": "2026-12-18T05:08:00+00:00"
    },
    {
-    "h": "[속보] 일본은행, 기준금리 1.5%로 인상…31년 만에 최고",
-    "src": "전남일보|진일보",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBvSTJlSXlLVG9xUWoyYmp5TFZfUXB5OWxGTWxTS0dTUkJqZmF6NzNmWTRrRy04TngyVXdJM2pjcFFXQjN3a2dJaEpsVG04YVV1UGVpWWszN1lwWk9yTmJDS096aldzVS1xcWlISTg2MA?oc=5",
-    "pub": "2026-12-18T02:59:37+00:00"
+    "h": "ICE 알래스카 항공사 직원까지 밀치고 부녀 체포 &gt; 시애틀 뉴스/핫이슈",
+    "src": "SeattleN",
+    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBYSC1ySW5pRmRaUTFEanZIeDBxYVNvUVNOWFBnbF9qeTREX3BFRWtYSGFlWnc1VDJMSDBVWURXZERwRmI4TjRjVmF3?oc=5",
+    "pub": "2026-12-18T00:49:01+00:00"
+   },
+   {
+    "h": "[속보] 영아 학대살해 ’해든이 사건’ 친모 징역 35년",
+    "src": "연합뉴스TV",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpZnRIdm9CcTBHRUdES2VSRnlfLTI0Z1lnalFlaUlXM1BFN0d4SFg2ZzlQaG82VXdWRDZHeUdOd3YxaC1TcHF2clFoTV9SQ1ljVXpKamI4ZlFpXzJRUVRycEs1RzJRa3M?oc=5",
+    "pub": "2026-12-18T02:01:00+00:00"
    },
    {
     "h": "[속보] 대법, &#x27;국회 위증&#x27; 임성근 사건 무죄 취지 파기환송",
@@ -49,18 +61,6 @@
     "src": "문화일보",
     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5YUlNDa3F6OWpvaFhkQ2pBalBWdmJiT3ExSVF3b0Y3NTRSa0dWUkx2a0czRzFoeGFyQmxWNjRaOTRsLVpWdjJwMXZoM182SDBU?oc=5",
     "pub": "2026-12-18T04:48:42+00:00"
-   },
-   {
-    "h": "[속보]정부, 텍사스 가스발전소에 76억달러 추가 송금키로···누적액 100억달러",
-    "src": "경향신문",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JQXZISFh2SVRfZ3dtbUJ1OUtTeWVvN253ZF9sTjBla1NPaFp3NmcxSlkwa0xQSmFBZFVOY282ZjIteGJRYnFQMjNnMU9DcWF2ek1uTnY1YkRfZ9IBX0FVX3lxTE9hem9LVmljUW5sOFBqWnlSdWFkLVRCZUNaWFJIX1FZanBsay1uS3hINUZzMnlodFc3U19hYkQzTFJpTl80cElnRWQ0ZlZCRGpCcXFQcmRqUE43Y3FRcXdR?oc=5",
-    "pub": "2026-12-18T02:28:00+00:00"
-   },
-   {
-    "h": "[속보] 영아 학대살해 ’해든이 사건’ 친모 징역 35년",
-    "src": "연합뉴스TV",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpZnRIdm9CcTBHRUdES2VSRnlfLTI0Z1lnalFlaUlXM1BFN0d4SFg2ZzlQaG82VXdWRDZHeUdOd3YxaC1TcHF2clFoTV9SQ1ljVXpKamI4ZlFpXzJRUVRycEs1RzJRa3M?oc=5",
-    "pub": "2026-12-18T02:01:00+00:00"
    }
   ],
   "종합": [
@@ -89,10 +89,10 @@
     "pub": "2026-12-18T01:43:00+00:00"
    },
    {
-    "h": "“한준호, 직무수행 잘 못할 것” 68%···45%는 “신뢰 얻기 어려울 것”[리얼미터]",
-    "src": "경향신문",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LY3FBR3V5R3oxNTFrYmJXRUVNa0psNW1malY1akpUYVhLSU55YlZqWHJ2YTZTWXpGb0Y0UFhrdlpibEVXT0RoQmFMZWp3YjhxWmd3WE13elBJd9IBX0FVX3lxTE11OFpyUmJHMkxzT3VuQTlVTTIzZElRX3FpQkgxVEJaeWNaX1RkQkU4dE5OdjgydG53bmFCTzI1R0k4VmVya2J5NElsRm1oSlNrNjlHS0xZTXdlYVJ1WWxZ?oc=5",
-    "pub": "2026-12-18T00:59:00+00:00"
+    "h": "박지원, 김민석 면전 비판‥&quot;지도부에서 왜 자꾸 말썽 생기나&quot;",
+    "src": "MBC 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBSdHB3MGhkYzZlSU5PdjZiTXZlc3JmZXRsdmhUMGtvbVRPQ0VLVmE2UHlpREV5RkluelBDc1VCQjFuMm5WWE1sdlZDbzhVVG5hek5XRjdIdHNCdi1TWkQ4cFlGTGtpakd0cXRSNzFuUGVYdDFETDk5cDdR0gF6QVVfeXFMTi1iS2hCWmo5REQxWnpoV1VQZmpfZWxMZVVKVFdFc3VzY0h4aEJfZHB1WGVlSmg2TjUwYkdHd3UyUnBFMzFlYkd0VjIyOFdXZkhRaUJYWmF5U3RKd2E0SllOelhUYVpfbkFwRDlQd3VlNV9ybjdoekhrZWc?oc=5",
+    "pub": "2026-12-18T03:02:47+00:00"
    },
    {
     "h": "고려대 학생총회 2년 만 개최…&#x27;曺탄핵 규탄 결의&#x27; 새벽 채택(종합)",
@@ -133,10 +133,10 @@
     "pub": "2026-12-18T00:03:47+00:00"
    },
    {
-    "h": "日 금리 1.5%로 인상…&#x27;잃어버린 30년&#x27; 이전으로 돌아갔다",
-    "src": "한국경제",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GRFBnR3FvNFNLLU9JUGt1eV9sY0JMTjlQLTVaRUF3YmhSbS12MUczbHVFX3NBNXJ4dkV2X21WRWpLX2hRTkM5Sm94bFZLN2MySWxnVFBCclpkUQ?oc=5",
-    "pub": "2026-12-18T03:56:42+00:00"
+    "h": "AI 열풍에 전력 인프라 新강자 ‘우뚝’",
+    "src": "매일경제",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8wb1I3bEZKS2RfOGdBM2RNaVpqeGZreEVHZ0xTNVk1UkQxcExlX19kZGVvWl9XalNSSGdKejdjQlVac2tkeDhaVDdfeXJUSV9ya05lSg?oc=5",
+    "pub": "2026-12-18T05:18:39+00:00"
    },
    {
     "h": "러트닉 청문회 앞두고 제보 봇물…트럼프 ‘경제 투톱’ 권력암투",
@@ -155,6 +155,12 @@
     "src": "연합인포맥스",
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6LTM0bGR4OGc5SF91RDRTS2w4SXI2dUdLMk1OOVJqVEpJZDhOWmtlTERTUmR0NUVrQzQ4UktTSUprNkkxWHRWVjZMTmNrMWxsVmNnc0IxOUR6STdkQnZybmhZNkJCWHNmUjE0V2dueFM?oc=5",
     "pub": "2026-12-17T18:38:42+00:00"
+   },
+   {
+    "h": "日 금리 1.5%로 인상…&#x27;잃어버린 30년&#x27; 이전으로 돌아갔다",
+    "src": "한국경제",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GRFBnR3FvNFNLLU9JUGt1eV9sY0JMTjlQLTVaRUF3YmhSbS12MUczbHVFX3NBNXJ4dkV2X21WRWpLX2hRTkM5Sm94bFZLN2MySWxnVFBCclpkUQ?oc=5",
+    "pub": "2026-12-18T03:56:42+00:00"
    },
    {
     "h": "[단독] 세계적 경제 석학들, 한은 지방이전에 우려 표명 &quot;韓 경제 신뢰도 흔들 것&quot;",
@@ -179,12 +185,6 @@
     "src": "뉴시스",
     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zS29CU0lPVHdXSXk4Q1RrM1dsREJzODJWNmZ5Q21qWWlQZmNyN1kzYWFHNFBPT0dlMnpNaFRSQnliN1d5N3RRX0xBMjFZTDlsLWFQdHdoSnQ5eW1BUXUwM9IBeEFVX3lxTE16bGUwWUxLWUFPdEVOcUdqTUcyck5xbUhtZXZONGZzaURhUm1rUEtWbHBLYlpEWVd0SkFTV1A0YkJxZ3hQbXlHRDZNZFdYcV9Sd0p6ajZ5U3JkMFR2WVM1cTg1QlRsM0ZBQTgweUhxaXRacUViUkF2cA?oc=5",
     "pub": "2026-12-18T03:11:13+00:00"
-   },
-   {
-    "h": "봉쇄 나선 美, 쿠바 최대 교역국 됐다…경제 장악 시동",
-    "src": "연합뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmQzJidy1haTVZRG9lQVJLajBRbWhuS29XR2FMdFhab0duWHhWY2dHdWcxNi1vbFhFT1hxQVB0SGN6a256VlFJRW5zdXh1RHd4SGFVOUVNb0ZfeXfSAWBBVV95cUxPWTBVYUNNTEZZbVY5eWhCOGZTYngycXJfVld0aVRTb3FUQTZTU0tBYXZ0ZG1FS3NKQ3h4NnJnYTYtMEJsR3JvTzd4YzBpMlQtT0NOUkxLSEZJUTJfQ2JvaVo?oc=5",
-    "pub": "2026-12-17T21:05:34+00:00"
    }
   ],
   "IT": [
@@ -319,10 +319,16 @@
     "pub": "2026-12-18T04:40:00+00:00"
    },
    {
-    "h": "마블 팬들 뿔났다…‘둠스데이’ 쿠키영상 상영관 차별 너무하네",
-    "src": "한겨레",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Yb184aWE3MmJZXzdySmUyZTAtTTRZWGtHLU1VTEswWGNrZHB4aXFfbDIwZGZocV9RaWRaMXJNT3JIZEpoV2RKcHNrVVpKdzdQd3NZMF9aX1BLdmJVNGxFNzJDYnFKZGIxUWJnWjNHU3BhUQ?oc=5",
-    "pub": "2026-12-18T03:00:00+00:00"
+    "h": "[포커스] 극장은 일색, 올해 한국영화 화제작은 넷플릭스에",
+    "src": "씨네21",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91UWk2enRHakZNLWFVYS1BMFNfN1hheFhSUTZSX24zbzBjcWZmbkhENFRXWWNfRlNIS0NHVklIVENuenFHVkZERzZad2dJeXVwNlhqTnBn?oc=5",
+    "pub": "2026-12-18T05:05:00+00:00"
+   },
+   {
+    "h": "피아니스트 조성진, 독일서 겪은 인종차별 ‘충격’ [잇슈#태그]",
+    "src": "KBS 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8wSUFXQ3Y4VVFkVk90RlRqNmpMMmQ1N3IwcUdiQ0xIQmsyNXFPOW9NYzA1Z3Q0SlVZUWNyU1REMVdIV1Z2b183Q1d1SWpudVV3eDI3aXJIMmtGYXdkVTUydncyajN1UQ?oc=5",
+    "pub": "2026-12-18T01:59:00+00:00"
    },
    {
     "h": "이혜영, 이상민 사과 받아들였지만…&#x27;40억 빚 대신 변제&#x27; 입장 차 여전(종합)",
@@ -331,10 +337,10 @@
     "pub": "2026-12-16T23:37:51+00:00"
    },
    {
-    "h": "피아니스트 조성진, 독일서 겪은 인종차별 ‘충격’ [잇슈#태그]",
-    "src": "KBS 뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8wSUFXQ3Y4VVFkVk90RlRqNmpMMmQ1N3IwcUdiQ0xIQmsyNXFPOW9NYzA1Z3Q0SlVZUWNyU1REMVdIV1Z2b183Q1d1SWpudVV3eDI3aXJIMmtGYXdkVTUydncyajN1UQ?oc=5",
-    "pub": "2026-12-18T01:59:00+00:00"
+    "h": "7억 빚→결국 집 팔았다...김선근 아나, 아내에 &#x27;이혼&#x27; 말 꺼낸 이유",
+    "src": "머니투데이",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLcDlJYlJUejBOZU5pNEtWVmptVFlYQmNZeDlacmVoSWRCaWdybTJ3ZkdDQkFUVmw2c3VWa2JrWWktYzhKMEtVQXlReFRfcU8yS21Lcm1DNXAzby05T0hxVFk4QzhUNXZFUG1TcmpPZUdpSE3SAXhBVV95cUxNYXdSRDBkWnFia2cwZldneUt2ZVhEaTU5WkNDXzBRUW5tM1p2TWZldkhiY3Z6TGJ3d0EzcjZfV01CcW5kaHV3TXYtQkFIQjAtMnNycEIzTGRRaUhKbU1fbmVNMXp2b1pPeDdWZ0Y3UnlKZTNqcTlic20?oc=5",
+    "pub": "2026-12-18T01:00:57+00:00"
    },
    {
     "h": "하정우♥차정원, 비공개 결혼식 결국 유출…옥택연·송중기와 같은 장소서 또 &#x27;반복&#x27; 됐다 [Oh!쎈 이슈]",
@@ -349,16 +355,10 @@
     "pub": "2026-12-17T03:53:32+00:00"
    },
    {
-    "h": "‘1회부터 대박’… 미스터트롯4, 전국시청률 10.6%",
-    "src": "문화일보",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1OYVhyTm1lSlFjWUdVRERPQ2RqdzJpMUhyU3A0Ulp1eDB1cWlXemVEZzB1QXQyVUV4aC1KY2VlaGpWcVZEd1NBOVBsMVVGaTRv?oc=5",
-    "pub": "2026-12-18T02:38:11+00:00"
-   },
-   {
-    "h": "7억 빚→결국 집 팔았다...김선근 아나, 아내에 &#x27;이혼&#x27; 말 꺼낸 이유",
-    "src": "머니투데이",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLcDlJYlJUejBOZU5pNEtWVmptVFlYQmNZeDlacmVoSWRCaWdybTJ3ZkdDQkFUVmw2c3VWa2JrWWktYzhKMEtVQXlReFRfcU8yS21Lcm1DNXAzby05T0hxVFk4QzhUNXZFUG1TcmpPZUdpSE3SAXhBVV95cUxNYXdSRDBkWnFia2cwZldneUt2ZVhEaTU5WkNDXzBRUW5tM1p2TWZldkhiY3Z6TGJ3d0EzcjZfV01CcW5kaHV3TXYtQkFIQjAtMnNycEIzTGRRaUhKbU1fbmVNMXp2b1pPeDdWZ0Y3UnlKZTNqcTlic20?oc=5",
-    "pub": "2026-12-18T01:00:57+00:00"
+    "h": "&#x27;미스터트롯4&#x27;, 첫방송 10.6% 기록…순간 최고 11.1%",
+    "src": "TV조선뉴스",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMNFRYRGU3cVRqQy1UTlpRWkJGLWlkWlR0bjhDcHp0eHZ5U0pTTWhwOVUtek85aEJfZHNyMzh6Qy1tMTVDSm9SemxXbHBMLVJtaXFLc1pza1VaZG4yUVNZMU1IRmZPalZueTVlLV9RazF0cW9YUVNxYi1JZEZXYVU?oc=5",
+    "pub": "2026-12-18T00:47:50+00:00"
    },
    {
     "h": "뉴욕 기차역부터 싱가포르 공항까지…방탄소년단의 &#x27;아미마당&#x27;",
