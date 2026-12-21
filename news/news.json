@@ -1,12 +1,30 @@
 {
- "updated": "2026-12-21 12:20 KST",
+ "updated": "2026-12-21 13:20 KST",
  "cats": {
   "속보": [
+   {
+    "h": "[속보] 조작기소 특검 &quot;법과 원칙·증거에 따라 수사&quot;",
+    "src": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hbEdYcHd1T09NWnJnNTJPSWpKc2F0NTVtRlhTUkphVHRRRFZodFktaUx1QWp3T25DVFNJb3BYelhTa1dDOV9hdU84UU95ZkFnVWljQ0xQaTVVSHhGSFpDTtIBYEFVX3lxTE5hbEdYcHd1T09NWnJnNTJPSWpKc2F0NTVtRlhTUkphVHRRRFZodFktaUx1QWp3T25DVFNJb3BYelhTa1dDOV9hdU84UU95ZkFnVWljQ0xQaTVVSHhGSFpDTg?oc=5",
+    "pub": "2026-12-21T02:04:06+00:00"
+   },
    {
     "h": "[속보] 이임성 특검 &quot;수사 범위 잘 지킬것…특검법 헌법소원 존중&quot;",
     "src": "부산일보",
     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9xVmV5bzVEU0l0ZVY1TWFMWVNZbnhOdWY2NEsxR3F0SXZENUkyM2NtaVlXa0RVd2FIS1RGeHM5ajNEVFJ5UU82WG9MM1NibDhITjBkdTh4c2pSRHVLRDVNYkh3eWpRamdYRXhGaENUa2FIbndmeXZMQw?oc=5",
     "pub": "2026-12-21T02:17:03+00:00"
+   },
+   {
+    "h": "[속보] 李대통령 지지율 20%대 진입…긍정·부정평가 격차 39.6%p",
+    "src": "경기일보",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiQmM4M3EzY2ZaalRNdzFTQ2dFcjZnNGRLZ19sYW9EZ0xhTmhxdmJPSXV3T0pqN1Q1bzRvVXpVNXdQbjRBYzFLX1Z3bllHUmhkX2hwQUpWcU05anM?oc=5",
+    "pub": "2026-12-21T02:38:56+00:00"
+   },
+   {
+    "h": "[속보] 전국법관대표회의 임시회의 정회…오후1시30분 속개",
+    "src": "연합뉴스 한민족센터",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zb2NMclJ2dVE5b3lXRE1tZExMZVZneHhvTGR5blBOWkpaT0hvOWt0dDJvMXBDbWNqODAyTWJySF9XVTF3YmJiWkQxd2VqRERNeXZpNWJoU2RHb291R0dZdXNwNTk2RXZ3dllicFJkRWhlN01s?oc=5",
+    "pub": "2026-12-21T03:21:01+00:00"
    },
    {
     "h": "[속보]서강대교 남단에서 ‘국민명령서발표’ 현수막 걸고 고공 농성…교통 통제·구조 중",
@@ -21,16 +39,10 @@
     "pub": "2026-12-21T01:09:00+00:00"
    },
    {
-    "h": "[속보]이임성 조작기소 특검 “법과 원칙에 따라 맡은 바 소임 다할 것”",
-    "src": "채널A",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1zVVYtTGNSaV9YdlQxa3FTVEFGM1V0OU1nZ25Fc0JqcnhDMTZFUENYR25JeTgyT3FRQnlYNXZobE8zR3IzeER0N3dwWjVSLTBUOEhKdjZsbW1WU19wNHfSAWNBVV95cUxQZEVkRzJHN3Fzanl3N1o2MWpNMldxZjhRM3dGSDVDX05ySEhLVW9ycDF6TzRrZUd0b1FoZmQtQ2FpTjZPWEdJM0JrcEJtTGpvbnl6ZGFIeEp2WjNmQWZFZmNaU2c?oc=5",
-    "pub": "2026-12-21T02:24:00+00:00"
-   },
-   {
-    "h": "[속보] 전국법관대표회의 임시회의 개의…&#x27;탄핵소추&#x27; 입장 논의",
-    "src": "전남일보|진일보",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5KUGZlRjE1NU1vN2lqaWRuUTFPNUxmdmdSbVY2TkdHbzY2SG9GeVJzcmdtTmI5eEFKU0JPYWUtQW1ORlh2aWM4Zjhjc3BQWUpYTjNJVTUzS0hlR3J5WWpqanpfMWVsWmJmV2lhS1Flbw?oc=5",
-    "pub": "2026-12-21T01:05:16+00:00"
+    "h": "[속보] 모텔 화재로 심정지 상태에 빠졌던 30대 여성 끝내 숨져…경찰, 국과수, 대전소방본부 합동 감식",
+    "src": "강원일보",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KTVlWLWMxY2ExWTl0SEV0TFlhMm10WW5COGxpeVAtZWtKazRqOG95VzVnQWE3dUs5ZmZGOHB1Y2hMcm9PcVhSampwLU16RjVYS0Z5ZFZVN3JBb0U?oc=5",
+    "pub": "2026-12-21T03:26:34+00:00"
    },
    {
     "h": "[속보] 충남 천안서 11살 아동 학대...목사·외할머니 중형",
@@ -39,28 +51,16 @@
     "pub": "2026-12-21T01:46:00+00:00"
    },
    {
+    "h": "[속보] 피해자 집 찾아가 성폭행 시도한 50대男, 저항하자 흉기로 수차례 찔러… “연인 관계 기대했다 좌절되자 분노해 범행”",
+    "src": "서울신문",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE03d3JhZUJrMlg4STI3MjhDNUJNdkpxeGFONmU0TWVIR0VUbE9wVFNkenFWNGVfZktEMTJkTzRMaENPMUdRak85NHFlZUFiNzJaNnlzbm9FRmFzRlJqQnVvOFp1VGdsaUpFRGNaNUsxNA?oc=5",
+    "pub": "2026-12-21T03:50:52+00:00"
+   },
+   {
     "h": "[속보] 조희대 대리인단 “명백한 탄핵 소추권 남용으로 각하돼야…헌법수호 아닌 다른 목적”",
     "src": "강원일보",
     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtU0lla2VoVndUY3RGN29IZDdzZGhraHVQTnBJTE53RGFkMno4c3hiWWtmMUxGdXVXa1pfWDlYZ2dKR2s4dHUwRlpMTlEyZTJQWnpTajNWVlBLaGM?oc=5",
     "pub": "2026-12-21T02:20:20+00:00"
-   },
-   {
-    "h": "[속보] 李대통령 지지율 20%대 진입…긍정·부정평가 격차 39.6%p",
-    "src": "경기일보",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiQmM4M3EzY2ZaalRNdzFTQ2dFcjZnNGRLZ19sYW9EZ0xhTmhxdmJPSXV3T0pqN1Q1bzRvVXpVNXdQbjRBYzFLX1Z3bllHUmhkX2hwQUpWcU05anM?oc=5",
-    "pub": "2026-12-21T02:38:56+00:00"
-   },
-   {
-    "h": "[속보]김어준 “李 지지층 와해…좋은 소식 나올 구석 없다”",
-    "src": "문화일보",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0xZ2tacWhSSUpqbjhFNjJHdmpRVVp4NVJfTlFWNXVIVWMxRGVpalJqMVY3YVdoNGVyU0FQQktFRDFGancwYlZpUm9PclNNdFY1?oc=5",
-    "pub": "2026-12-21T01:50:15+00:00"
-   },
-   {
-    "h": "[속보] 오늘부터 우회전 집중단속…빨간불엔 무조건 일시정지",
-    "src": "서울신문",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5kQ29FWGw0Rm0yUWhIOUpuU29zelFGTFJVVTVWOGc4SVlxQ3pLb2h6R3c5VHRkUXgwRXEzUE1xYXktQndEME16eTltZ09lUXdneTA5U2Y3QVppYk5aUTI5MXRfd3VKTzRnLUpGNEdvZw?oc=5",
-    "pub": "2026-12-21T02:16:10+00:00"
    }
   ],
   "종합": [
@@ -77,16 +77,16 @@
     "pub": "2026-12-21T01:07:00+00:00"
    },
    {
-    "h": "공항 출발 행사 (마이애미 국제공항) - 사진 | 멀티미디어",
-    "src": "대한민국 정책브리핑",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1vUENfUm1zZzJPc0RZdWptamI5VkNJUWZ1RmZmNlZBQ01NXzZFby1HSjU3cjhIVnNRd2wzNThOOEtOT3duaVhVTTdtakZ0bFh6ZDhXcThzcF9pQU9MeWJTTnh5M3pHQ0RaallBR3p2Y0tyMUZ2ZDg1SnRn?oc=5",
-    "pub": "2026-12-21T02:26:15+00:00"
+    "h": "혁신당 “조희대, 전관예우 논란 자초…‘전관 대 상식’ 대결”",
+    "src": "KBS 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YYVpmOWc0RU1JeFhDQ253endJWVpwUjB6WTdvdnZWSUFXaDdkUF9LQ1JfMk5WMkQ5S0N4ZU9GbVZuQzJ4QWd2RUNqcnE5a0I1YXp6dWxVUWxDWDQ?oc=5",
+    "pub": "2026-12-21T02:35:00+00:00"
    },
    {
-    "h": "출근길 서강대교 남단 표지판 위 남성…4개 차로 통행 제한 [현장영상]",
-    "src": "KBS 뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAyOU5ndXVkMnlBVjhDZnhETGE0VFY3Ul8tQWkwQmh2cS0ySGdWSjFieHEzTWJWYkpieDBjeW5DTktlblRfdHZPdFFEaFFyWWpfYlptYm40TFh3a3EtTHJlOWhEa3BRZw?oc=5",
-    "pub": "2026-12-21T02:46:00+00:00"
+    "h": "靑, 국정 지지율 하락에 &quot;비상한 각오‥민생 문제 집중&quot;",
+    "src": "MBC 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8yQk0zbUhxWEh5dk5EYVdLMjRFeVgzQzNvX0lKdDAxajBsaHJZNTNaNzFoVDNrWTVNYklzRk9zY3ZJUE5nSkp5a040Y0hGQTJoNnF4VjZxY3dSX1VESndCQ1lRSUxLZllaNG1SZzBsMExwQ0ExLXBVaGJn0gF6QVVfeXFMTlJDdUpzd084clZqZ05WREF0cEdCLTBhalFtanpKNUhCZEg0c29vSktPc01KYW82TjZxM3cyTWkwcGJmV2ZTNXpsUDROUDJRVVVvTlA3SlMtLTRleExBaGJnRE9iYVR1SG1CVVVxT3pkLWZRM1BTY1lXNVE?oc=5",
+    "pub": "2026-12-21T03:48:42+00:00"
    },
    {
     "h": "지지율 하락 책임론에 말 아낀 한준호... 장관직 수행엔 &quot;최선 다하겠다&quot;",
@@ -95,16 +95,16 @@
     "pub": "2026-12-21T01:44:00+00:00"
    },
    {
-    "h": "국힘, 김민석 발언에 &quot;성장통 아닌 악성종양, 국민이 도려낼 것&quot;",
-    "src": "연합뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53MVp5TmE4a1NmVFk3S20tMmQ2eU51NGt5SHZTQ0lhelFqelc4NjNPY2hySUpTU0lxbjM5NHZPclpTLUJlbzkzR0kwaDFmdGU0VVJMZ0ZnUjFFbHfSAWBBVV95cUxPU1hyT1RFcXk4VXJZUDlSWWlHVm40TTZSWVVPa2xGdnBqWldidHhVejhEOXBUUFN1Zzg5aVk5X2Q3YWotV0cyNEFHb1pLdmVhME5VMDl6RllkRUplYVQxcEg?oc=5",
-    "pub": "2026-12-21T01:43:49+00:00"
+    "h": "당정 ‘선택적 모병제’ 추진…“기술집약 부사관 신설”",
+    "src": "한겨레",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE14U09CMDRBZVhxYUVEaGZQcWRZOXFsTHo2b0xJUy15QUFSNVI5bzF3UUkxR2xVUG40TUtUWTh4MWRLSjZZQ2NQaUZlbkV5R2psdXAtb0gxUHBxdWJieUs3TE9PZTVnX21PZGtOZlNUSUpoR3gz?oc=5",
+    "pub": "2026-12-21T01:09:00+00:00"
    },
    {
-    "h": "이 대통령 지지율 29.3% ‘취임 후 최저치’···호남서 14%P 급락[리얼미터]",
-    "src": "경향신문",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93dnFYQU5GYTVTclJSQ1JScDRLb215dTE0MkdnZkU3VzkyTWx5OFd6cWV3cTRMVTF5T2dEYkZlTnFMR1dLMTVwMktnSDhGTlFQcFFIajRGR0Ntd9IBX0FVX3lxTE5jMlNEQmowaW1KaGUydlBOTmlKcVlXTTJwbThkQ2wzWjNLS2VPSDBFZ2FfVU9sSVlUaUpDWF9SeTd2TF9uMHpJNk12Znd4MVVCa2lyNEwwSjdvOVpHOWNV?oc=5",
-    "pub": "2026-12-20T22:51:00+00:00"
+    "h": "[속보] 李대통령, 서울공항 도착…G20·페루·한미 정상회담 마치고 귀국",
+    "src": "한국경제",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oaEdiZFBZVk9ma1NXZGptVmhxYURNMVZQVUkzZ0VRLS1EMTRGUDFLbTZBX3l3anJmb19YT2MtZFdZSFU3UzhzWThwWnVYV2IwV3M1NGdHeTRNdw?oc=5",
+    "pub": "2026-12-20T22:05:19+00:00"
    },
    {
     "h": "미세먼지 사전 예보‥&quot;연간 응급의료비 1천억 원 절감 효과&quot;",
@@ -113,10 +113,10 @@
     "pub": "2026-12-21T02:19:00+00:00"
    },
    {
-    "h": "이 대통령, 트럼프와 1시간 비공개 회담… ‘라이브러리 바’ 초대 받아",
+    "h": "대미투자 ‘선물보따리’에도…트럼프 “무역적자” 6차례나 언급",
     "src": "한겨레",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqcWRhRk9id043UjBBSFRQaTVGaDJuUjhERjV5T0ZJMXhPMWFuQWNReTdISVV1MEFSZU1Oako2dTM1TGdfS19adG5HME0yWkVKU29MbGNES0JHMUlEaHpQamptX0RSRzFzYjBN?oc=5",
-    "pub": "2026-12-21T00:22:00+00:00"
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5iSjloWHVrNGFJRFc3Rm5JSE5xTTcxYjFtUkJqQnQweTFoOVNockg0NzY4VHNrMzBKbzhfS21QSzFrMTFtUzdMNnhGZUZITno3cUNtalVJdXgtQ0tITWRtN3VPNmlYR0c3NWxBMnRKQndUZw?oc=5",
+    "pub": "2026-12-20T16:28:00+00:00"
    },
    {
     "h": "세르비아, 러시아 개입 의혹 탄약공장 폭발 사고 국제조사 요청",
@@ -139,16 +139,28 @@
     "pub": "2026-12-18T04:34:37+00:00"
    },
    {
+    "h": "[경제스냅] 한은, 금융산업 기여 기관 5곳·개인 177명 포상",
+    "src": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kbTgxdktNSTF4cTAzZVFGNktUS1ZFa3otaTZwLXRvRHM1MlRacHR3UHN4QUFaaTZ1YjdodGpLUV9tbk1WUW9mdWdNaFRjUElWSXlOZnk2Z19MazQ?oc=5",
+    "pub": "2026-12-21T00:20:25+00:00"
+   },
+   {
+    "h": "[경제뭔데]‘전 직원’이 지방이전 반대 목소리···한국은행은 반드시 서울에 남아야 할까?",
+    "src": "경향신문",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51SlRjMGVGSXYzQVBEamlRcEZ2VlBBaHBTTHM4ZkNUNE4wa3p0NWQtOGtGeERwcmhmYkdCSTFKSHVaX3RvR3RoWTBXT3dqZENPcl9wbTExVWVrd9IBX0FVX3lxTE9mNEhsdTVCZlZYUGY0OXBDR3g2eHNfTERxWVBjenNKeW15VWZLUmJWRk8xVkV4MlQ3STVVVjFUemxjazQ2ZEZHb1NHYU9Sdlp3dEJVdW1zNk9QUGZVX1Jn?oc=5",
+    "pub": "2026-12-19T23:00:00+00:00"
+   },
+   {
     "h": "한국-페루 경제협력 2.0 본격 가동 - 전체 | 카드/한컷 | 멀티미디어",
     "src": "대한민국 정책브리핑",
     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zaG5YN0I3NUladVdERTNOZmVDNENhMVBDQVVIclBJYTRsdWNjUDR0UTYzOUI3dU5MdFZqLVNZVWNLeTZQT2E4RWI3eVg0M1gyUU9Kb0tDZU55RUZWcWJiR2xIQ2poSU94QTJIY0Fn?oc=5",
     "pub": "2026-12-21T02:04:59+00:00"
    },
    {
-    "h": "[경제스냅] KB국민은행, 한려해상공원에 잘피 성체 이식…&#x27;3호 바다숲&#x27;",
+    "h": "[경제스냅] 금융위원장, &#x27;사람 살리는 금융&#x27; 캠페인 참여",
     "src": "연합뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wdGJRV3ZlZWpiNjZHUDZRcFNZSTk0Um15UVZmY1Z2WlRCUWJuNmRseS1EZzhfSGRqbkdfLU9pRTVqeVAxWWZQZzdrcFpwY0J1cjNPUmkwaW5JNzjSAWBBVV95cUxNX1dHWEdLOUFydnNZeVR2RnE1VzI3NW9CVGRRa0kybG5VYlYwY2g0R21zeUxmeF9kSHpjc1pBbWFKQTRjazBINWtoYldMYUFoZ3dOMTk1bDVxQ25NQU1PZVM?oc=5",
-    "pub": "2026-12-21T01:17:12+00:00"
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nbjhoWEtTQ1hnTWozd29YMmhwREhDTE5MVTRydDZhVlpDOG0zLVB5OGJJT3F5SUN2eUFlVjA1ZHFpVXhFVFFKN1JkbWVVQ1V3ZzhtOUZHckl3ZzjSAWBBVV95cUxPMjcwMjctdnNrTGRXZVJtZk1lTGZhVVdXM1pZQnRLNzVpSWZWWE5QSmc0MWVtTXJqNUducS1zSl9yRFFzTk9QaXBfeUxNODJ4MXM5SXlBTWlEMHlXYmtBcGo?oc=5",
+    "pub": "2026-12-21T03:00:20+00:00"
    },
    {
     "h": "파주시, 생활 인프라 확충·평화경제특구 추진… 미래 성장도시 기반 다진다",
@@ -169,22 +181,10 @@
     "pub": "2026-12-21T01:24:13+00:00"
    },
    {
-    "h": "국힘 “與, 사법부 숨통 끊고 경제 파탄…종착점은 대한민국 파산”",
-    "src": "이투데이",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1FZGFBM1N1NHlqWW5kN21RWVRhRXN3Ukh2RXB3d3ZjYmlZNGttSnAwZzBNOXRGYkgxb2d6Uy1NWVJHcF94aklUbDNWbE40d1Z0ckRIZw?oc=5",
-    "pub": "2026-12-21T00:30:00+00:00"
-   },
-   {
-    "h": "안보가 아니라 경제, 트럼프의 프레임에 말려들었다: 슬로우레터 12월21일.",
-    "src": "슬로우뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBXT3J6ZG1hbFU1WEFpdHR3cWc3WGUzMU5ITU1xeXpiTGdCTnp4WmdqZ2R4RDBETTZRTnBsS0dlOA?oc=5",
-    "pub": "2026-12-21T01:47:39+00:00"
-   },
-   {
-    "h": "[경제스냅] 한은, 금융산업 기여 기관 5곳·개인 177명 포상",
-    "src": "매일경제 마켓",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VV1VMTThBRG9lanFLZVdhdnFJRnJIclJTU0hFYy1XVURCWTN2ZzU2dW14bDhuYUFIYklidVV3UGRzM2w4U3NqejZScTk1ZHJQQnc?oc=5",
-    "pub": "2026-12-21T00:20:25+00:00"
+    "h": "[단독] &quot;3대 리스크 넘자&quot;…현대차그룹 조직 개편",
+    "src": "한국경제",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3N2NlT2duSXdIUXdlNlJ3TS1ScS1TN2NZTTl2WXRzQ0xjbURWenZGSm5Udnpyb1dHWkNaWndDNGNnSTQyTjR4RzVENmJxNnRWbDRYUEI5SUJrdw?oc=5",
+    "pub": "2026-12-20T09:19:04+00:00"
    }
   ],
   "IT": [
@@ -197,7 +197,7 @@
    {
     "h": "KISA, AI 보안관제 자동화 기술로 국가연구개발 우수성과 선정",
     "src": "Chosunbiz",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOWhnZFZNRGJwWXRBRTlsa2I5Sy11OUllSW5kSDNSNWliWDRoV29nYkt3aDU2dXBaQTV1UFFGUjlzSGlRb2puMFQwTVY5dUgzdXFocm5WZ1J1Y3JVd1RsTnM5dDVrT2tGZEJMZzJCanRuMzRJd0Q4UkFwaWRXVjJ3NVRn0gGWAUFVX3lxTE9wNDh4UUpaMGJETnEzTTA3QjhDWVVkSEtJNHpzVThMUWo4OXIzV283dEdaaDFISHh0SEpmakZTVm42MjVHS3U2VEZFbWFUbDBsUGpidWJCcWlHWEZfMmIyVElSRUF6ZkRXcFJMVzJkYldRTlpKREkydUNvUzlUTzN0Zjh1RmU4eks3aXNFc3RIblpZclpjQQ?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOWhnZFZNRGJwWXRBRTlsa2I5Sy11OUllSW5kSDNSNWliWDRoV29nYkt3aDU2dXBaQTV1UFFGUjlzSGlRb2puMFQwTVY5dUgzdXFocm5WZ1J1Y3JVd1RsTnM5dDVrT2tGZEJMZzJCanRuMzRJd0Q4UkFwaWRXVjJ3NVRn?oc=5",
     "pub": "2026-12-21T00:59:00+00:00"
    },
    {
@@ -257,16 +257,16 @@
     "pub": "2026-12-21T02:06:00+00:00"
    },
    {
+    "h": "오산 e스포츠 페스타 성료…2000여명 참여",
+    "src": "뉴시스",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jTE0yUTVzaTJsYWNKVHdoVmhIVEZib1ByWHRVcF9EZkcxUkstMVd5V3FWSjRaaTNxQnMxdUZPNjNJZkJ4TWQwSVl3OXhYNVkxVmlSSXZGbXRfcTNnc29GdNIBeEFVX3lxTE1WWW9GQWRtSWpyV25nZzVPZ1FKTE9adVo3Q1NHVHM0bG1zZEY1U19TeEJFTVpSRUtyNTFmaXloeDVGWk16Yy1XTG1VaEtCMG9YU3hEenFESnJ1R2ZleDNTZUN4YkdnS0NXZkZxajA5U0FyUkRZMnVNLQ?oc=5",
+    "pub": "2026-12-21T04:05:37+00:00"
+   },
+   {
     "h": "&quot;전문·생활 체육 균형발전&quot;…화성시-한국스포츠과학원 업무협약",
     "src": "매일경제 마켓",
     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15dEd6UVNJWHEza0l4R3oySjY1ZWRoRlJlQjd5WFN2R0V2eGRsU2c3SUdkTWZ0Wnk5ZlpTcEp2TGpsMzR3eUV4SUZjN1BpbklFYXc?oc=5",
     "pub": "2026-12-21T02:01:00+00:00"
-   },
-   {
-    "h": "국내 이스포츠 산업 규모 3210억원…전년 대비 11.8%↑",
-    "src": "뉴시스",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01dkFrTDZUWnhFbDVYc3NINHo2alFFZkswX0VneHpLaXFvUFBZT2FlUFZlbDAyVDFKMGgtNmNYa1htOWxRMmFQaXp6UkFUNUZOSGo5U3ExR21Ha3VWSXdxdtIBeEFVX3lxTE9iZnlmS19tMlVwR3IxUzJXZGpGVDZuZnd6Q1N1RlRMRjF5V3RHaEdmRlNGajNvUUdhR3RFbm5fRkUxOWRaSHNvU2VGVmhwd1QwZVFEZ0JEaGRhVjhUaTZrM0lfcy1vZG4ybldCSktIZjJFWl9lT0FSeQ?oc=5",
-    "pub": "2026-12-21T01:01:19+00:00"
    },
    {
     "h": "[스포츠 영상] &#x27;대기만성&#x27; 김호령, 키움과 4년 총액 55억 원에 FA 계약",
@@ -275,15 +275,27 @@
     "pub": "2026-12-20T11:33:34+00:00"
    },
    {
+    "h": "e스포츠 직관에 하루 18만원 쓴다…국내 산업 규모 3000억원 돌파",
+    "src": "Chosunbiz",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNjNqUHByU3V5dHU4X04zSjBvSUNnS3pac2o0ZHh1TEVHV1RHNUZfaTdrNFUwZlUtdWZEWHFLbGZYbVBZVkhEaVZ6RVdHZHdjeVJwYWdRZ0ZhYXFxeXRyc3dtLWRnWUhiLUdGdlliNnZxLVVLR3R3Q1ZYWWJiS29ZX0x30gGWAUFVX3lxTE8zc0M2c19ERTROQWE0VHp6d055UzdjZzMzNnR6eGlZU1BqSHpCVU4wdmVLVVRBUm1Gam1ZeWxXUklKYWRJZmJ1cFlFUlJCM2g2aUZuZXJpZFFlZVNhX2oweEFrbExiRlV4X3dEXzkwSFg3RDRGR01Fd0FoSFpJdXh0UHRLTnlOaWxDam05SFE3bTk3WDBxZw?oc=5",
+    "pub": "2026-12-21T01:41:00+00:00"
+   },
+   {
     "h": "148년 맨유 사상 첫 여성 코치…스포츠과학 박사가 몸부터 챙긴다",
     "src": "경향신문",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UWWVwY19VOFBIYUVYZmJINXptbnJ0eWpuLW5KRDJwaGd2RVNjdGRkaUVfcHV4OXdYWDFYNVlwdm4waGtLUk1LV3FqWnZPRmFsWFhtNWd3NW5jUdIBX0FVX3lxTE0ybkN5aXB5QkdsWVdEaWhfT3M0Z0tTTUtIUlViWkZjNkJSV0RNdVRXd0tzSkJhNDVZTlhnOFJ5RmJYMTA3bVdyTnBLdHhkckZxVVFrdGJ3anVhMklZdnlj?oc=5",
     "pub": "2026-12-20T11:58:00+00:00"
    },
    {
-    "h": "체육공단, AI 기반 불법 스포츠 도박 감시·분석 시스템 구축",
+    "h": "프로야구팀도 없는데 5만 석 돔구장?...체육계는 왜 침묵하나 [이영규의 비욘더매치]",
+    "src": "더팩트",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Qb1k2VDZGTkEwRjZLNDNaOEY2UkdOVTJmZG1pZDFDWHZmRTZDeEZLODdJZ0dnUnNWYl82cmtRMGRzZWNqU0lQbnp6YUlxWVlwV3dhN3Y1WGTSAVNBVV95cUxNWTJhN1cxdUZ6SGM4QTFZV0V1MmdyRVhYUmRjdVZDUFNmT2ZIRC1McGgwZ05BQ1JYcVJsMTVmc3BweU1HLUpIUktSSXZWX0ZEcUg1aw?oc=5",
+    "pub": "2026-12-20T15:00:03+00:00"
+   },
+   {
+    "h": "대한체육회, 23일 학교체육진흥포럼 개최…학생 스포츠 참여 확대 논의",
     "src": "뉴스핌",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vUnB4Zlo1SmxhTlp5MWJEVkxSTXFLUkZneG1xREw3Z2R4M2FxXzFJVWl1QXJMVTZqS3AyZjdzQnJiTFFRMDQwbzhvbW0zeXhLdnlXVGNBQ3dOZno1?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yREFRYmtHT05hNEFPZjJrU2ZNaWlUQ1V6RWtqRzRnTFhDMS16UnpwSG9pam1aNW1wQjZBbXN4b21QM3pVeEd2eG85MXotU0t1QTIwWXlDdXQwUVN0?oc=5",
     "pub": "2026-12-21T02:21:00+00:00"
    },
    {
@@ -293,42 +305,18 @@
     "pub": "2026-12-20T04:40:22+00:00"
    },
    {
-    "h": "[인터뷰]이정민 대표 “레이싱은 속도를 넘어 문화다…모터스포츠의 일상화 이끈다”",
+    "h": "이젠 불법 스포츠 도박도 AI 감시·분석 시스템으로 적발한다",
     "src": "아시아투데이",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4tRVE1Ml91TzZSVVotbkpEQ2Vkbkx2TGJqZWlSS1JoQlE4cVVScUtubnRPbzh5SUtFYVZTb2l5elVVYkgtRXpNaExnT19kZmN0aVBwMkEtQVpfYy1RY0FOTVc0OHBjaUp0MEljcnhB?oc=5",
-    "pub": "2026-12-21T01:01:28+00:00"
-   },
-   {
-    "h": "[전국포커스] 스포츠로 지역경제 살리는 영광… 경제효과 146억원 추산",
-    "src": "천지일보",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YdGRyWlk0bktWdENoQmVjUjRFcExlVnhqTUJSeW04OXZUajVBazhkUE5YeUhtNlZ2SjV4VkRIODBVUWpqUGh3TWYtcFpPSW01YVVPUUcwSkhTb2FJUTlRdHh0ME1fUEZ2cWc?oc=5",
-    "pub": "2026-12-20T22:00:00+00:00"
-   },
-   {
-    "h": "광주보건대 스포츠의학과 전북현대모터스 FC 클럽하우스 견학.. &#x27;물리치료학과 동아리와 다학제 교류&#x27;",
-    "src": "베리타스알파",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Dc0dLSDVfaDFRRGlLdW8yVWFfSlBxSEcwdlJwNlZKdHVpVXpUOTlhbUF0N0ZiSWZnSGpyd3k0WmxSalNpNHVFUHdSb0pzcEw5Z2dreWxfOG4wcFgwQjFkSGRrSzJpV1REaC1FSg?oc=5",
-    "pub": "2026-12-21T01:19:31+00:00"
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zVC1oUmpCXzhuT0FnTm12cUV6UmxLX25kNjdYc3lsdnZRNFViQWtoNU5PekIybkxyWU1VdU9JRUw3ekZRSUE5Y0JjbXNIelZXbndNMFREV3dIZE5ZeFFWMGVESzRJazhJTktVN0VR?oc=5",
+    "pub": "2026-12-21T03:08:45+00:00"
    }
   ],
   "연예": [
-   {
-    "h": "&#x27;가정폭력→강간피해 고백&#x27; AOA 출신 권민아, 억울함 호소 &quot;법 어긴 사람은 잘만 활동, 난 피해자&quot;",
-    "src": "스포츠조선",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdlRxWTg0LW93akxEYjlKZ1doem9sX0p1X3JEVk9OQ1NQQzJlV1J5WFMzUlBQZFlYS0h1VnJvVG5ndTBuRDhDY1Z6Qmw2RVVxV1FIZHRxd0tzWkFqZUZtTUhid0RFWUhRRXdEZF9rTktKV2s5a1Vib2lTYWRadnFuR1l0c1I?oc=5",
-    "pub": "2026-12-20T23:37:04+00:00"
-   },
    {
     "h": "’미스트롯’ 출신 김소유 결혼…절친 송가인·박구윤 축가",
     "src": "연합뉴스TV",
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9pSFZZRmFJb205b08tQ2tWaUtQMXgxcGxsaUpBbTJTaWs0Wm9ISVlOejNKVHFPeVZIT2FxOFFULW50VEpIWURkUklQMDRIN2pBZGRReHlOckMwWmJYZmxpZWhtRzUyVlk?oc=5",
     "pub": "2026-12-21T02:11:00+00:00"
-   },
-   {
-    "h": "&#x27;어벤져스: 둠스데이&#x27; 300만 눈앞… 천만 &#x27;왕사남&#x27;·&#x27;오디세이&#x27;보다 빠른 속도",
-    "src": "한국일보",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFByMzhEZTZuQ05XbU8yMmwyVEs3LUQ2U3dWN0V0dG9nWjRNaDZ3Y21NT2huLXJPZlhBbmxVUHE1ejhTb2F1Yk1tVGxwdE1IU3IzQUZEYWo5ZjZlWFg4S1hGNFNHdzBMcTRLM2M2eVJn0gFzQVVfeXFMUEdvWEZWQWRPaWt1UEstblVXLVRsZFl2cmR4MS1BaFRqMFoybjdVR0VqZTVBdlVHVXQ1bFQ5RjFhLUx2WnpmZXZMMXFGS1NMUmh3SVhDdzdMX0NpdVJOcTFVQ0dWSV9DOVl6VnNqdHdBQi1CZw?oc=5",
-    "pub": "2026-12-21T00:16:00+00:00"
    },
    {
     "h": "&#x27;고딩형사&#x27; 윤경호, &#x27;핑계고&#x27; 대상…신인상 1년 만에 수상",
@@ -337,40 +325,52 @@
     "pub": "2026-12-21T00:09:00+00:00"
    },
    {
-    "h": "리센느 띄운 ‘안원잘부’ 장기 휴방…구독자 249만에도 결국 눈물",
-    "src": "경기일보",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BRmhtTnBuZlFydlJvX3pLN1F1aWNvZzEteHpyeG1LbG1ObV9JSkhHcE96S0txd182TTNlN3M5NC14OXBuaGlGc3RHWFRtMFY4SE4zdGJYZUhHb2c?oc=5",
-    "pub": "2026-12-21T01:27:57+00:00"
-   },
-   {
-    "h": "떡갈비집서 만난 &#x27;바이올린 천재&#x27; 유진박…여전한 연주 실력에 &#x27;글썽&#x27;",
-    "src": "머니투데이",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10Q3VJYXRUczhsNmtrQ2pKczU5V2JDdWNHYTBTcXJhendDZWhZSHkyN1hoR0RGb1U5S2NNUmNWYkJFeTFpTEtYWVNlclZ3bzBxbWdHMFQxY2hDZFZlZ3FXZVJvTUpFWkpQZnNwN1RTZ0dYRXfSAXhBVV95cUxNSFNXa004NlZvMGtFMDZDWnVjTGZ4Tk8tVXdtY3g4NmJTclF3ejNOMUtQMXA4MWpURi1Dd2ZlZ000Nkx6b0wtbUtGMWotdUZtSlNDcS01Nkl6MGZRcWZPSFZTR0wxY1NWamZjV0ZlTmd5bm1TSG8tTU8?oc=5",
-    "pub": "2026-12-20T22:29:23+00:00"
-   },
-   {
-    "h": "[재미로 보는 오늘의 운세] 12월 21일 (월요일) 띠별 운세",
-    "src": "세계일보",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5kQWZMR1JZSWVUN0NWNUJoQmc5MHlGYW5YMEFsUWdjYkJJSWRrakN0bXhNVFI0ak1vVzZDSHkzU2lkRTlMOGZ0WnpHU2hDV29MMld4em1rRkQ?oc=5",
-    "pub": "2026-12-20T19:00:00+00:00"
-   },
-   {
-    "h": "‘듄3’ 디자이너 달라이라마 언급…중국 매체 “레드라인 밟은 것”",
-    "src": "KBS 뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MTjN4T3FHdENCdlVVMlcxS244TjYzZ0pOUmxtRWFWbVl3NmlqMTYwamlXc1ljdGl5R05fbU9Fc2lwZi1FVWp4YVlmNkViczhXcGhoVzJIbXlWVW8?oc=5",
-    "pub": "2026-12-21T02:24:00+00:00"
-   },
-   {
-    "h": "이현욱, 양현민 사망 후 당나라로 향했다…장혁은 홍경인 압박(‘문무’)",
+    "h": "권민아, 14년째 약물치료 받는데 &#x27;루머·성희롱&#x27; 고통 호소..&quot;스스로 이미지 망쳐&quot;[Oh!쎈 이슈]",
     "src": "Chosunbiz",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQY2twd29KQ2Nyc0o0RFF2SGVZWF9wdEN5SEx4SXdQcGxsb2tjSU5YTDZETmV6Ri0xdmhEZ0doc2dhVExsdmxyRTVHNzdxWk5rb1FMbHlPdTlJbVc3TG9XUVJPc1RuNDMyR0NtVndRU0hXSHdXRGp0X2RwOXFaRGJDR21uZXVYMkJTUmJnUWhsYlJFdWvSAacBQVVfeXFMT053RldjRDUzVmNhY1hnQWhkeDkyaVcwLUo5bU1rTGxfUW1yUi1LbWpocjJrMThhb3JOZWVfbktWSlZLc3BQS1NpbkwtaHMyODIwM1BHWV9Vc1dJandXckhGUFM0eE5fcjkwS1NoanRDNlNyTWg0bnZnaXRReHRDN05QM1FCeV9WT19yWjkzLUNzanJYdThrRGJRUzJVREg5MEVsanlHMjg?oc=5",
-    "pub": "2026-12-20T06:11:00+00:00"
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORW5uRGJQMnFzUXRqYkxqdWhZcXozS1Fkc2o2YVdib0dGeXE4by1uT25DdktDWUVDNG5tLU05WGlBYVg5djhteWJKMkdjUF85VjlrLTFHS1FseC1odnY3WkpKSDNKM1ZveV9HQUFaUmVyYjBmdjFmOUZRS1dwWFI4LXItRU9oOWRhMl8zN1ZHWFVqTFXSAacBQVVfeXFMTVRXaDgtbWpxbUJVS1FBREFVQ1l2ZFJsUVlCQ0VyRkZ5Yl9ZclZwU3ZLRldGdXhlUjIyOHRFYWFuenpRQVZQYm1oSFp3eHoxQmV4R1oxTHdSdmhQX0lPaXNibUZzU2puMFBIdE9ra0tnUm9GMkpmNTNrdmFOcmdvR3RqQ29tNVV4SzRmaG1Ga0ZGUlNRUDVSTlpjWER3Nm4yakh0MG42TFk?oc=5",
+    "pub": "2026-12-21T01:24:00+00:00"
    },
    {
-    "h": "‘사랑이 온다’ 하석진, 친부 따른 안희연 子에 무너졌지만…“누구한테도 안 뺏겨” 결심",
-    "src": "스포츠경향",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB0ZnBidXhJSTctNTA0YTZpTkZpclh0MEVMRVREelMyYzd6S0hoSjZnNWdhNEp2OGk4aWxRRjExcGNmQnFscEZLeU5fVWZtbWFYS0VuSUh5QkNOTE9sZEHSAWNBVV95cUxQcnVRbzR2RzZuMTF2YlJiVnJVb1NfdnJtUGtCZHNDZl9BbjhaMHRaNlFjdGUtZGROaUVxU2dNb0JjN25JeDdwbTd0Wmp0VE1nVGtHN1oxRFB4SEF3ckZBeWd5U1k?oc=5",
-    "pub": "2026-12-20T12:43:00+00:00"
+    "h": "박미선 &quot;시부모님 좋아서 남편 용서된 케이스&quot;…효부상 받은 사연",
+    "src": "뉴스1",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZeGFwVFRVNFZqYkZjT1ZodXFfb3ZsbXNjN1B0UWM0LTkyYmpOLWN0c2NmR3Y0bHRyQnQzRkZjS2RQQ1pHMWJrMFYtSUljNUluWk5WX0taMURZbEM5a2ZOR0hvLTk?oc=5",
+    "pub": "2026-12-21T01:50:40+00:00"
+   },
+   {
+    "h": "&#x27;어벤져스: 둠스데이&#x27; 개봉 주말 수익 3억 6,500만 달러로 북미 박스오피스 신기록 달성",
+    "src": "Hypebeast.KR",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNXNoN1pxZmc0WDN4SUhZU0NBWjV0SDVQdFRqUWRvQmJ1OGZ1ZkV1OTVwZGtmcG1WTVN5LVA2Qzl4Q3ktcV9CNDlicHBwbzU2ZVdJZTgzS1RHVVJKRURWNGVVRC1raGplRVNoYXh4YmJlWWJpYThGQXNzZzRneC05cWJ5T0dQVG5kWVc0YkJtUFFsX3NzeGVwTHRieXNSZWJOSG1yR0JMV1hOLTY4ZE8xTFpJUWZya0lqWko2dExyMFM3d1dpME1mTDZ6MEZfMXJDcl80ODdVeTYwZ0RJdWhGeURSTnM?oc=5",
+    "pub": "2026-12-21T04:00:42+00:00"
+   },
+   {
+    "h": "기부 200억 장나라,10억 집 대출 상환에 23년 &quot;대중의 돈 전하는 심부름꾼&quot;",
+    "src": "TV조선뉴스",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Ba1BoeDN0SzJ3b1p6Wm1FRTk0cVg3YUctdGU4dTlZbURKMFNhSEZMUU5vZ2tkWl9VUkpRUGxQMGNNemVZOFEyYXlOZWpIY2E4alZ4MUhidXVsWTk0bm4ydE5jQ1BITFhxamZWb2hjX1ZBaHBUNWFqekhWMEpFT2M?oc=5",
+    "pub": "2026-12-20T21:44:47+00:00"
+   },
+   {
+    "h": "개그맨 이문재, 품절남 대열 합류…신부는 10살 연하 일본인",
+    "src": "머니투데이",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5hSEtFYVZsaWJHanRoQlNjSFlTSGNkNk9SemFoMGhPdnNKdnFKd0Nra0F3ZmJkV2wwSHVjNkFSUnBDN1lMbndMZG9GWDlhS2JKWnVwY0pQMlBCTzAyZmxNeGdYY2pHUFQtcHNYdlh2WWNrN0nSAXhBVV95cUxOcXQxOUZISVZDRDZlLVIwamNIVWJQbTNLRkFVR3hhOERsVDZPSTlFUlNLZE03clBsMlplYjExN1NMZE8wNTBPenZRVThqRmJHVWVrcGpXT0hEczkzUFJuM0pUSEg1Q2h2dzBQdzdPZnNSSnZMdDh4dDI?oc=5",
+    "pub": "2026-12-21T00:49:55+00:00"
+   },
+   {
+    "h": "’유튜브 인기 채널 1위’ 올랐는데...원이, ’안원잘부’ 장기 휴재 왜?",
+    "src": "연합뉴스TV",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BR194dlNJOGJyWDR3LUk4Q19rVWR2THBTcW83SlVmSkktb1VEdkw1c1g2cFF2dWZCS2hKdFlYRFBSQjZCOUZfU0Y5Y19hN2VPbEMxa2l2RHA1X1Q5NVlGdDZMdmZmUXM?oc=5",
+    "pub": "2026-12-20T23:52:00+00:00"
+   },
+   {
+    "h": "[부산일보 오늘의 운세]12월 22일(음 11월 14일)",
+    "src": "부산일보",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9KVjVobTY2enR6UmdRaFZvMWVFSmlGakNuWFZmZUJ0Ry1kd1N6X1plZmg5TzBjUW5hZ1FxWXVBM0N1enEwZmtNSFU3ZzVJLXNHOGtlbzJTaVJZN1JMT3BlVUxfUE83QVFNMGs5V1JOck1FVWEy?oc=5",
+    "pub": "2026-12-21T01:58:43+00:00"
+   },
+   {
+    "h": "&#x27;듄3&#x27; 의상 디자이너 “달라이 라마서 영감”… 中 시사회 줄 취소",
+    "src": "전자신문",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA5Tkt4c2ZnbHNvbFkzdDBzWVNkeEh4U3FsekdJUFkyQlpKdkxTWHMxZHNCa3dXcWNDQmRvUl84UVdHbUU3X0taczlRbks5dw?oc=5",
+    "pub": "2026-12-21T01:48:53+00:00"
    }
   ]
  }
