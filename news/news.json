@@ -1,13 +1,7 @@
 {
- "updated": "2026-12-27 21:20 KST",
+ "updated": "2026-12-27 22:20 KST",
  "cats": {
   "속보": [
-   {
-    "h": "[속보] 인천·김포·화성·태안 등 대설주의보 발령",
-    "src": "연합뉴스TV",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9KdnB6V2dNMm5mSFAxTENoeDdBZ3FadWhJd1NDRTA3N3JKeDZvMnVZZzdKTDNLNG0wSV9KNnZHWC05ZERIVXFEM0R4NDhLTEFkdnB2eklzaDZqc0ZwMWttMDYtZHppU2c?oc=5",
-    "pub": "2026-12-27T07:13:00+00:00"
-   },
    {
     "h": "[속보] 李대통령, 공공기관 이전 반발에 “목숨까지 위협 받으며 대통령 돼⋯비난·반발에도 해야 할 일은 꼭 해내야”",
     "src": "강원일보",
@@ -21,16 +15,10 @@
     "pub": "2026-12-27T08:08:05+00:00"
    },
    {
-    "h": "[속보] “조희대 탄핵소추 취소해야” 곽상언, ‘유튜브 정치세력’ 책임 묻기도",
-    "src": "미디어오늘",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1IOEQ2Z3pyQV83QlEzeG5VMFVIV0xXZFNTMjdqR3UtekFSVzMzekZaVXU0TDh0VnJXbXB4S2lOc3UyeWFadFNfZlgyLWdybU1uMUM4aEZpR1VfR25UY0dCLWhBTFRFRVNDUExvSXpWSk4?oc=5",
-    "pub": "2026-12-27T08:17:33+00:00"
-   },
-   {
-    "h": "[속보] 토스, 임직원 개인정보 유출⋯외부 보안업체 해킹 여파",
+    "h": "[속보] 수도권 28일 새벽에 또 눈⋯코레일, 출근길 전철 13회 증편",
     "src": "아이뉴스24",
-    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5rXzBSMTY2M2ppYkp3dlVva0VhOXlLMllJV2JqOEpSWWJhaVVqek03V29aUWZidmhPV2FJSElwbGdBNFdfNzFSZGl2RQ?oc=5",
-    "pub": "2026-12-27T10:39:14+00:00"
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ySUZodThEeExxR25SRnE5XzR2QVVvSEV3XzBWeHh2ZFIwbHZkdGhIRU9FTU5wcTFxeG51eUZoS0xNZUlmVmNuYTdxaw?oc=5",
+    "pub": "2026-12-27T11:24:18+00:00"
    },
    {
     "h": "[속보] 암 조기 발견 땐 5년 생존율 92.9%…사망률 고소득국 중 최저",
@@ -39,10 +27,10 @@
     "pub": "2026-12-27T08:48:01+00:00"
    },
    {
-    "h": "[속보] 오세훈 &quot;李대통령의 침묵은 무책임·오만이자 국민에 대한 도전”",
-    "src": "경기일보",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81Yi1rcmFPS2RtVXY5V1dfTlpQeFVpd0xnczJBVlp1MWdIVU9RRWpEWlg3RlB3OE1Pai1BcXF2cmoyaHAxdzg1dU9qWmZST09LZzRLbGJNamxJWVk?oc=5",
-    "pub": "2026-12-27T07:46:25+00:00"
+    "h": "[속보] 서울 서남권, 17시 기해 대설주의보 발표",
+    "src": "연합뉴스TV",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zQ3hfRW93cXczN1V4eXE2enI4U1NVbGkweXRNYlNybWhCQW54dk56OE51MU1BOG1jdGlNV3BBU3ZfaWVjYVhsOFc0ZWU5UEZTWjYxY3ZUNFIwdVh4ZkxmaUtXalcyc28?oc=5",
+    "pub": "2026-12-27T08:19:00+00:00"
    },
    {
     "h": "[속보] 경북대 학생총회 사전신청 4천명 돌파…개회 정족수 200%",
@@ -57,10 +45,22 @@
     "pub": "2026-12-27T08:50:00+00:00"
    },
    {
+    "h": "[속보] 오세훈 &quot;李대통령의 침묵은 무책임·오만이자 국민에 대한 도전”",
+    "src": "경기일보",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81Yi1rcmFPS2RtVXY5V1dfTlpQeFVpd0xnczJBVlp1MWdIVU9RRWpEWlg3RlB3OE1Pai1BcXF2cmoyaHAxdzg1dU9qWmZST09LZzRLbGJNamxJWVk?oc=5",
+    "pub": "2026-12-27T07:46:25+00:00"
+   },
+   {
     "h": "[속보]수도권 곳곳 대설주의보…28일 새벽 시간당 1~3㎝ 눈, 출근길 빙판 주의",
     "src": "KBC광주방송",
     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hUUwtUWF6MGFYZk9lWmlYMTR4WC1BQWh0V0pOckEwSHJjbFAyYTdFVUk0VklXbE1HaEpkdENqM3lQWmw0V1U1UEwzb0hyZEJzTkhUclRqbXFXNWUwX25VOQ?oc=5",
     "pub": "2026-12-27T08:40:52+00:00"
+   },
+   {
+    "h": "[속보] 김영국 소방관, 8년 암투병 끝 46세로 별세… 혈관육종 공무상 재해 첫 인정",
+    "src": "서울신문",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YVmY2V01hQnpBRm16RDM4UnJsNlUwMjVBQmctN0sxblVGRkFYeElzMkItWlBqbEhyUWtVWHlFek9POGJ2bmVzY2dTM1NDNnlYU0t4VEhGSmxLS3NsUHNIWWxkbFNjUmpCSnRZMk01Zw?oc=5",
+    "pub": "2026-12-27T09:14:18+00:00"
    }
   ],
   "종합": [
@@ -71,58 +71,58 @@
     "pub": "2026-12-27T11:14:00+00:00"
    },
    {
-    "h": "‘마을의 웃음꽃들’이 한꺼번에 영정으로",
+    "h": "전북 고창에 40cm 넘는 눈…고립·사고 잇따라",
+    "src": "KBS 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RTmdQRUJ3Skk2QkJIa1RhMmw5cUZxZVhtS0dQcW9kM21EdjYtZzZzOGg0YURtdlprRHA1cG0wbEZ3SnBVQ2czV0dCc2pZVHVpbXQyTFo3bU9RaVU?oc=5",
+    "pub": "2026-12-27T12:03:00+00:00"
+   },
+   {
+    "h": "영정사진 앞 나란히 놓인 장난감 3개···성탄절에 숨진 어린 세 남매, 온 마을이 슬픔에 잠겼다",
     "src": "경향신문",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkbE9uQktYeWhlVGQwSjA3SlBjX1I5UXNpZ3FobEdtYUVVUllSMzVHUzNOWVJvWkVXWTQ4azVOdzJDZmdtbzFlTHNTMXg3TVpEOU1aUmZFdDB0UQ?oc=5",
-    "pub": "2026-12-27T11:01:00+00:00"
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TOGR0YlRkR3AtOEVVd3dtQXNnSXBJTFRNLUVSVGJxTzNuWW5ReE5YM1pEUkxtNWF5OVVoSkw3SWhZdkY4aUNWcHFuMTg0cVI3clVtSnIzeXUxd9IBX0FVX3lxTE1iOGZULVFRZW9Tb0NidlBTS1ptOUtqMGtBM1lDb2p1TURHR3VFbGFTR0p1Ym8zT0ctem1ac3o5VXFCRmt3VmdFQ3dDMWhyTkJpUVdYZG1vdlJHUXA1WkRj?oc=5",
+    "pub": "2026-12-27T07:34:00+00:00"
    },
    {
-    "h": "폭설에도 9월 폭염 정보만...전남광주 재난 사이트 &#x27;먹통&#x27;",
-    "src": "YTN",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YX2QxWXE4dDBISXhwLVRnLWZVVkVIaU9QQXowOWphSktHaUo3LWkxWmJlbjE2MEFnbzdta2c1ZFk1M0JxVmp3NGQ5NHVfWWhlamtJS3ZsMVNfNzdTaGc?oc=5",
-    "pub": "2026-12-27T07:56:00+00:00"
-   },
-   {
-    "h": "근로자 데리러 캄보디아 간 공무원, 인신매매 혐의로 구금",
-    "src": "조선일보",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc0VFNUlzYWZTTG9uWkpLTktXczNSNXRNOGw0c2RGT0p4NUJjTXBRb3IyZ0xwUEVvS2Yxd2tTNVlndks5OWphTjJ0YmVNaEdra2dtZE5wbWxMeThiaTZaU29XREZ0SjBjOXFDUDhOWUIxczFPYUo2cTl3a1dQTlRaUXdxOUVkZw?oc=5",
-    "pub": "2026-12-27T08:11:08+00:00"
-   },
-   {
-    "h": "美, 쿠바 코앞에 군함 이어 공중급유기 급파",
-    "src": "매일경제",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8wR0d5LWdIX1o2UkNXS19JNGRocHdjc2ROdmJfRmw3Qk16MjhHUExZR296M245bXNqX1lwOVZNaEk3ZmRubzB2Wm9ZQUpqcVpJdFE?oc=5",
-    "pub": "2026-12-27T08:12:26+00:00"
-   },
-   {
-    "h": "지지율 하락에도…李 대통령 &quot;반발 무릅쓰는게 대통령 권한&quot;",
+    "h": "李대통령 &quot;집값 경착륙해도 시장개입 않을 것…&#x27;망국적 투기&#x27; 잡는다&quot;",
     "src": "한국경제",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9abTV3U3NTajFXV2MxalhrMWtiZlZYVG44bjg2RkRZUTdGM3JBTURlYUo3bEpkNW1fV0hrM0RhaENjU1lzUXNyVTdRQ2JCVk1yYjdLQTAtQ1I1UQ?oc=5",
-    "pub": "2026-12-27T08:01:40+00:00"
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1c3hDSTgwTUlzMjdLQWZQbU5JQVdxMnppUjA3WjlqU1FaV2FLdnhIakNjZlZYY1BRNGpkNXM3TGY1MklPQVBBaVgxQ1BuOEFXaUZVQTFORXVtdw?oc=5",
+    "pub": "2026-12-27T10:21:03+00:00"
    },
    {
-    "h": "與 곽상언 &quot;탄핵 취소 안하면 민심의 칼에 한번에 베일 것&quot;",
+    "h": "李 &quot;권한은 강제할 수 있는 힘&quot;... 野 &quot;그게 독재, 계엄이라도 할건가&quot;",
     "src": "조선일보",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQS182MmVfUTh3UDFtbWZWdGtpZjFVZkJnSmluOWI3b1R3RThnNEZHeEFibk5vZlpyaUFaSEY2Tms2QV8yU2lqNWFnZ053bDJiZFVQS09uSko3RXJ5VUMwRnM1MTJhdHlBTXMzZ3dURWg5UlJ5WFd2djRRR2E0ZnVKOGVTcVF0VGtkd1l6MGxhNjg?oc=5",
-    "pub": "2026-12-27T10:15:00+00:00"
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUDh0aExUc0JVSUZvTjU2TGM1Z1l2cXZhLUkwTjNjOW8yNk95QUdVSWVrUjN2TDRHY1lqbjE3eElvdENRbVEwa1p6ZVZkWDF1WFo1NWJqRjNqN1VST0NNMEx1azZwSFdzb0d1NVNrbGdiWFd6YXZXSldETTJpenRyM2RmM2NBUQ?oc=5",
+    "pub": "2026-12-27T11:11:06+00:00"
    },
    {
-    "h": "일요일 최대 7㎝ 눈 예보…서울시, 제설 비상근무 1단계 돌입",
+    "h": "세종 이전 대상 오른 예금보험공사…노조 “공개토론회 열자”",
+    "src": "매일경제",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1tdlJkX3VHQnRKdkFhckx5ZHEzQTZDdFgyMl82R2g4S3lkMnhoVG40MWtweV9VSXZTTHd6TVZTd3pjaE1ST0pKb3NMdXNGS3VtUDNRVw?oc=5",
+    "pub": "2026-12-27T01:38:22+00:00"
+   },
+   {
+    "h": "&#x27;曺 탄핵 반대표&#x27; 곽상언 &quot;지금이라도 탄핵소추 취소해야&quot;",
+    "src": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yc2NuYm1RbWotZ0F6QkFaM0JWcmViSFFwMWE0ZmhMUXBJN1BwdExWVUlnWnlqWGdHSDJlRGw1VWZ0WGZVb2pVdm1vUDNHQ1lraVFEVlltaG1DNzTSAWBBVV95cUxQYnZYenM1OTE1YjF3eFd6UmdQYlU0ejg5QzRQVzl0dUJjMTdWVmo5Sy16UXM2aHptMTZGLS13TG5IeHVaUGVpVXFiN2l0cHRBQkUyUGlBVWVTVTJrOWhPdXA?oc=5",
+    "pub": "2026-12-27T08:23:26+00:00"
+   },
+   {
+    "h": "서울 최대 7㎝ 눈 예보‥서울시 제설 비상근무",
+    "src": "MBC 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqZVpVb21hUkp3cS1aUkZLNUx2NW5tRVlXZFprT1JTdnhjZklzb2dxRDV6a09ZQ0p4XzRsRlRZRlczTk42aWlJRnZHNlFzanZxTU1nbmhUMTNaMlBJcWpXSmxYcTZUWWFwN1FpempMNndsVWR3T29oaNIBeEFVX3lxTE1qckpEM2J3S1RLOFRoYWFoTDhLMHhoNmRLYWY0OUFJRXpKR01lal81OGoxVzB3RzRZYjNlcHhSby1TZ1ZTeVdIamRwRzFLZGtZa1IzTmZKMjlZRThOaHppYzRIa1BDNVVjWVFjQ1ppTXF3S09zbnNzMw?oc=5",
+    "pub": "2026-12-27T03:40:56+00:00"
+   },
+   {
+    "h": "장동혁·한동훈·오세훈 따로따로…‘조희대 탄핵 반대’ 주도권 다툼",
     "src": "한겨레",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE83RmhnMW4tQkdaYVdWS29DYU9EVmkyaWhrSWh4NzQxb19JdXlidS13bkpXQkEtZ21RWVM1dUpVVzJ1R3VvcFhuZkJhdDQ1TkQ1eF9GNXE0UUdVdGY1c2FKN0FoRQ?oc=5",
-    "pub": "2026-12-27T05:47:00+00:00"
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tNHM0MDQ4S2IzblRzdVdjVzhqYlFpc3lZaHo5SGtmdGNEajgzcnNaOW4xOGJ3ZGtkaElvc19HZTZzSjh6aDljUlFxeW5uZVo0WWU0YnpzQlBsZW1sOHpYbzk0Si1SZVRMT1daOU1ReUxwV1Q1?oc=5",
+    "pub": "2026-12-27T08:36:00+00:00"
    },
    {
-    "h": "&quot;영정사진 보자 눈물 쏟아졌다&quot;... 무안 참사 2주기, 하늘에 보낸 편지",
-    "src": "조선일보",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONG9wSnQ5bDJ5NGtFZ2FMYUlSQ293b1h0U2VwbGtzWjZwdm12aGMxMk1ySklCanpSVElJWDQ0ekg5MERkZF9jeUNhZDNza2RUQ0pqWW5TZEtJaGVySmNoLV9HVThRT2xON00yYnhQNnVienhod09ibUoyZXRHWUpfek1SUVAyandYMUpHSkxrTWw?oc=5",
-    "pub": "2026-12-26T09:00:07+00:00"
-   },
-   {
-    "h": "러시아·우크라, 성탄절 휴전 이후 공방 재개",
-    "src": "Chosunbiz",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQk00VTRvUkVxQXZlY3hUWVdSQnVtMnR0TmR4NVYyUldQOWplbjVUX0FZcV9ueUFzOU5VZ09TOXl3RjNPNDRiMzZldVFnVGhGemRody0zQVNiQjhkNFVaOEpxV2FGSl9saU0zZXkxZ0tvNTdxMDFrSDJCcVpBRXpqTmFCS2luTmk1OVHSAZ4BQVVfeXFMUDdjRGRLWGdxanFpR0ktWEpBQjY2cDBrWVQzRF9LajRVRXNkVWJrd2FTTGhmQl9mdXl1TG5TeWh2R3pPeWpjZVk3MXR1aWRuOWxXY3k3R292UG9NLUJQV09Ja3FMVHFwR2dqdUxaQ19MazJYaGtCcURoTmN1bC1xU1k1OWo0RElUNnd2cU13MFNJWkN5M1RyMmsxVnBIcUE?oc=5",
-    "pub": "2026-12-27T11:45:00+00:00"
+    "h": "일본 상공 덮쳤다, 영하 39도 최강 냉기…110㎝ 폭설 홋카이도",
+    "src": "한겨레",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNWVaYTdtZGZ5VnYySG5YWnhpeTVEX2V4dC0xdlRpVkFuSXZId3FnblBoX2JVTC10dGp2S2ZUcHE4NnY4TS1HbjlXVy1lOTZUMElVcTIyOEpUa0dDYWhKZ2s0OGkxOHk4eHp6ZHZFXzlaSUV6c3J4bDNUSmk4eHpZVl93?oc=5",
+    "pub": "2026-12-27T11:13:00+00:00"
    }
   ],
   "경제": [
@@ -133,10 +133,16 @@
     "pub": "2026-12-27T11:33:00+00:00"
    },
    {
-    "h": "탄핵에 멈춘 국회… 경제 입법 줄줄이 해 넘길라",
-    "src": "파이낸셜뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HLUl4azE1N1dudktmSGNaZ3FSQVRpQk5EU093bU5WU1NmeUFZZUQ1RkRQeGlhZW05VlNqQ1dNT1gxUnhtTUlOWnVQdTVzVWhsVVQ3MURSZnpXUQ?oc=5",
-    "pub": "2026-12-27T09:11:34+00:00"
+    "h": "이형일 부총리, 경제현안간담회서 양극화 대응 추진방향 논의",
+    "src": "매일경제 마켓",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VUWptVXhYbXJSaGZWNVJmQjF2UGxoREw1aUN5dnFBaGExYlo5UEZ2MllST1lIMjRXOGtVd0hsc044ZDRBazlPOGtSWDQ4T08zQ1E?oc=5",
+    "pub": "2026-12-27T12:36:50+00:00"
+   },
+   {
+    "h": "경제현안간담회 개최",
+    "src": "서울Pn",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtc1ZLU3hCNUNfZm8zODZJczFpOGU2d2h3aDJtZzdxQmNHZG5rOUdCX3lWOWxWLWN3WFlrWEVJTF9MeWdRVGdndFpFWFFuN1RzLUtrT0JuMkdZNy1USzMzbTFn?oc=5",
+    "pub": "2026-12-27T13:02:27+00:00"
    },
    {
     "h": "17만명 찾은 불빛축제…경제효과 120.8억",
@@ -145,10 +151,16 @@
     "pub": "2026-12-27T10:58:38+00:00"
    },
    {
-    "h": "&quot;AI 거품 터지면 韓·대만 최대 피해…세계 경제 1조7000억달러 증발&quot;",
+    "h": "내년 경제정책 &#x27;민생 중심&#x27;…성장 온기, 일자리·금융·주거로 확산 - 정책뉴스 | 뉴스",
+    "src": "대한민국 정책브리핑",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fVVhkOGEyQXpGZ0UzcmpuSFJWLVA2WkdIN2hsd016d2ViamhGaXoyU1VLeXNkVU9zSUJDaGQzOVJOd0JTcnNub09kWFhpMHJMWEIyNkRkNzhmcHVLRzNJc0xzazdRdHBRNmpDOQ?oc=5",
+    "pub": "2026-12-22T15:26:58+00:00"
+   },
+   {
+    "h": "나라 살리자고 돌반지까지 모았는데…30년 만에 벌어진 기적",
     "src": "한국경제",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2Q3ctVVdZMEJfNGh1SGFqN2lGTHdfZnNZNTJnUU1kamp4UG4wUWhwTUs1NWg3UzZNM3pRM0VPbENJRWhQVHE3by1sYkQ5RzdQN2xNVy0xTmJwUQ?oc=5",
-    "pub": "2026-12-26T22:42:01+00:00"
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JVF92cVRkNFZXWmtoZHVPUk16OVVGdVp5bVFZVEVQN3Y5Z3pTeW04SXBzOWVQNnBNRjR1bUNLVTF5S3RqTDJVSFk5dzktd1dzVVQyYnpocUNrQQ?oc=5",
+    "pub": "2026-12-27T08:43:05+00:00"
    },
    {
     "h": "[신년인터뷰] ⑮ 박완수 경남지사 &quot;경제 성장 결실을 적극 복지로&quot;",
@@ -157,10 +169,10 @@
     "pub": "2026-12-26T22:10:39+00:00"
    },
    {
-    "h": "이형일, 경제현안간담회서 양극화 대응·재정집행 관리계획 논의",
-    "src": "연합인포맥스",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBSazE1anpWa1czQWRrVVpJSS1wVFptdE5VSnpEOVRLNTZyMVl3MVNvYU1LRDYyYXF0OHQxaFZLM3pjcERsNzBpYWNMTlg0dXVfa0pHRnI1ZHRLXzVIRUVHUFd5QmhoUHZUazlhQWZ5Nmw?oc=5",
-    "pub": "2026-12-27T12:11:35+00:00"
+    "h": "日 증권경제연구소 이사장 “韓도 워런 버핏식 투자 유입돼야”",
+    "src": "매일경제 마켓",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Ha3ZZa3RXdmhoaDFTRG5TTjNOSFRielFtQUNXRmZUb2xrUnRsZENaSzNibXBXejcyU0tVdzZQX1FFWmRXejNEMWtHb0VFc0xtOFE?oc=5",
+    "pub": "2026-12-27T06:44:30+00:00"
    },
    {
     "h": "北 최고인민회의 앞두고…김정은, 경제 행보 박차",
@@ -169,22 +181,10 @@
     "pub": "2026-12-27T07:47:00+00:00"
    },
    {
-    "h": "[2027 경제전망] ① 한국 경제 3.4∼4.0% 성장…AI·금리가 변수",
-    "src": "매일경제 마켓",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlV253Vk1MT1paRWYtX0E5VE9DT3cycmpPTzdGTnRYbXVQbGFrRkliNEpuOUFEVjBaTzJpZGhSOFVJTE9ELUh2cjBMTWM1UHRvWHc?oc=5",
-    "pub": "2026-12-26T20:47:01+00:00"
-   },
-   {
     "h": "몰락하는 &#x27;EU 제조업 심장&#x27; 獨 … 英에 100년 만에 &#x27;유럽 최대 경제대국&#x27; 자리 내주나",
     "src": "뉴데일리 경제",
     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1SN1dCdHFIM2hiT3U0YlZjclBVQXFyOUF0c1M2X0w1MVpTZFlfeXhTeHQ5TWlBeXFuVVRiaGc5aVV6S0cxYzF1WXE2bjJialJYRWpSU1NXV21QdXAyRld2NFhJSHVzWExaa09hU0pNY1RQUmR4Wmd5WjBzY9IBgAFBVV95cUxNYTlCV1A5N1RKNWszNzNTdnFlbnZXdzk5N0V3N3I1SHp6OWVmbWZZSEJCYklybzQtVGZHZmpqaVR2aDdmMFFlSzc5WE90M0ZBd0tmU2hWM2R6S1pvUWhZVmhOeTZhMHRBY19ISEE4Y1l3aUdFdHdKWnNWR2xpRXhCbQ?oc=5",
     "pub": "2026-12-27T00:06:13+00:00"
-   },
-   {
-    "h": "대구 기업인 100여명, 새해 경제·산업 변화 대응 모색",
-    "src": "경북매일",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NMVl2cm0zbXJGRzVnZ2lFOXhZNnRWXzhPbUpiS253andQX3QyUnkxVTRnZFpQcnB2U3R5MnhrVGlja1NPSEtzSldkcEczNzJPTGFVS3JLMC14Zw?oc=5",
-    "pub": "2026-12-27T06:30:00+00:00"
    }
   ],
   "IT": [
@@ -251,6 +251,12 @@
   ],
   "스포츠": [
    {
+    "h": "수도권 중복 건설? 북항돔은 남부권 유일 공연·스포츠 거점",
+    "src": "국제신문",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQN3NZTlVBVHZKclM5Z2ZMN211dEM4VlJGMGFvQ2I5enQycll3ODZhVFdiVTl3VzM4ZEdHdk5kRjFIOEwxR19Wb0dmSzZORXkzeGlERjRhWkM1c2otZklpZWpQdGZvdEdZWWlCSXNNU29UNjRMSmNmcEI5bUVFa2dZT2Y4dVduYVc4UnUycXpB?oc=5",
+    "pub": "2026-12-27T10:08:00+00:00"
+   },
+   {
     "h": "[스포츠 영상] 여자배구 SOOP, 리버스 스윕으로 시즌 3승",
     "src": "MBC 뉴스",
     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBtUk1qYVJHcFFDbkwyS2VUN0JvWnJ2MlA4QmljMjVnRUJVUlNFR191YlpNOHMtdVZqU2J6U3NsTWdFSkN1SlVjdmg3ZlY4TFVrQXB4NkVRa1kyR2pxUVJnYTFnRHgtQlpiVDNwTTZaSy1kN0d1V09VVy1R0gF6QVVfeXFMTVBiaER0Z1pGNzlHbHd4TkhDblV3azJpUzdwZ2RxWElSbzJIRnozYzVpTkIyb0FEWTFCTW4zRTZreFdhamRMMUFXckRMSUhhdnlKeTBLUHN6MFFQRnBCSmJDRjVqYTFYNzhrcGEyVnlkc2N6ZTJxc2loMVE?oc=5",
@@ -261,12 +267,6 @@
     "src": "경향신문",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FRHFpdG8tM0c2ZXNOMDgzMEpyTjRaUDNRNWNxYVNna1hwNy1VcXdQMndSVTNRNjBpQ1h1anNaYU1xXzNUTUVEU1hvLTRWWm5DMUQ4YVc3U0czUdIBX0FVX3lxTE1Vc0dKNDc1UmNGYmdkbXFmWjhYM2hwbW53MDQtNzc2N0ZnLW9PTTBqc2Zuai1PRExxNTFKWUxGM3FWbUkzQ0U5SHpHTm8zUzNxS3RNbmFnNW1OVVpKZ0pJ?oc=5",
     "pub": "2026-12-27T10:32:00+00:00"
-   },
-   {
-    "h": "수도권 중복 건설? 북항돔은 남부권 유일 공연·스포츠 거점",
-    "src": "국제신문",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQN3NZTlVBVHZKclM5Z2ZMN211dEM4VlJGMGFvQ2I5enQycll3ODZhVFdiVTl3VzM4ZEdHdk5kRjFIOEwxR19Wb0dmSzZORXkzeGlERjRhWkM1c2otZklpZWpQdGZvdEdZWWlCSXNNU29UNjRMSmNmcEI5bUVFa2dZT2Y4dVduYVc4UnUycXpB?oc=5",
-    "pub": "2026-12-27T10:08:00+00:00"
    },
    {
     "h": "경기도체육회, 스포츠산업 공모전 7개 우수팀 선정",
@@ -313,22 +313,10 @@
   ],
   "연예": [
    {
-    "h": "&#x27;최시훈과 이혼&#x27; 에일리, 파경 후 첫 무대서 &quot;힘겨워 보여&quot;..라이브 실력 저하 도마 위 [Oh!쎈 이슈]",
-    "src": "Chosunbiz",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNG5BdnFMT3JLYkJLUmJuMFczVEpfcnowUk9UeTJ5TTl1X0RWMEdRZ1Z3bDBVemhWNm5ZcnNSQWRxOVZLZXdyZWpwNmRXYndsNVJ3VUNyLVNLckI1QmE3eTFZLVZyTjdWcVREZ1dSQldCNndMWkJSejFVdUpGNHIydVlLLWJjLVo3WDNBZjh3eDhMVjTSAacBQVVfeXFMTnJDQ0lma1RXS1lWZHVPbHBGYkNVY0F5V2UyOXcySHQ4cXNJM0dsNms2WW9fWnAxVXRPNkZwUllTYzZxSWQ1U0wzZTY1aWxZQWJQNjJscEw5MGlId1JWeklMcEZtSUtFQm5iYXdaVnBJcFdtRy1Dc29nRHVvak12SVpETmxpLWhGRzEwdHBON25CWTlPUDMzZWlMTHhyZ0RmTWZHejVDbzA?oc=5",
-    "pub": "2026-12-27T06:19:00+00:00"
-   },
-   {
-    "h": "“와…” ‘말자씨’ 트로피 들고 울었다…김영희, 첫 연예 대상",
-    "src": "한겨레",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoUFFueEVsZkxhS1kxUHFHTnpabF9rUGg4NklzaW9PclJWMjRMNnhQY3NPZDZ5cF94S0ZLcmlvVjlXNDhHMUtyTkpveVM3dm8yS1k4dm9uWUpCbV9iT3RZVVNWUW41bjUzRHJ3S2RTbFVMdw?oc=5",
-    "pub": "2026-12-27T09:12:00+00:00"
-   },
-   {
-    "h": "허경환, 예비 신부 공개… 배우 닮은 미모에 서장훈 &#x27;깜짝&#x27;",
-    "src": "한국일보",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMVFhsWnVYTDVDTkIxbGdzajBkalkzV3p3czlLcU5ySk9JeFNhTlRUVlVCT1lzLU90OVR6TDBqOFZnNFN0YmdsNHJYLVNPUHZTYnFVUVdUR3lwSEZoX1hlbWVzXy1Fd2JQV0t3N0pB0gFzQVVfeXFMUFFEeUFpSWhXZjVGNUxrMnNLVEg5UVZocXlzYm9VazFoR3hXLUNCZFphSjB4ck44SG5heEdYdFZNakZ4OXFFYnhpbGxTREdoSjZEMUhxNVYtenJTX0hncUdOTElwZFNXRFpaYXUxSjZWZG95bw?oc=5",
-    "pub": "2026-12-27T04:29:00+00:00"
+    "h": "’말자쇼’ 김영희, 첫 KBS 연예대상…눈물의 수상소감 ’화제’",
+    "src": "연합뉴스TV",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBuNU5ta3lLOXA5MnppS24tcU1pNmRWUUdnV0gyTWtZQjhQNlg3VW0zajJkWUdLMENGSzJPeTlhNmh3MExmLV9lZmxqVERza29OUzJ2ems5N2xFNDc5anhjTXp2TkF3dDQ?oc=5",
+    "pub": "2026-12-27T00:39:00+00:00"
    },
    {
     "h": "스타·대작 돌아온 겨울 무대…뮤지컬 흥행 공식 흔들리나",
@@ -337,16 +325,22 @@
     "pub": "2026-12-27T05:37:45+00:00"
    },
    {
-    "h": "연말 연예계 덮친 ‘사이버 불링’, 선한 영향력마저 지운다",
-    "src": "스포츠동아",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB3WURVU1ZLV05iN25kQ2RmejltWENFUHdxRlZxS09vRy1kTnJUSTRPVGF1M3pxZzhqYUV0bkNNcEp6bUVZdlBmX1YyZW45UjEyQXUwTFhzQzBNY1o1RmJwOGI0bmNySk5uaUtsN2hR?oc=5",
-    "pub": "2026-12-27T06:01:22+00:00"
+    "h": "&#x27;사랑이 온다 몇부작&#x27; 하석진, 진경·류승수 관계에 충격",
+    "src": "국제뉴스",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1hWXZUMl9MS3BNcWVqTFdqWWFRbmY5dWVlbDB1ZkVYbzhKT0JCRWVic1FxVUc0dmpfNHkzSjN2ZzNaaFJxMWtRWGZlcTF0bE1jRkUwalhYcEI2OEFqMXBXZW11cVlpME55SWIwMmtR?oc=5",
+    "pub": "2026-12-27T09:45:00+00:00"
+   },
+   {
+    "h": "유명 아이돌, JTBC 사진 올렸다 “좌파냐” 봉변…연예계에 퍼지는 ‘극우 인민재판’",
+    "src": "헤럴드경제",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iWGJ6dEZZa0RvWWdOLXp0dUUtUDRGcy1vcmVHQmxZUkNqRVBaRlJuNDFhc1dMYl9MTkx4T1hLNnBkV0N0cG1NcjFsVkNZU0NONEJXRE1n?oc=5",
+    "pub": "2026-12-27T10:54:09+00:00"
    },
    {
     "h": "조수미도 반했다..리베란테, &#x27;불후&#x27; 2승 쾌거·크로스오버 그룹 진가 발휘",
-    "src": "미주중앙일보",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WbjlGazd0UHZyRXRwLVc4QW8xTHFDWlY2NjJFMzN4aVhWZTJlLU5TSVV2Qmt3aWNJV0xodkh6blJRVDF6VVpra3NfUlZ5alQ0ckFXM19ZYUJfbHoxNXVWNmlR?oc=5",
-    "pub": "2026-12-27T08:11:00+00:00"
+    "src": "Chosunbiz",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNnF2YzJqS0RJYlU3YnM0N1BNRmNqc1Z3RG83R09ha0RnV1NjZ0t3QlBkUmh4Z2xjM2ZBRWo1X3ZwNkw5cVYxaG1rcGw5bE9jYmt1dzVVVlVoQlNqMWo4eERQT3gtM3hwWkdTYTJUYVozLWF6eHRyc3JPS0JZZ1hqSUxOVHlUWmozdzV0aWF6Z1pMWG_SAacBQVVfeXFMTnFsNElIRnVnQThYNmgtVGxtNlU0NWp3NnZ4VWtwTkpWZ09fYWV4TS1wR0ZXa2hxNlR4V3dRb3ZxdkZzVjJ6RWVGYVRiTW5ObFlPcnJuV3A5bWxWWW9iSDlDVWRSNEFiYmJMT2tJYmxnRWVCcGxKXy1ndUtWQzFIeVlvb2JERDdaMjBnNkl0aW5PQTg0RE9COE5TVlFfNmdSaFlRRElLeWs?oc=5",
+    "pub": "2026-12-27T08:12:00+00:00"
    },
    {
     "h": "로다주로 심폐소생하고 쿠키 영상으로 찬물 끼얹은 ‘어벤저스:둠스데이’",
@@ -355,22 +349,28 @@
     "pub": "2026-12-26T21:00:00+00:00"
    },
    {
-    "h": "[사랑이 온다] 모든 걸 잃고 난동 부리는 최우정에 진심 전하는 안희연, “우리 결이 낳아줘서 고마워”",
-    "src": "KBS연예",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ISy1ENER5bXVXMF9FSG5ycF8tRU9KTTRSWDduZm0wLUlPNktRWkQyVEtnMmlBSzRrZ0dNaURXQVpVWVRyV1NCdmhpQWlMalhiNG1WWHE2SUlvSXZjSEE?oc=5",
-    "pub": "2026-12-26T13:05:21+00:00"
-   },
-   {
-    "h": "[오늘의 운세] 2026년 12월 27일 오행별 행운의 컬러",
-    "src": "한국경제",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuUnJyUUxwM25WWlRTbUF3VFFnQkVSNWd5WjkyenFMWVVSZ2lIX0xmdTZxOGxPV1lFNzYtMjd3dHJKMUw3NUNMSlJsMTU2RlhpUTFacWhQWjBmZw?oc=5",
-    "pub": "2026-12-26T15:00:05+00:00"
+    "h": "허경환, 예비 신부 공개… 배우 닮은 미모에 서장훈 &#x27;깜짝&#x27;",
+    "src": "한국일보",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMVFhsWnVYTDVDTkIxbGdzajBkalkzV3p3czlLcU5ySk9JeFNhTlRUVlVCT1lzLU90OVR6TDBqOFZnNFN0YmdsNHJYLVNPUHZTYnFVUVdUR3lwSEZoX1hlbWVzXy1Fd2JQV0t3N0pB0gFzQVVfeXFMUFFEeUFpSWhXZjVGNUxrMnNLVEg5UVZocXlzYm9VazFoR3hXLUNCZFphSjB4ck44SG5heEdYdFZNakZ4OXFFYnhpbGxTREdoSjZEMUhxNVYtenJTX0hncUdOTElwZFNXRFpaYXUxSjZWZG95bw?oc=5",
+    "pub": "2026-12-27T04:29:00+00:00"
    },
    {
     "h": "진정한 파트너 된 장나라·김혜윤…&#x27;굿파트너2&#x27; 자체최고 시청률",
     "src": "연합뉴스",
     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10MVktNjBLVFQ2dG40X3dNWlFvZXhPX1dVd2JMa0NpNHRFak16N2ZpdEVCMXlVSHJsc3FKWm1NVS1WbUVtYkpfMEs5OUlwbkdaNjVTdnhpckw1T3fSAWBBVV95cUxQWmd4RTZ1RS1JWlNxSmtXWF8yM1VkOVVxQWhTQnlxZXdmSnhDMEw0QXoybHJtdkpMOUlVSjVpZ0hJNFBEUlF3YW5ubnFxU3ZYYnJrc040cjJHUVAwVmVfd1Q?oc=5",
     "pub": "2026-12-27T01:07:32+00:00"
+   },
+   {
+    "h": "현역으로 콘서트 연 박진영…&quot;환갑 때 전성기 퍼포먼스 보여드릴 것&quot;",
+    "src": "연합뉴스TV",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wblFnckVscnhxbzQtY0NpaW1wczM1ZzVaYmtuc0tMOTVDRDQxb0hBUnVpZ1dCUDNDTXc0eG5VSTVZQVBIMVQ1dDdDdk1ET2FvVG85MXhyb09TSTFsbGZKN1pVbFU1T28?oc=5",
+    "pub": "2026-12-27T06:07:00+00:00"
+   },
+   {
+    "h": "[오늘의 운세] 2026년 12월 27일 오행별 행운의 컬러",
+    "src": "한국경제",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuUnJyUUxwM25WWlRTbUF3VFFnQkVSNWd5WjkyenFMWVVSZ2lIX0xmdTZxOGxPV1lFNzYtMjd3dHJKMUw3NUNMSlJsMTU2RlhpUTFacWhQWjBmZw?oc=5",
+    "pub": "2026-12-26T15:00:05+00:00"
    }
   ]
  }
