@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 04:04 KST",
+ "updated": "2026-12-29 04:20 KST",
  "cats": {
   "속보": [
    {
@@ -51,16 +51,16 @@
     "pub": "2026-12-28T14:18:00+00:00"
    },
    {
-    "h": "[속보]트럼프 &quot;쿠바, 美에 보복땐 본적없는 무력 보여줄 준비돼&quot;",
-    "src": "뉴시스",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwWXZnaHhjZngzZWNHN3hDRWZJeXRSVWtaTTlzQ0I5SFhaQTJUOUxFS0dLNVFHUURvNmQ1V1htX3FzX2syVHB2MXd2ZGxsYndrZVM5MmZ3anJhQlRuYzY4Y9IBeEFVX3lxTE0ycmFFSS1NSV9WQ29xRVZId1dUa3pvZDVsNGtvWEVqOE5qYnFMOUZZWEQxZDBaTHhBWjIwUWwtSzU1RVd1cjBQNXRPQmhSemx4RTNvTVNrWndXN2cyX2tkM1NDemlxbHR3T1JEV0RuTDVjMUlLVFdWbg?oc=5",
-    "pub": "2026-12-28T15:02:57+00:00"
-   },
-   {
     "h": "[속보] 정부, 쿠바 전역 여행경보 3단계 &#x27;출국권고&#x27;로 상향",
     "src": "재외동포신문",
     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1RHdIdHhhRmVZUmxFTVRBV2pPaW96aFh2WmdpSm1jZkhwZnpmemNMUkxTM21EZFE5T2NXRVVzN3pyQXpDam1za3ZsdXBxNFBCWE1QcTJxNXgzMWJ6Y2NDa1ZfWFJ3d1k5TTNaZg?oc=5",
     "pub": "2026-12-28T14:03:46+00:00"
+   },
+   {
+    "h": "[속보]트럼프 &quot;쿠바, 美에 보복땐 본적없는 무력 보여줄 준비돼&quot;",
+    "src": "뉴시스",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwWXZnaHhjZngzZWNHN3hDRWZJeXRSVWtaTTlzQ0I5SFhaQTJUOUxFS0dLNVFHUURvNmQ1V1htX3FzX2syVHB2MXd2ZGxsYndrZVM5MmZ3anJhQlRuYzY4Y9IBeEFVX3lxTE0ycmFFSS1NSV9WQ29xRVZId1dUa3pvZDVsNGtvWEVqOE5qYnFMOUZZWEQxZDBaTHhBWjIwUWwtSzU1RVd1cjBQNXRPQmhSemx4RTNvTVNrWndXN2cyX2tkM1NDemlxbHR3T1JEV0RuTDVjMUlLVFdWbg?oc=5",
+    "pub": "2026-12-28T15:02:57+00:00"
    }
   ],
   "종합": [
@@ -71,28 +71,22 @@
     "pub": "2026-12-28T16:08:00+00:00"
    },
    {
-    "h": "김민석 “탄핵 기각, 거취와 무관”…철회 주장엔 징계 경고",
-    "src": "한겨레",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBUEE1dnVJc2VXal8wNWRDU2k4WjNiZEo3UzNPblhtTWUwWnFlUER0TWM1c2laeGJ4RWpsb0htM3JDRUt1YWZRNjRLR05iUTIzWkZiVnNyV3c0eC1tMXJBMXNxN3NDSW1wYXc?oc=5",
-    "pub": "2026-12-28T14:18:00+00:00"
-   },
-   {
-    "h": "헌재, 조희대 탄핵 사건 “김상환·오영준 회피 안해...재판관 9인 체제로 심리”",
-    "src": "경향신문",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5za0hQY2UwclVUc0xDQ1oteUEzMnViUnNSekhlLTFwTnl2amtCOE05a3hCYTJjcURXLXdMOWdXM2dEaVBaWUpJQWpKMElkZ3FuR0hfUjB5RWh1d9IBX0FVX3lxTFBwWXNHY2xkc0ktRVVwV3ZjZ2FFTFJmNFExRENVdWRoUGg0Y2dyN3dVZElZcWYzcmg5WFlTdWw2eVVmYktDdl91VXVleWdocDJHYnpMX2lSV1JvRkRpczlJ?oc=5",
-    "pub": "2026-12-28T09:22:00+00:00"
-   },
-   {
-    "h": "김민석 ‘신천지’는 징계 기각... 與 계파 갈등 격화할 듯",
+    "h": "카이스트, 15년만에 학생총회... ‘탄핵 규탄’ 94% 찬성 가결",
     "src": "조선일보",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT0g4U3FEODM2ZFBQaXFyRzZzVWo4ZTZobnpidW1CQkJFN3d6M3A0NE9MRDNFeUZ2aFZtWGNpSFVHSXdpUVVhMHpXR1kwc0ZmU3MwWllWVDI5WUtZcjY2aWNPV0RZdXdZbE1KNWhvaUhhUDNxWjl0MFlPVWlVR1VjaVpEVTB1UQ?oc=5",
-    "pub": "2026-12-28T13:57:00+00:00"
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUHltcmZNVHlOcS0yV3hURkQtRWpBMWR3Zm9qRFRjVklpUzBmY2R5cVZ1b2VLOEt3bFN2Q1pBQVFrRjR2R3hCMllxQUszOWFLcEVseE5lT0FuUlpPbHF5ZU5STGdzRFlQN0RFZlZrWkIzWi1jR2xlSHBpcEcwN1RPZTdGTm4tZw?oc=5",
+    "pub": "2026-12-28T13:42:04+00:00"
    },
    {
-    "h": "국회 간 대학생들 “집권당 오판보다 수정능력 상실 더 위험”",
+    "h": "김민석 “탄핵 철회 주장, 당론 위배”…곽상언·이언주 징계 시사",
+    "src": "경향신문",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DS0loZEdRMk5uTzVsRFJtczFZS1JLLWJLeHZFSzl1NWQ4bGYwbHRFS2t4UVVlYk82czIyVk5NVjNWRzF6bmV1bTFPR3JBSlF0SUpSUDJPeDJ5d9IBX0FVX3lxTE9iVW1tTkFMU3lFTHJMeGE3Nk02WFJyR0ZSdDZ2WktzcndWNmVWYjJVN3c3bzlUZXZBQi1hMnpPYkhyRFhyZjdsdERUYTJ2dXJ3VTV3LS03aldBNjdJR0NV?oc=5",
+    "pub": "2026-12-28T12:16:00+00:00"
+   },
+   {
+    "h": "김민석 징계 기각에 정청래 “아니면 말고 식…납득할 수 없다”",
     "src": "한겨레",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QZnQ2M3E5X1RaRldBb0E2djlHMjEyYTMzbFZ5ZGZGVTV5NkVWckoxY1cwYXZRWFhfTm5iUHQyZ01uaUFHWTY1UXkwQVhvVlJ4VTNaR3V6S2VlU3lPN2VfdUNtbmZTSThjR2tfdm9sdlpwYjRm?oc=5",
-    "pub": "2026-12-28T14:21:00+00:00"
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBfenFsUmFNZUpkSE53YVRLMkNXcXdsTmtxSnZKVkx3NE95Y2E3a0VYZUJWRkJPeUZfVHVkV2tHQk83Q3VxVnM0aUFxTmIwM3lnY3Q3OGhMVDRhek84c0hVekRoT0d1YWxUWDdneWRsMUZzWEtn?oc=5",
+    "pub": "2026-12-28T14:18:00+00:00"
    },
    {
     "h": "이 대통령 “독재 비난 전 반성부터”…‘야당 공격’ 국면전환 나서",
@@ -119,10 +113,16 @@
     "pub": "2026-12-28T13:06:00+00:00"
    },
    {
-    "h": "경주시, 공무원 구금 알고도 10여일간 &#x27;쉬쉬&#x27;…사태 감추려 했나",
-    "src": "연합뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxdV9mQmZUWTgyXy1KbmtsZXZBTFNfcng4SkJIWmpNUTdWVG8tSGF1M0NPTHc4RVMyZS1FSWgxSVIzSktKaFVGdlNSc2pzUDRaU1dhaUF5UjI1VmvSAWBBVV95cUxPUlhCZXNRejNCbDl2TEM3NDdiLUhYbVRQcktGcXpUN3dESDl1UE0yX3hYQ0Z6Wkc4Z0RsTTByd3lPX1lIWjk0dC1lSnFSOTZodFpRUzVkR19OSTFFdkhtQmk?oc=5",
-    "pub": "2026-12-28T07:55:25+00:00"
+    "h": "국가교육 10년 계획 ‘내신 서술·논술형 확대’…대입 개편 또 미뤘다",
+    "src": "KBS 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5FOWRZRnotU0FsaUpQcEJOWWU2TTV2YmpxdXIxU21Vc25ROXc4RzI5UTNqdTVDd0tPb0s5YTNRVUdTa1hnczBmZVNka2VSUGd3UXFhenB6N1NPcHYzeHpYZVdQOUFQUQ?oc=5",
+    "pub": "2026-12-28T12:39:00+00:00"
+   },
+   {
+    "h": "미 공군 비밀 보고서 “전략·인력 준비 없이 이란전 감행”",
+    "src": "경향신문",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43R1J2RFFWc3NTRGFWQVBFRk1iRmU1ZVR2QmJmWG9rWExvdTVwTTFRUEtuUFZjMGR6Yl83OVdpaTFhVHRDZWREcm8yeWhMY2NybUw5X2lxY1IxUdIBX0FVX3lxTE83NkhZYUJZblpDTkYweUpSYkxOOS1pZHFqTmJsa2xRSS1kYlk4RVh0RUItMFdSR3ZLMm4tYnNGMXgwcmNJLTVpbkFub0FDSmFWSUJqUkxUR0hTYUtNdk40?oc=5",
+    "pub": "2026-12-28T11:59:00+00:00"
    }
   ],
   "경제": [
@@ -313,12 +313,6 @@
   ],
   "연예": [
    {
-    "h": "[주말 영화 박스오피스] ‘어벤져스: 둠스데이’ 관객 500만 돌파 눈앞…‘듄: 파트 3’ 예매 1위 올라",
-    "src": "국제신문",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQT3FZU05WM1ktSkJrWDI5YkptNzhmeUlvXzVfNGFTN1dmWXNXNEx1bEdrT1dXbnluNWhiMVNvMl9vMkRnS1NnMEdJWjdyM3ItUmUweW5kakNjZm5KRkdPaUlTeXVPMXVJNWVVV3hEbGZlZmFxbTdBbEhnczZaR0hPbkxVeEE0b1Axb2RmcEhn?oc=5",
-    "pub": "2026-12-28T10:26:00+00:00"
-   },
-   {
     "h": "수지♥송혜교가 또..여신들 우정ing..시사회서 포착된 특급 응원 [핫피플]",
     "src": "Chosunbiz",
     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQem9qdDM0M3I5YTI5NzA5NjJadEFIVzd6YVk3VlZDQVpXR3R5YXJkWG8xTF94TW43cUgtVGZHVDNvYVZNYXRCYk5PNFVXS1ZvWnFXLUNpb2lwWEk5aGYxNDZmMjNKNTBGaDJCbDZsV1ROdlVFODBPRjBvMHZ0Sm0zZ0ZtUkxiZTY2Mk14bGdnMDlyLU3SAacBQVVfeXFMUF94RmNRUmpEaWxTc2JMQzlWdDVKdWR0Y0MzMG1YcWN1U09BcE9XRU5oTUNSN3BmX2ZMdXNZTnZYWExiLXh1bkJicE5lU05pNlZ2NVdEb2hzeURCTEdXQ2N5UzBQMGNmc3ZOaGZMWHJLeHBvY0JjRmJaSTNKczEtYllpNGdOUkh5OXZsWXlSV05LVDJFTDVOcEpaeHgwVGFqZjAyZHEzZ2c?oc=5",
@@ -331,6 +325,12 @@
     "pub": "2026-12-28T16:07:00+00:00"
    },
    {
+    "h": "[주말 영화 박스오피스] ‘어벤져스: 둠스데이’ 관객 500만 돌파 눈앞…‘듄: 파트 3’ 예매 1위 올라",
+    "src": "국제신문",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQT3FZU05WM1ktSkJrWDI5YkptNzhmeUlvXzVfNGFTN1dmWXNXNEx1bEdrT1dXbnluNWhiMVNvMl9vMkRnS1NnMEdJWjdyM3ItUmUweW5kakNjZm5KRkdPaUlTeXVPMXVJNWVVV3hEbGZlZmFxbTdBbEhnczZaR0hPbkxVeEE0b1Axb2RmcEhn?oc=5",
+    "pub": "2026-12-28T10:26:00+00:00"
+   },
+   {
     "h": "에이티즈 산, 열애설 직접 부인…소속사도 &quot;허위 사실 유포 법적 대응&quot;",
     "src": "SBS 뉴스",
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9oUlVfOWhoRk8tZlNPcEdtZ0JpR0NjZDBpSWpVMjBjNXQyQzd4QWVtTWJZSG9kVnhsb1FVUzJfenU1Vm1HNUx6MXFJdW54UTQtNnJ4ZjAtdWZKRkxNY2lPOHo1U2ZuTG5VRXc?oc=5",
@@ -341,12 +341,6 @@
     "src": "YTN",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mT0YxTGZmczU0eURwVzJtZlA2bXpMVVNoNUhJbmUzdXdxdENNUUFKZHgwQkh1NDBLTDI2YnRmMU5qYXF2YkdCU2VmNHJ3Ny1wM0g0UDUwblo3RFJ3MXc?oc=5",
     "pub": "2026-12-28T15:01:00+00:00"
-   },
-   {
-    "h": "주영훈 &quot;악플 때문에 우울증·공황장애에 환청까지 와&quot;",
-    "src": "파이낸셜뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzQjl5cEducWtTcEJfTE8xYWVjcjMzTGVacnVrN0lKbHBWTWR1VTQ5cVhxdkpuUEV4NmVCVE9pSHh3WkZSdWIxWDljaTY0UlhQVTF2aXFZY1BJQQ?oc=5",
-    "pub": "2026-12-28T15:00:38+00:00"
    },
    {
     "h": "‘소년범 논란’ 조진웅, 오늘 진짜 연예계 은퇴…‘두번째 시그널’ 오늘 종영 - 스타투데이",
@@ -371,6 +365,12 @@
     "src": "연합뉴스TV",
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zSEd2c19VZkZzZEhPRmNPZVVwa2JBNERkeTNwSmNLdV9ZalNNandOWm1ON2wxNkpkbHk4UmRFUlhjc2J2R3lZUEVaRGxhZmNjd09wZnlPcVdnMmdWd2ZpTlpsdFlVU00?oc=5",
     "pub": "2026-12-28T04:54:00+00:00"
+   },
+   {
+    "h": "박은태·김준수·전동석, 저주받은 대공으로…뮤지컬 ‘세이렌’ 캐스팅 공개",
+    "src": "서울신문",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JcnJJNmhURzhWUThvdWlPUGNmR3NDSEZvVExTWXAwUkhsNkFsakFyQnVua2ZGY09xWjd2VlUyVUxVaTFUblBrQ0M0M1FqZTJIaG5TTElJMnZPdUVXMm1vcDZNaG04M0tiSEh3QkFTOXJUWnBhS3JaWEhBNA?oc=5",
+    "pub": "2026-12-28T08:49:36+00:00"
    }
   ]
  }
