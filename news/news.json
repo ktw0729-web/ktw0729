@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 03:51 KST",
+ "updated": "2026-12-30 04:20 KST",
  "cats": {
   "속보": [
    {
@@ -21,6 +21,12 @@
     "pub": "2026-12-29T14:47:51+00:00"
    },
    {
+    "h": "[속보] NBA 역대급 초대형 빅딜 탄생! GSW 충격 결단→커리-갈매기 듀오 뜬다... 우승 위해 왕조 주역마저 포기",
+    "src": "루키",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DbjBNdngxSGZXSVpWdHVRNnAwYnNxNXNiRklQb01SZExSaE5yelJZTWctOFg4MU81Y0RpNHkzZzdsSzdtYzFDdUJGalBPYm1nby1JekE3Y0EwS0lCYzE4M2FjUlNmemozTVhJ?oc=5",
+    "pub": "2026-12-29T18:27:34+00:00"
+   },
+   {
     "h": "[속보] 뉴욕증시, 美 쿠바 공습 긴장 속 하락 출발",
     "src": "뉴시스",
     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CTlNibk43ZXhqTEdLc0dNekZ2V2t6Rll4TFpvNHBQSHh0NGZJMEhJTDl2Ty10SGw4WFVjRUFmME1WRnBYZk0ydWRMeUNqQkxWZ043eVo3QWhsTUFtb1FaRtIBeEFVX3lxTE16NTEwLXl2aUxXTFY5YUlVWXZaM0xXNWZSbWMxaGo3bXV6dU1JZHp3dDF1VWt0aFV4Zm9mdEs4azFmcVdGV3NOdXlNcVVLQnhZcWdteHgwdHlWNmN5bS1SeERnMHkzb2ZWLWNyOE9TRWp4YTI0UW1sUw?oc=5",
@@ -31,12 +37,6 @@
     "src": "울진투데이",
     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5HZmxzUjVrYTRLNjVia2FzOVdhNXhnaHd0cVE2T09lZFZDMmJzTmVOVFdXOFdBNVZsRE5EdWlWQ1hEeVZZSExxeG52ZDhqWmR2ekxZRHNKODVIUjhXeWo0Vk1obUllRXZzZVhV?oc=5",
     "pub": "2026-12-29T13:58:58+00:00"
-   },
-   {
-    "h": "[속보] NBA 역대급 초대형 빅딜 탄생! GSW 충격 결단→커리-갈매기 듀오 뜬다... 우승 위해 왕조 주역마저 포기",
-    "src": "루키",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DbjBNdngxSGZXSVpWdHVRNnAwYnNxNXNiRklQb01SZExSaE5yelJZTWctOFg4MU81Y0RpNHkzZzdsSzdtYzFDdUJGalBPYm1nby1JekE3Y0EwS0lCYzE4M2FjUlNmemozTVhJ?oc=5",
-    "pub": "2026-12-29T18:27:34+00:00"
    },
    {
     "h": "[속보] 뉴욕증시 주요종목은?…엔비디아·마이크론·AMD 약세",
@@ -89,16 +89,16 @@
     "pub": "2026-12-29T09:09:42+00:00"
    },
    {
-    "h": "[논평] 제1차 지역 돌봄 통합지원 기본계획, 지자체 중심의 보편적 권리 체계로 전환하는 계획이어야",
-    "src": "참여연대",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0cV9nbk9hbERrWm1FUWRNamh5VVZVa3hPQmdMZ0p5TkhCUjVzNVJsUVpvZzY4dERWSml0OUNGd1BveERXLWpVNFVNcjg1TzZacUdj?oc=5",
-    "pub": "2026-12-29T06:30:03+00:00"
-   },
-   {
     "h": "6시간 기다려 개교 첫 학생총회… 울산대 99.3%·유니스트 98.2% 탄핵 규탄",
     "src": "조선일보",
     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPS253MzJ1ei14QXcwdkx0bG5DcnBIMThkajB2b0t4OEFyM0VCNW5ET1ZLdHhtTlR3d3k4NngyUWN1bm9Eb09UcGE1ekpXMTU0V2c0UEFoVkkya3pFOHpuNG1TUVljLTVNMGxJOWdJR1hKT0RJSGhEWlZiZ05CeXZ5MHRhajB1Zw?oc=5",
     "pub": "2026-12-29T13:58:00+00:00"
+   },
+   {
+    "h": "[논평] 제1차 지역 돌봄 통합지원 기본계획, 지자체 중심의 보편적 권리 체계로 전환하는 계획이어야",
+    "src": "참여연대",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0cV9nbk9hbERrWm1FUWRNamh5VVZVa3hPQmdMZ0p5TkhCUjVzNVJsUVpvZzY4dERWSml0OUNGd1BveERXLWpVNFVNcjg1TzZacUdj?oc=5",
+    "pub": "2026-12-29T06:30:03+00:00"
    },
    {
     "h": "[속보]이 대통령 “조직 이기주의·상식 밖 억지 주장엔 흔들림 없어야”…공공기관 이전 의지 강조",
@@ -107,25 +107,31 @@
     "pub": "2026-12-29T01:21:00+00:00"
    },
    {
-    "h": "경찰, &#x27;세무사 수석&#x27; 여자친구 압수수색…부정행위 도운 혐의",
+    "h": "제주항공 참사 2주기…무안공항서 다시 부른 희생자 179명 이름",
     "src": "연합뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40c24tWmR3cTFTLThMdzlyT3diVVRrWjl3bGFnSnd3azJxTGRWRDJDYkNSU1h6V0JFb1pQbmJLR0VHYmxFdElCS0tCNVJOSDZKTFl5N1pIV3M1ZDjSAWBBVV95cUxQMjhSdXl4ZjZCYnRnM2ZsbFRZUi1NVEVLVGJmUzE0cmNKR3c5UDV3cldPbVZpRm0yYUQ0Wm9jamc2TUJCTWRFWFp3ZkUtRkY4WUxjTUU4TkNjNmdHS2xqYVI?oc=5",
-    "pub": "2026-12-29T02:06:50+00:00"
-   },
-   {
-    "h": "이 대통령, ‘제주항공 참사’ 2주기에 “깊이 사죄…의혹 끝까지 밝혀낼 것”",
-    "src": "한겨레",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9HaW1ERC1MVkNVNlFjd1dLa2RtampwTUd0R1J1aVlBVFc5Z0xjNHJubHpIMGphb3hrblQyMWVrS1VuNFpkSm5kUGNPSjBsWDA4eWJVeWNVMFMyZkphQ0NES3pXQ3lDZEZLaWs4?oc=5",
-    "pub": "2026-12-29T01:08:00+00:00"
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwcU9hS3BjMklwckVROTRvUzBCX25jOGwwLVVLbGp5M2E1S3EtZl9CZTN5dTlPYTRXSXlkQnhXcGYtNUx0RGR2LUduSTdOOVNLZXFGNHF2VkZLZlXSAWBBVV95cUxNMnA0ZHlyaDdRQ3ZLc3FmaUt5cXpVdzdYM3lLcExKWXVDWkFGb01VUjNDYU1kQ0NZS0w3UGFDaEtNNE5QdHI4LWtHbENpblBIWmRvNkZTMThETGxLX0lCUVc?oc=5",
+    "pub": "2026-12-29T02:57:27+00:00"
    },
    {
     "h": "정청래, 김민석 징계 기각에 연이틀 반발 &quot;납득불가&quot; &quot;당원과 어깨 걸고 나아갈 것&quot;",
     "src": "조선일보",
     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc0xaZTVReUZVTHYxdWVvLUhRb1I5N1NkSlo3aGx6amhyWVZsUjcyTHdrcHRfMDd2VXhzeTRvX0prdXRtN0U5RUtFZTdoNXpFbnRyb1lWZVdZMEo4V1l1SlBURDhqakJ5bFdhZkczVW5ManBLcWtPQkhQd2ZXNm0teTk4V3pvdw?oc=5",
     "pub": "2026-12-29T01:28:34+00:00"
+   },
+   {
+    "h": "&quot;혼자 범행했다&quot;더니…AI로 세무사 수석 합격한 男의 반전",
+    "src": "한국경제",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11a3p2MjFNUXhCZ2pvak5oLXA3THFUQ2RDQkh3WldGTURBTGhRQVI4RUFLUGIxaklZeFkxak1sTnljRlQ1UTlHLUNvRGNlTWhyMDdGTURHMXRGQQ?oc=5",
+    "pub": "2026-12-29T04:55:18+00:00"
    }
   ],
   "경제": [
+   {
+    "h": "쿠바 경제 70% 쥔 비밀조직…트럼프, 정권 무너뜨려도 안 끝난다",
+    "src": "JTBC",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYQUtvU21FbGw5c28wT0VxLTJGblI3amJXR19VV2l6TloxZ3hQSUNoVjlFcFl5WXd5cVptanVlb2U0OHV5NnRGT0ZpRTdTNUxkTHB3dg?oc=5",
+    "pub": "2026-12-29T10:47:00+00:00"
+   },
    {
     "h": "[美 쿠바 공격] 경제 망가진 쿠바…美폭격보다 두려운건 빵없는 현실",
     "src": "연합뉴스",
@@ -133,16 +139,10 @@
     "pub": "2026-12-29T18:29:44+00:00"
    },
    {
-    "h": "[美 쿠바 공격] 이란과 다르다…글로벌 경제 영향은 제한적",
-    "src": "연합뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLbFpmbW85OFJ5UG5sYTZMNmZYWkF0TkY5eWR4MG5mMlZUVWUzd0s5RDZUZ0ttRFF0XzZJQ1BySXdod3VTUEJQUzEzQ3YxZ2IyNjBEQzFWMjk2MlHSAWBBVV95cUxOME45MHprOEg1aHZ1TV9LTjFoWXNlQkVkVU5hLVFHSFByUlE5cGRSSE55V1d1VW1rR0gtYXJ2ZVVVQUhlX29jY1lXSGFzNWhIRS1nREdhMXlsWm1UOUFpRjY?oc=5",
-    "pub": "2026-12-28T12:09:08+00:00"
-   },
-   {
-    "h": "쿠바 경제 70% 쥔 비밀조직…트럼프, 정권 무너뜨려도 안 끝난다",
-    "src": "JTBC",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYQUtvU21FbGw5c28wT0VxLTJGblI3amJXR19VV2l6TloxZ3hQSUNoVjlFcFl5WXd5cVptanVlb2U0OHV5NnRGT0ZpRTdTNUxkTHB3dg?oc=5",
-    "pub": "2026-12-29T11:35:12+00:00"
+    "h": "[경제읽기] 美 쿠바 공습·배당락…코스피 부담 키우나",
+    "src": "연합뉴스TV",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBQVFXangyOWF0WVNsYXAySmxrdFRONkNnZEtqN01yT1dfYmRvVURhekdlaXBFZjZZdFFhQ2MtWHFUQjlRY1JaOG15TndZWlg2OTMxUjFVYmdodFNwMEhLSnNkNkJ5MXc?oc=5",
+    "pub": "2026-12-29T04:34:00+00:00"
    },
    {
     "h": "농협경제지주 ‘하나로유통’ 품는다",
@@ -313,28 +313,22 @@
   ],
   "연예": [
    {
-    "h": "협박으로 번진 아일릿 ‘체포하겠어’ 콘셉트 논란…소속사 “법적 대응”",
-    "src": "경기일보",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHSE1DVGRaX1VfVDFTcHY5eXE2dzRBUXZoUFBYOXlxUDF1bTJlalRJNjgwMWx5TzBNRXgzODZCWEo3MTI5LXhxcFdWLXlZaHQ5YzFEWWVJUVdNQUU?oc=5",
-    "pub": "2026-12-29T07:20:09+00:00"
+    "h": "가수는 노래따라 간다더니…아일릿, 싹 다 &#x27;체포하겠어&#x27; &quot;음원성적 조작 의혹 고소&quot;",
+    "src": "조선일보",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTWlxNmlzWkRIRllESVo1R3ZyQ21OcTFDSWZneG9jalI1QzE4bjZaZURCVmVsX0VGM1p1S3NYQ0JuVWlLOWFYYkh6anY5V1dOWjFOUGRVVlNXX3BmNFhaZEViSUVoLTZPZ2ZkY2tBQXczdDRzQVN6aENFUFVNZUNFOVU3U2pCYUY5YXc0YmpVLWd6ZzBU?oc=5",
+    "pub": "2026-12-29T10:02:00+00:00"
    },
    {
-    "h": "&#x27;MBC 방송연예대상&#x27; 김민, 초유의 돌발 행동… 신인상 트로피 받자마자 &#x27;퇴장&#x27;",
-    "src": "한국일보",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ORVJoOXk2djNfMUFmdkVtaHpyekw1X1ZJMXJEejhvZkpzMTltWUZ2SXMxSmJ4akktQkR4WTN5eWFJcjdGOVduUDFrY3FVYWwwSDJmdGpIQ0Q3ODdpUDkxaGhydTV3alpEWk1nQ3BR0gFzQVVfeXFMT29BWkl6cHNpN1JhYm44MTlUa0NhWHRiY21nQndIYzhrZXNhbUc5bDExYWhMcVpYOGd0M3d5WWRIUTBHVlk1OTBWR1Zxd2NHc2Y2bTY1Q3psSHdaMHJ5alZPa25LWnhPbXVpbWR6SWdOWENuTQ?oc=5",
-    "pub": "2026-12-29T12:32:00+00:00"
+    "h": "&quot;파격적&quot; 김민, 신인상 받자마자 돌연 퇴장..전현무·장도연도 당황 [2026 MBC 연예대상]",
+    "src": "미주중앙일보",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9HSWZOLTI3bUhGVDhibmlwUEotN3dxdnpGRk00ck9XSS12b2dHS05icGZQUGxtc2U2bkJUdHFKeURULTdRVUZYcS1oVHpGaUxqQ1Buem81bHFfUFAwYUJtSFFB?oc=5",
+    "pub": "2026-12-29T12:29:00+00:00"
    },
    {
     "h": "[오늘의 운세] 2026년 12월 30일 별자리 운세",
     "src": "YTN",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDOWNIU1RWaVJSSG1Mc2hzejR3aks4Sm1XMzBoLTNneU1sM2llZ1Uxc3lVanlmZVV1UlpxS2d4SHpKTXR2S0tyQmNlRDQ0SGRNOVdhZjZCaW1CSlVxWWc?oc=5",
     "pub": "2026-12-29T15:02:00+00:00"
-   },
-   {
-    "h": "‘현대家 며느리’ 노현정, 방송 떠난 지 20년 만에 유튜버로 복귀",
-    "src": "주간조선",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QZzFuZ0N2dHAyTGNwcTJ2ejkwOFQ3TW9HN2EwQXQ5YVRWZmppU29qMlFSWmlOZG5xNVhjdTBvVE9obHY0NVhFSVRPOXo5T0NjQmg0WXBYX21oYlhUcTdwdk9mTkVIQVJKRDg4?oc=5",
-    "pub": "2026-12-29T10:28:17+00:00"
    },
    {
     "h": "이별의 과정 집중했다지만 정작 ‘수지’만 보인다···‘실조찬’ 스토리 어떻길래",
@@ -365,6 +359,12 @@
     "src": "머니투데이",
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WWVRuTE5wSzNjQ2lYbjBBWUtSWmZkMlhPempPTkVsUVRzemRjbXR2WkZueXpLemRjSlN1UjdzLXRQWkxIdUhsR0dMUjhqN3FJamhqQ2VEUkJiaWZ4N0FLNVB4ejE0aVhxWGfSAW9BVV95cUxNS0lZQS1JWTBXdFlLcUNKUENZakF1b09IbW1XV0pwZ0hlbWt1MDJmdU9FZXR2c3FEOUNaV0FpWklrSF9YT25BQzl4bzZDYkZvMkJWSm1HZnVTN0VyMV80SG04WVFMTVlPNkxpSXgzZm8?oc=5",
     "pub": "2026-12-29T03:08:00+00:00"
+   },
+   {
+    "h": "&#x27;최우수상&#x27; 또 경사! 허경환, 예비신부·2세 언급에 눈물 &quot;축하해줄 두 명 있어&quot; [2026 MBC 연예대상]",
+    "src": "조선일보",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYzZZS0xBaDYxWTNlMmJ4SGNjVjZQd21vbWR5OXBqcm04YzFoaDUxT3JtUVl2aFU1X2ZnZEVJa1FNVU9kSDJTZHR2M1VDNndTU1Y2UEJ2alBIdlFGSnFxNkc2MmtzMGhTSWZrSERHbzhOdzdfNVBSNEZfUlRKU2JzVjY2WElmMm5rZy15Z2plcw?oc=5",
+    "pub": "2026-12-29T15:58:00+00:00"
    },
    {
     "h": "KBS 드라마 “엄마가 미쳤어요”에서 시한부와 비영리단체의 불편함",
