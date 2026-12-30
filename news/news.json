@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 01:08 KST",
+ "updated": "2026-12-31 01:20 KST",
  "cats": {
   "속보": [
    {
@@ -21,16 +21,22 @@
     "pub": "2026-12-30T11:08:57+00:00"
    },
    {
-    "h": "[속보] 울진군의회 예결특위, 무소속 불참·정족수 미달 속 진통… 오늘 밤 10시 제5차 본회의",
-    "src": "울진투데이",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuUFp3Q0cyWFRxRkJ2TDg2ekNXTDRNUHh4MEtjMUNEV25YSmJCTHR6a0RrcWtKeXUxbnFZaFVwb3dtZE9xZkt4UTAwTjNQUTFfa01FZmQycDFKR3RDUWgwX2pENHlNNjlHRUI0ZA?oc=5",
-    "pub": "2026-12-30T12:46:18+00:00"
+    "h": "[속보] `정족수 4천675명` 경상국립대 학생총회 성사…5천20명 재석, 해 넘기기 전 개회",
+    "src": "매일신문",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5EZFdTbDR6X0hWY1J3aUdlLVMwLUREd3BvSS1GdXhIQTJCQWcybUxqbXlwZmxnanJ3SkhDUVA2U1pwa3I3dUt4RFdpN3M1RHFreERveEhrY2dURmxOenlaNGpB?oc=5",
+    "pub": "2026-12-30T16:07:53+00:00"
    },
    {
     "h": "[속보] 비트코인 4만9000달러 상회",
     "src": "블루밍비트",
     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5QaWVRTjY5Z28xbUxGUWNKOE02SWlRR2p3ZXd4RUh6UGF6LVVWV3F0V2djekJQVEVNQUVvWlo4Vk41aHY4XzJmWU93cDBqbzZG?oc=5",
     "pub": "2026-12-30T14:17:15+00:00"
+   },
+   {
+    "h": "[속보] 울진군의회, 2027년 본예산 7,840억 원 확정… 농어촌 기본소득 139억5천만 원 삭감",
+    "src": "울진투데이",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84UjFrN3RoQi02TFFIOTgteFZ1WUV4cV9TbEpCTUpZMF91RFpuRWprc1VIcmlUWC1MSnRUX1VobURjR0dVT3ZHcTc0SDZZUE81bEI5TzRoYVZUMldyZ3pNX2ozaTlKM3kyUTVv?oc=5",
+    "pub": "2026-12-30T14:20:56+00:00"
    },
    {
     "h": "[속보] 대구가톨릭대도 규탄 대열 가세…탄핵소추 규탄안 94.9% 찬성",
@@ -45,22 +51,16 @@
     "pub": "2026-12-30T12:53:24+00:00"
    },
    {
-    "h": "[속보] 경상국립대, 탄핵 규탄 학생총회 개회 정족수 4675명 충족",
-    "src": "뉴스1",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CWGNVczVqUEtzem5aZnZkQlRMelo4RUl5aFBHQmhnT010NFd0V3RjcWlGcXNFV19xLWZLQklLelVBWGhvVVp5S0QtRW5TRi1mck00QUFSMFFEVnRJSGdv?oc=5",
-    "pub": "2026-12-30T15:48:53+00:00"
-   },
-   {
     "h": "[속보]뉴욕증시 3대 지수 소폭 상승…다우 5만400선, 나스닥 보합권 등락",
     "src": "CBC뉴스",
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oRHVlRUNHWkltTmcxdkRVOC03QWdpSWNTbTZsd2dyWGpiSjZOM0FlOTlPNU1uOVFlWE8xdTNteFo2R1J6QzhvdTlETVRsX0RPbTVsS0ZKWHJCRVRZR2dUX0pfOW1NR2lr?oc=5",
     "pub": "2026-12-30T14:45:00+00:00"
    },
    {
-    "h": "[속보] 비트코인 4만9000달러대 회복",
-    "src": "블록미디어",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9pV19hclpQNERzcl8tS2o2RmpmdnliRTcxWDlWU2dCTGNzcGhlSWZmcHc1akpGb0VXRlk5aHQ5WEdScVVFaG4zQ3F4YTVtbVd3Z0djbW9Namg?oc=5",
-    "pub": "2026-12-30T14:56:49+00:00"
+    "h": "[오피셜] &#x27;충격 속보&#x27; 모레노호에도 악영향? 대한민국 주전 센터백 최악의 날벼락...부진 끝 감독 경질→새 사령탑 전격 선임",
+    "src": "스포츠조선",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1tanZmdU9YOHdleGFRRC1yUXZIdEkzYzlnWUxhTkJHWnQxM1c4UlJKZEJ0YXVONWtCaUY1RWJHektkdHpmd05UX2dtOUlwczBwWDJSOTQ0Y1dxemtoMGdNTFNYRkxwSFZoUE5adlpia1Y5NTZ6NEpmNXlZZEtkUQ?oc=5",
+    "pub": "2026-12-30T14:41:34+00:00"
    }
   ],
   "종합": [
@@ -83,10 +83,10 @@
     "pub": "2026-12-30T11:45:00+00:00"
    },
    {
-    "h": "전·현직 교사들 “우리가 가르친 학생들 ‘탄핵 규탄’ 안타까워…극우의 교실 침투 경계”",
-    "src": "경향신문",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YODAyS0xSNVl4SHcxRDFQczVTaTZQZjc5LVFPSWpvMmotb2NnNVpxWnppdHphcHdVbS1uNkhfdi1rcE9JY2dhbTRRelQ3YmVCX3EwempYWGtzQdIBX0FVX3lxTFBBdW5QSDlGNTZubXF1UlFxcUN3ejlvVnRWSjFOOGJMdGZtSm4yOEIzV3BSdk9JdzFuMTZmSHRDcEdvQzhhNjd1UVprS0FoMzVMVDVvNHpMV3d4djNuMGhr?oc=5",
-    "pub": "2026-12-30T07:50:00+00:00"
+    "h": "‘장동혁 사퇴’ 연판장 돌리나…의원들 접촉하는 주호영에 주목",
+    "src": "동아일보",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBZYmV5OWpYMjdLcUt6ekZfV0NUZHpSeU5VWmtaUzIwUkYwZlBDaUllR0pPVU84b093M19rQ2FnYlYyeDFSUU16SkhiMGJGbHFkc1pINndZOXNZLTBHencwc2VoNURyMFdGeExYV3MzUnJRVjVORzhB0gFmQVVfeXFMT252cWljRm40dmllT3V0eGVQLWxMQU92alIxNy1rZFZJQ2NxeS1pMzFvYWVlU1BneDNsc2NsTUpTMDNacEUwMTRlMThQQ2tvYktvREZqcV9HQlVtNl9CVUdXTTNpZjV3?oc=5",
+    "pub": "2026-12-30T05:58:00+00:00"
    },
    {
     "h": "울산대·UNIST 학생총회서 &#x27;대법원장 탄핵소추 규탄&#x27; 입장 결의",
@@ -101,16 +101,16 @@
     "pub": "2026-12-30T08:25:00+00:00"
    },
    {
+    "h": "유조선 기름 유출에 제주 초비상…&quot;추가 유입 가능성은 낮아&quot;(종합)",
+    "src": "뉴스1",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85Uzl5YjFQcmxmcTNKQ3RxclBGY3BWZWFwVWpLamhkYkRnZWRtdE9lVzNKY2hMRk1tMmUwZkdLdE1DaENGTlVDMkZzT2dDd0ht?oc=5",
+    "pub": "2026-12-30T11:22:52+00:00"
+   },
+   {
     "h": "새해 첫날 매서운 한파 밀려온다…체감온도 ‘영하 20도’",
     "src": "경향신문",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9maThpRlY2SGFTS0pROEVrN0dqejZKb2hzMVk2YlgwaUdMZEd4NzdNRTVrZjJGa1RfZ05yRjdpekFucUdCQ2RzbUUxZVRkMWQ0dTA2aEZwUWdsUdIBX0FVX3lxTFBJMV90ekdYX1B2TDFLNVhzbWxnNFg4bFRRel9LaG5BTERtbzREU3VwY3dSVEVGMWVjWEtkV0JncDJFVjd2MWZQemlaVHVJWnIwODNzUnYxcmhBZnh5RmM4?oc=5",
     "pub": "2026-12-30T06:34:00+00:00"
-   },
-   {
-    "h": "유조선 사고 기름띠 확산…제주 해안선 사수 총력",
-    "src": "KBS 뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LeHZpakZPYVVjdGpEYnNvT2dwLUpiVXQzTmRxT3BSTy1HMEZMQndFVnNJbFJkRm5WVUZwSkhiTkY4Y2NpX0xrYjR0ekhyMjh5Wi11NjR3OHZQUTg?oc=5",
-    "pub": "2026-12-30T08:20:00+00:00"
    },
    {
     "h": "러, 새해 휴전 직전 우크라 공습…젤렌스키 &quot;北 미사일도 사용&quot;(종합)",
@@ -313,16 +313,16 @@
   ],
   "연예": [
    {
-    "h": "공유보다 빨랐다..&#x27;결혼&#x27; 박병은, ♥예비 신부는 김고은 닮은꼴? 이상형 발언 &#x27;화제&#x27;[Oh!쎈 이슈]",
-    "src": "조선일보",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTVA2czdVTTVGM1dBYkVWYzZXR2JTRmRZMGVCelFnTTJfRGdhZ1AxaHF3NzRWLXczeWxNRWJyWW82TDVaNGJTcEE0U2RUSUZiNGw1NjlGd1ZsZ2tncWJ2bEY2M3QydkJvTDRxSTQtZ2RXTERqZlo5cnRiOV9zNUFiYTN1dFRrWnFzT1BrYmE2dw?oc=5",
-    "pub": "2026-12-30T08:32:00+00:00"
+    "h": "배우 박병은, 내년 3월 결혼…비연예인 연인과 백년가약",
+    "src": "전남일보|진일보",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2MWVBcGVaRzZEWUlOOXM4d0d2b1Y5WEl6OTJLVUhFNU43QzMtQXY2bXFnd1poWlFLM2Y0alZmVURRVEVqNU1wM0VNRHRIb2tMby1IMmMzNWlIX2h4aE51RkI5VGhrLWNZQk9mM0U0cw?oc=5",
+    "pub": "2026-12-30T08:02:18+00:00"
    },
    {
-    "h": "[오늘의 운세] 2026년 12월 31일 띠별 운세",
+    "h": "[오늘의 운세] 2026년 12월 31일 별자리 운세",
     "src": "YTN",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9xS09iSks0SE4yajJQTHM4eWpYZnlOTkI1dUFEUGI1eG16VkUxMkVOSjB1R3hJZWFvSmZpaXNjd0xsNjVQQlk4bnZrVXkzOE1CQXkySHJfYklBUlhHdXc?oc=5",
-    "pub": "2026-12-30T15:01:00+00:00"
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1oOVhIQ3REemJTRUZUaW1iSGlnSVduR21zWGRrYkEzRHRDbkJTQUFVY1ktNVRvV3BoQllDZjlTeEJJV01JSjRGWE8zOExxY3NSdFpvcXNjby1Dd1RrSlE?oc=5",
+    "pub": "2026-12-30T15:02:00+00:00"
    },
    {
     "h": "[리뷰] 실연의 초연함과 만남의 설렘을 머금은 배우(들)의 얼굴,",
@@ -361,16 +361,16 @@
     "pub": "2026-12-29T21:57:44+00:00"
    },
    {
-    "h": "‘가능한 사랑’ 전도연, 카프리영화제 최우수 여배우상 수상",
-    "src": "KBS 뉴스",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9mMlJRVkJMeXVPX052N082ZS13a2QwUUJJWTlleHViMUlRdDdiUmQ2ckJHNllIaURvSUJyMy0wZlk5ZmhfYXNva3N6RWEwMU1EVDdwTnkwN0lLQ0ZWeFVfSFlhd2FOeGlLeTA4U0RB?oc=5",
-    "pub": "2026-12-30T14:37:00+00:00"
+    "h": "‘어벤져스: 둠스데이’ 간달프에 스탠 리까지…이스터에그 공개",
+    "src": "JTBC",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5jQUVEdS1nTGVaQ01ZMWF2R0hpV0hTU1ZXTXJ5UTFsMk1RLWxRVF9ETEtpQkNSdjBrdFk3QjBMaFBvYjNXVDQ4ak5pUHVaLXd0Nnp4ZA?oc=5",
+    "pub": "2026-12-30T07:53:00+00:00"
    },
    {
-    "h": "[핌in현장] 유승호의 운명이 관객 손에…마약 근절 캠페인의 새로운 도전",
-    "src": "뉴스핌",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxUWtrWkFvNXIwZGNJVmZNOHVXVFByRVVxSGhRYXVESkRaUDNJRFdHNnRQbFpYemNJaW85S0RfLWNpanBlTnNDN01TcnBndEh0SldqN3Vyd3oyTDI5?oc=5",
-    "pub": "2026-12-30T02:40:00+00:00"
+    "h": "&#x27;가능한 사랑&#x27; 전도연, 카프리영화제 최우수 여배우상 수상",
+    "src": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54UzVpeXdrSVBReV9xd2RLOVZvRzhsYjFkZ25GVWxXd3hSRnhBeEJJV0RCVjZFaHdSMGJOejVhbHNoU2hrdUQyTWdHNXFJWDc4SmhoZEI1Y2RPdEE?oc=5",
+    "pub": "2026-12-30T14:25:22+00:00"
    }
   ]
  }
