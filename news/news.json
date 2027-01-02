@@ -1,18 +1,18 @@
 {
- "updated": "2027-01-02 12:20 KST",
+ "updated": "2027-01-02 13:20 KST",
  "cats": {
   "속보": [
+   {
+    "h": "[속보]美, 이란 공습 재개…트럼프 “에너지 시설 공격땐 초토화”",
+    "src": "동아일보",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0wOTkwc01lb2R4blhSNzhmZFdLNEdQVFNMYWlZX0JieXVXa0ZfUE9hM0J3REVmOVphZHdvVXJQa0xBSnFnVnhRRjhnMUNKenI1TVBPQUFzcThvTU0zS0JNbzJxOGh3NFdZcGd1U3p1VTRTbXPSAWZBVV95cUxONEd5S3ZNdVFHZVp2NFVyLWhnU3FaQTZnRUpZOV9GZEFvZW5hakRCMnRFMUJkaWhBM3ZtTkoxWDBzS3Q5WkFSNlZoSUlQem1OZm5RT1hxNUV6X081UzFQb1hXWGhjN3c?oc=5",
+    "pub": "2027-01-01T23:30:00+00:00"
+   },
    {
     "h": "[속보] 트럼프 &quot;이란 최고지도자·혁수대 수장 회의 추정 장소 공습&quot;",
     "src": "연합뉴스TV",
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9pN3JZTkdtdXViazY1SW8zNEVOeEMwbHV0ZnNqV2lxVWcyTWtic1V0VkRrTHQ5eFk4SUtDcTBSRC1ROUhLWVVMMm9aUmlzUy1FME5nRUNZUEFTdk8xNkRJZlQ5b3FLWUk?oc=5",
     "pub": "2027-01-02T02:31:00+00:00"
-   },
-   {
-    "h": "[속보] 이란 매체 “최고지도자 하메네이 부상, 부인 사망”",
-    "src": "문화일보",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81MkNaeG96dHhINW1CcnlPYkdUU1F5SzFSZ0Z0VGU5bGVDX1lDLW9mMm5YZEJFRWdkQ21sUzdXUEl3ZEdTby1JN0ZvMDBTeGlw?oc=5",
-    "pub": "2027-01-02T02:20:38+00:00"
    },
    {
     "h": "[속보] 트럼프, 새해 첫날 이란 대규모 공습…중동 긴장 고조",
@@ -27,16 +27,28 @@
     "pub": "2027-01-01T23:39:35+00:00"
    },
    {
-    "h": "트럼프 &quot;이란, 역내 에너지시설 공격시 이란 기반시설 초토화&quot;",
-    "src": "MBC 뉴스",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BZFZIUmFmd3BfSVBscEFsU2RCbnNFd1llQzJLRHB3MGp0a2pxS2Fua2R4RVo0WUVJUDJCakk2Y1I4N3duaWtMYjYyaDZtSHFOMURNS0JId1FpTE02VHhhOU1ocVdyUVZSRnF3ZVIzd2dnTDlyaGfSAXZBVV95cUxPYlUtT0ZlSTQyQWRLMmF0ZXFVcHlUeFF0OVZCUkpQWnFXWlFJMUgwSzIzSlg2SmpzMXNiVW9abUtvWnlfZE9iMFE0MWVJZ1Fxa01yVFZRUmJ0Q1RDZWdTbzUybmdRTDJaUU1qVjVndUZHOUpiRzNn?oc=5",
-    "pub": "2027-01-01T23:23:43+00:00"
+    "h": "[속보] 이란 매체 “최고지도자 하메네이 부상, 부인 사망”",
+    "src": "문화일보",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81MkNaeG96dHhINW1CcnlPYkdUU1F5SzFSZ0Z0VGU5bGVDX1lDLW9mMm5YZEJFRWdkQ21sUzdXUEl3ZEdTby1JN0ZvMDBTeGlw?oc=5",
+    "pub": "2027-01-02T02:20:38+00:00"
+   },
+   {
+    "h": "[속보] 트럼프 “현대전에 전례 없는 공격, 결과 직접 밝힌다”…韓 오후 11시 기자회견",
+    "src": "경기일보",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pWmNxZ0FibnQ3OHpCUTVhX0pZcnZwY0VCMWp2TmxFNkY0MkcwTkhpRDYzWGZubkJvdVFDdFJoM2R6OWlzU1NoUHJZZHYwOTRCUXI5RGdEaUZFUWs?oc=5",
+    "pub": "2027-01-02T02:42:21+00:00"
    },
    {
     "h": "[속보] 美, 현지시간 2일 오전 이란 공격 기자회견 개최",
     "src": "연합뉴스 한민족센터",
     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5FMHplampCLXFNVHpUeFZLM0MyTnd5U0IweXJEd2ZrcjlvVy1JX3oybE9iSTBfM0JCN3g2bjBiWEFreTkwekpsS19oZjNSUUtlNTYyX1F0TlEtc3dFOUI5Wmc3V3gtMUN5MEJ0am93eFBITTQy?oc=5",
     "pub": "2027-01-02T02:07:09+00:00"
+   },
+   {
+    "h": "[속보] 이스라엘군 “이란서 이스라엘 향해 발사된 미사일 식별”",
+    "src": "KBS 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GaXMxUk5IdHhuRS1Nemk0UVFyeGtiN1lJZGFKeE5mMmkxVDAzdDZYaC1mQ3FlR2I5MDFIOER6d2NLV1MwMmp4el9oSkhUWTRyMWhwaEg4WnEyc1E?oc=5",
+    "pub": "2027-01-01T23:31:00+00:00"
    },
    {
     "h": "[속보]“‘진실의 동맹’ 작전 개시”…미·이스라엘 이란 주요 도시 동시 공습",
@@ -49,26 +61,14 @@
     "src": "연합뉴스TV",
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1SQndhNXp6NmxLamkwLTFZSEFTLS1xMTdiRUhCSzFIbjZCdWtfblk3UVUzNnVyUmZhTlRXNDhBOXAzVk9DdFV4TGlobGU1MDAxNGcwS0l6VDd4N0dodEVHQzdYY2ZpSUU?oc=5",
     "pub": "2027-01-02T01:57:00+00:00"
-   },
-   {
-    "h": "[속보] 트럼프 “현대전에 전례 없는 공격, 결과 직접 밝힌다”…韓 오후 11시 기자회견",
-    "src": "경기일보",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pWmNxZ0FibnQ3OHpCUTVhX0pZcnZwY0VCMWp2TmxFNkY0MkcwTkhpRDYzWGZubkJvdVFDdFJoM2R6OWlzU1NoUHJZZHYwOTRCUXI5RGdEaUZFUWs?oc=5",
-    "pub": "2027-01-02T02:42:21+00:00"
-   },
-   {
-    "h": "[속보] 트럼프 &quot;이란 곡괭이산 타격 가능성 매우 크다&quot;",
-    "src": "연합뉴스 한민족센터",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0zRFY3MmtaTXRBZVNKOVhValJUMnZvMjhteFVNamtpeUFvdlhWS2tFdXU2ZF93b0NZZ1ZfcklKTWV3NTVHeWtIUVlCdTk1VHlwMVdxNEFxWk02Q1lhOFVHOVhWb1VHdmZQNVByOGN5S29OWDRz?oc=5",
-    "pub": "2027-01-02T01:55:41+00:00"
    }
   ],
   "종합": [
    {
-    "h": "트럼프 “이란에 현대사 유례없는 공습”…이스라엘, 모즈타바 암살 시도",
+    "h": "이란 “국경 초월하는 전쟁으로 보복”…이스라엘에 미사일 30발",
     "src": "한겨레",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOTR5MWJLeFBfSlNfUjlGXzRfejdyNzVMOE1pQ2tROWcyOE1JN25VU0R4TFJKS0Zkdk10MU9Pd0RXT2Y1WTJ4Um5veWtKVmwwRFZpY09nVXF4a2U0ajc2OEhnSjBHa1dHQ0NWbFAwUVFmYzloYmN2WFFXakNhYjd4TkJn?oc=5",
-    "pub": "2027-01-02T00:06:00+00:00"
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNalJIcUg3YU01NGhNNWNrLWVvMEpoQ3hESDVtSTVCZnZFeVM2NUxjVWZYNXNCUk1kWVJvWGdUVkgwZHdETFFIakRxSU1hRGxycXl1Qks1QWdWdjZELXhqd0VQLUdHMjUtZk4wWGNjNG1ER29zU3U5QWJKbnpIalduWjFB?oc=5",
+    "pub": "2027-01-02T02:56:00+00:00"
    },
    {
     "h": "[단독]계절노동자 인신매매 묵인해왔나···“한국 가려면 땅문서 맡겨야”",
@@ -77,16 +77,10 @@
     "pub": "2027-01-01T21:00:00+00:00"
    },
    {
-    "h": "민주당 의회 출범 이틀 앞…트럼프는 왜 협상 대신 공습 택했나",
-    "src": "한겨레",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tZW1jelZfcDVKY3ZVQ05IWlZMbDk5VHBYeWhpU0VlSTBPaERXWmFlU2lLaUxndXg4NzV0V085M2s0cHlGQmtOMFNJa1d5RXZLZ3NVaWw0UXhhbm9YNjFuNzFtYjFiNW1RZkZzNWpxaw?oc=5",
-    "pub": "2027-01-02T02:05:00+00:00"
-   },
-   {
-    "h": "중부 한파특보·호남 대설특보…서해안 최대 10cm",
+    "h": "강한 추위·호남 대설 특보 [12시특보 날씨]",
     "src": "KBS 뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wVkRYc3A5TE5jWXM4UWx0XzJWdU9kUGNFMkowWUt5ZzRXbDhqLVVFV0FESDU1b2twRnBTZHMxN3NZY0RUMEFhZjRCT0RFRS1sUGdjbi1qVUQ1RkE?oc=5",
-    "pub": "2027-01-02T00:46:00+00:00"
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RaGNXLXBGcFFOc29SeEcwX01RTUphRlh4NkJjQ3dJVmJZZEczUktwUUd2S0h5OXNSaWQya1d2azZhRjNCWmJJZnhQLWtNTlBhd242QTFKUE5DU0U?oc=5",
+    "pub": "2027-01-02T03:08:00+00:00"
    },
    {
     "h": "이 대통령 신년사에 ‘양극화’ 9번…집권 3년 차, 국정 동력 회복할까",
@@ -98,7 +92,13 @@
     "h": "쿠바 “공중드론 30대, 숯불난로 4000개”…미 공습 생산시설 공개",
     "src": "한겨레",
     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hY1N1eGh0WnlKdXBxWkFGWUVfNHhCUUtzaEw5UWRpUzlNWFRudHFkLXN4dTB6T3RfMUdhdmpyNDJYSUdoeUwyNklfeGJhRnFOeGRzSEFvSFloNjFRNXo2UTZKWlNwNjZGQTVPWWVpMA?oc=5",
-    "pub": "2027-01-02T01:32:00+00:00"
+    "pub": "2027-01-02T03:36:00+00:00"
+   },
+   {
+    "h": "국회 소추단 &quot;조희대 측, 가처분 만지작‥파면 가능성만 높일 것&quot;",
+    "src": "MBC 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5WSGROTnpWd0tnUVM4WHQxVnZaN25MODNUR1FxU0ltOFNGXzh5MnFFUkFwSWU1OTBBNmNTT3dMdWc3NkJZMXZackFUOURpbHc5LXlvODZUVU82WW4wd0lqbTF5Ri1VcVJsM2dieVJVLWdxbS1wcktmR1pR0gF6QVVfeXFMTUZCemtEbVZXUmVrVEFwRjdmSmRxelY0YlM4VG5xcUhxX01DZmptcTh1Q0hVclA0Z0tlQllrUXZOWHRMVWNmbmpyRjRLbWRpbENSNFlGVUNUdlZCbGN6b3NzeUVZSGdKdGt0Vmc0M2hzYVhPQWo3dmtLTmc?oc=5",
+    "pub": "2027-01-02T01:52:43+00:00"
    },
    {
     "h": "&#x27;조희대 탄핵 규탄&#x27; 학생운동 키워드…&#x27;자발적·숙의·표결&#x27; 새해에도 이어질까",
@@ -119,10 +119,10 @@
     "pub": "2027-01-01T21:20:04+00:00"
    },
    {
-    "h": "한준호 학력에 ’서울대 철학과’…행안부 “수정 중 노출“",
+    "h": "렌터카 타고 음주운전하다 버스 들이받아…동승자 숨지게 한 20대 입건",
     "src": "연합뉴스TV",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PNDhkV2dqUXJSbnhESXJwbnhZRUV2YjRTYnpodWpyMmxfYVFBR29mVERkRkZvei1kcFh6X1RCMjk2VENJbi0xdzd6enJLZFczbzlBRWVvM1IyRlhLM3MtZ2xKYklNZ1E?oc=5",
-    "pub": "2027-01-01T08:39:00+00:00"
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvTkMyNU84NzJ4a05idnZiWGtaN19wNTVQaDdUSDdUZEJlcHNMam15eEpEc2g3U2NiQXY3b3lxSmoxNTBfdUk5WGpvdWNxSFZKbTI2WUpKcHNaVVNwVmxPTkVCc3RhdEk?oc=5",
+    "pub": "2027-01-02T00:55:00+00:00"
    }
   ],
   "경제": [
@@ -133,10 +133,10 @@
     "pub": "2026-12-31T08:14:09+00:00"
    },
    {
-    "h": "“공급 부족해도 집값 떨어진다” 2027년 부동산 전망 [경제한방]",
-    "src": "KBS 뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ndnBqRFRCaFRpSkxyLWpKbWdMbkZ3M0VFS3FGbS05MkEya1V1VVoxNHBhTDZSWVpZNEwtNUtxTC1CSE10X2RnYmVTaTE5bFlPTmdfYWRfRmxHQlE?oc=5",
-    "pub": "2027-01-02T00:53:47+00:00"
+    "h": "이기형 김포시장 “2027년 김포 대도약 원년”…교통·경제·복지 혁신 추진",
+    "src": "기호일보",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBJU292QW4zRlNnRnFtM3ZFVzNyMWtZb2o1TFNaNVBUUldGMnR0dnRHWS1mWF9pLWxGaXpkVVJPSEg4NWY0R1FMVDhlYmpJUmQtT2w2WDZ4Z3FZeG9PQmIxUFRyTXlZdUpsb1Q4blU0RQ?oc=5",
+    "pub": "2027-01-02T03:47:00+00:00"
    },
    {
     "h": "네이버에 &#x27;결혼&#x27; 막고 &#x27;연애&#x27; 권한 공정위…어느 교수의 경제학적 반론",
@@ -145,16 +145,28 @@
     "pub": "2027-01-02T01:53:33+00:00"
    },
    {
-    "h": "최현덕 남양주시장 “2027년, ‘AI 경제 대전환 원년’…시민이 주인인 자족도시 완성”",
-    "src": "경기일보",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PYWNGOHJ5WDl3dEUyaUowOXozWmlfM0FSUExjWDRxSWlGT1pEMWdNSGZmMFFaNm1HbDV3Y3dxX1V4UXhVWTRpdFRiRzBIYm5jM2lXNmtfOVl3cUE?oc=5",
-    "pub": "2027-01-02T02:04:12+00:00"
+    "h": "경제가 끌어올리고 정치가 깎아먹었다…이재명 정부 2026년 성적표 [데이터로 본 정치민심]",
+    "src": "서울경제",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1aUmZHYlR3M01QdVZPSVZrZElJbGZCMFJmY2hTazd3Mk1jY2gwWU5NMzdPOTcyeDRLcF9RV2VLY1B4SW9hUWRtMmdMQnphTjFrUkHSAVNBVV95cUxQZTJrNzY1LS1ncURPazBXQ2hpMm1kV29DZ2Z0N2R6ZHVVY2RLUDdLN1BoZ21GNWVSemtmc0dCVk1VZ2o3d1RhSDJzVW5IVF9SdXBHOA?oc=5",
+    "pub": "2027-01-02T01:00:05+00:00"
    },
    {
     "h": "그래도 삼성전자…어떡하나 현대차",
     "src": "매일경제",
     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE05Y3dhU1RMcmxOT0NxaERTYWhzQjdQa3dELUFsT0ZGZ0pNa29pLXJmR3lvb1NHaXlKQ3JYWV9CbkxFNXJ3Wm1yeXo5eUdPa1M2bmhIdQ?oc=5",
     "pub": "2026-12-31T06:09:29+00:00"
+   },
+   {
+    "h": "“공급 부족해도 집값 떨어진다” 2027년 부동산 전망 [경제한방]",
+    "src": "KBS 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlZklJbHNNTkFDQThHYV83d3EtNFYwcl9YdDJyUEZLSXNJdHJMNUkyLWhNdFhyM04zbi1xSWg4Y2d3WGxRcjZoLXZMdDRpWGNnSTlEM1VOMDFIYV9abFpvTFR2b1VlZw?oc=5",
+    "pub": "2027-01-02T00:00:10+00:00"
+   },
+   {
+    "h": "[속보]문재인, 김민석에 “경제 성과 당내 분란으로 묻혀 안타깝다”",
+    "src": "문화일보",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xeWJQU1RmTFczelBNd0QybkYtVU96X25FZ3BCdFJielNtcXZFcllmVGhqdjBFeEluXzBsVzFxWEN2amJzRTlmLXpTWUtxaGZw?oc=5",
+    "pub": "2027-01-01T08:00:07+00:00"
    },
    {
     "h": "[신간] 일상의 언어로 쓴 경제 에세이…&#x27;경제가 이렇게 쉬웠어요?&#x27;",
@@ -169,22 +181,10 @@
     "pub": "2027-01-01T14:15:00+00:00"
    },
    {
-    "h": "[데스크에서] 점쟁이 노릇하는 ‘관치 경제’",
-    "src": "조선일보",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xYnRWeXZxRkhONm1kU2RNZHBRZmFqYWh2NWU3eUZuX0JIUzh5SGU5YjZ2M2dNODgxQ3pGRjlHQmRoc3dIODRlVG1jUlFNS2h2VGtGc2EyR00xSXVaNk1CNW9nT3ZMaGI4TDNuT1VVYTJ6a1pFWk9ETmo0VzJyX3c?oc=5",
-    "pub": "2027-01-01T14:35:00+00:00"
-   },
-   {
-    "h": "경제 헤드라인(1/1): 한국 수출이 사상 최대를 기록했지만 미국 관세 확대와 메모리 가격 둔화가 새해 부담으로 떠올랐습니다",
-    "src": "네이버 프리미엄콘텐츠",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQzVUZTRMYzc3LTZXUG1oekVpVmEzQ3lPRGs0bHVGUEdWZXM4b180UTBuR0ItNlFFUGRWaXk3eTUxZFJ1R0hzUnkzZkNfaU5lM1FFbll4UG41TFNSYzNGUUJ6UHBJeFVwYzVTWFRVRzc0RlZMbmJIR0lJcm9UU2otVl9QcGFMSzZSUzdLbEZjVkNocXRCQ2MxWkZqMA?oc=5",
-    "pub": "2027-01-01T12:11:00+00:00"
-   },
-   {
-    "h": "[한인경제 변화] 자영업에서 직장으로…달라지는 한인경제",
-    "src": "미주중앙일보",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vZ2hTM3pXaEFOSnh5N1dxR0VaNHljTUJvaXU2SFR6QnFPcWdYM3RpSXVPeG1PMkJFM2tKOWJGbnVDX1JDbTlJR19ncjh1ZHc3WGNCVUN4UWZtLWtzS0tuV0hB?oc=5",
-    "pub": "2027-01-01T03:30:00+00:00"
+    "h": "최현덕 남양주시장 “2027년, ‘AI 경제 대전환 원년’…시민이 주인인 자족도시 완성”",
+    "src": "경기일보",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PYWNGOHJ5WDl3dEUyaUowOXozWmlfM0FSUExjWDRxSWlGT1pEMWdNSGZmMFFaNm1HbDV3Y3dxX1V4UXhVWTRpdFRiRzBIYm5jM2lXNmtfOVl3cUE?oc=5",
+    "pub": "2027-01-02T02:04:12+00:00"
    }
   ],
   "IT": [
@@ -253,14 +253,20 @@
    {
     "h": "[영상] 2027년 정미년 스포츠 스타들 인사",
     "src": "KBS 뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80NzNiTS1rNnZFTmpmNHoyUWRvS2VKRUR4cXdNaWhuYU9HbXFqMkE4c2FEM1IyakZGUHpIcU5jQUJEcEFYa25yVHhXMW1BOTVKdWZtMTBVOGdJcXc?oc=5",
-    "pub": "2027-01-01T22:04:00+00:00"
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uTEhwOWhZOHJJMUI3WUN4T3FKTVcycTc5THdhQy1uaWdiTTZEVzVvdWU1Q1BweENnYzM1czdvd2ZXeXkzSHd0cUhjdkdTLXNjcFdPS1RpcVNyYzBvQm5zYjhuYnV6dw?oc=5",
+    "pub": "2027-01-01T12:55:00+00:00"
    },
    {
     "h": "제주 복싱 유망주, 데이터로 경기력 높인다",
     "src": "제민일보",
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5DbEZaT05nRUFCY1A2OENxNTRBdU1waTV6VjJTTWdqOFUzZ24xNzNsWGpGOFJDWWp6QmM1Z01TeGtMOHFCLWk2SFJWeDllRlBYSWE3bUxKclVKYm56RkstMS0xQnRDWUk?oc=5",
     "pub": "2027-01-01T06:47:03+00:00"
+   },
+   {
+    "h": "&quot;2027년은 우리의 해&quot;…양띠 스포츠 스타 뜬다",
+    "src": "연합뉴스TV",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnWDc3UFhHcUJJYlhZOGRMd0hnVWpjVnRsV3NYQ3FqVk5wUEo5NnAxNGlLVm03R3NjLTAxYWhTanZqOWxsVVVrelNRc3VFbFBURmdqaThDTFc0N1hZenl6bDM4YjJfYXc?oc=5",
+    "pub": "2027-01-02T01:55:00+00:00"
    },
    {
     "h": "스포츠·공연 복합형 돔구장 건립 후보지, 부산·인천 선정",
@@ -281,12 +287,6 @@
     "pub": "2027-01-01T15:43:00+00:00"
    },
    {
-    "h": "&quot;2027년은 우리의 해&quot;…양띠 스포츠 스타 뜬다",
-    "src": "연합뉴스TV",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnWDc3UFhHcUJJYlhZOGRMd0hnVWpjVnRsV3NYQ3FqVk5wUEo5NnAxNGlLVm03R3NjLTAxYWhTanZqOWxsVVVrelNRc3VFbFBURmdqaThDTFc0N1hZenl6bDM4YjJfYXc?oc=5",
-    "pub": "2027-01-02T01:55:00+00:00"
-   },
-   {
     "h": "최민정의 마지막 질주·손흥민의 다섯 번째 도전…새해 주목할 스포츠 이벤트",
     "src": "아시아경제",
     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtOFdoUlpuV2ppRE9XNmc0WVVPTjRYdTZpV1k4YkstTkhpWmpseW1qUEZwUk9rQWRGMTYwYnI4VlV1c2YxRWtWVGl0bXFjOTlBUW9WbFRFWWRqcXhQcFZreg?oc=5",
@@ -305,10 +305,10 @@
     "pub": "2027-01-01T08:34:21+00:00"
    },
    {
-    "h": "[스포츠 영상] 프로야구 kt 김민혁 4년 최대 20억 원‥FA &#x27;1천억 시대&#x27;",
-    "src": "MBC 뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5xaUp1UXkyS2VYbjh3ODAydUtNUkZmdkc5eVY3ZFV4OWF1NEgzLUx0RGJJbUp5ckIzV1gzYTRkZ0lvaTFUSjd5S2sxMURmZmExSEo5ZjZTb2paV0ItWDRUaDZnQU5XelE3dXhBNE5BWWdUSWpybnhiTnh30gF6QVVfeXFMT0Uwb3dvZVlxWEVERzNubllCLUlVWUJTRzRqbTgtc0x5NnhNZnJsM0R3YWNEM1VOM29uNmVvdGRmVl9ZNzJkT29rdWpRcHNEQmhVZXFKUEU5TUt6R2twR1drUkFIVWFTMk16c3hjN1ZIVHpDeklyTUsxX2c?oc=5",
-    "pub": "2026-12-31T11:44:34+00:00"
+    "h": "[차이나 트렌드] 관광·스포츠 열기부터 장비 산업 발전까지...中 헤이룽장 빙설 경제 활기",
+    "src": "내외뉴스통신",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Yb29yQm10MzlnbkdEcTFRazNhYW1OdHhmY0hsMjJkOHFRMVRzc0NnRVZjSVVMNENFNk9MVmIteEF6NHB0SUpGYk9mejF0a0Y4cWZnSUNzeGt3UUhXREEtSEdmSFJrUnlVODBtVdIBcEFVX3lxTFBmS0FNclllVS0wU3A4UmpDeHlMSkxRMldfcWp2QmczT3ZFRng1ZWZET3M2R3BPdVRMVUFGZ3BxdzNaVzVCVG9lelpFdTZMZ1ZweHoxM1NkTGsyd2NDZXVkWFNSc2hJTllZNzFZbkctenY?oc=5",
+    "pub": "2027-01-02T02:47:16+00:00"
    }
   ],
   "연예": [
@@ -319,16 +319,16 @@
     "pub": "2027-01-02T02:42:00+00:00"
    },
    {
+    "h": "노현정, 약 20년 만 방송 복귀…KBS &#x27;옥탑방의 문제아들&#x27; 출연",
+    "src": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vWUlJNnlWWjBuV2RCR2J4bXQxc1hkT0ktRzVURGtjSzdsbW5jZEpmTkpiQ180NTY0blQwaEV6czRueFI2VUtLNmQwdV9iNFpHY1RGdlZqN1BiMWfSAWBBVV95cUxORUFIWk9GV0U0UzlqZHRsTkxWQVV1OTdfdVNIb2NFTjNGV2h3VHh1OFNOZ0tFT3NZNXBROGJCNlV2ZVFVMGxJZVhMWDd2ZTJ1c2o4S25nWVpsemJmNTNoV2E?oc=5",
+    "pub": "2027-01-02T02:41:58+00:00"
+   },
+   {
     "h": "&#x27;솔로지옥3&#x27; 유시은♥이관희, 새해 첫날 결혼 발표 &quot;만난 지 한 달도 안 돼 결심&quot;",
     "src": "Chosunbiz",
     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUzZSd1drVDd2SlF3MkIzX0VHS0dvOUN4d2E4eFo3U3NFUWx4OHlWS0sySHNWZmFLTnJ6YXgtWmZmQi1pVE1aZTRvNDh0bVh5QVB2akFzYUFVelNFZjd6YWVTNU50czZQMGZQcjcyRGdxWHNOdERpZXpUWW85MXFvVEJpT3jSAZgBQVVfeXFMUEdFTjBSSG9qc3JKckM1MUJGbFUzelVhUlBBYXZJcU90SFRJcDZJSGtuT2NtUDZkM1NzVmc2WF9sdlZBMDJLNHdCcXFQZ3ZrU2wwQUpwbHRIRVFjUGl6TVozRE5HVW9lM0xXam1NUzJ2TDhiWVBGZ1NfMGdpektaaW5tZkRNSFRPeG4wYjRlWEVuMzRBLWRQRTg?oc=5",
     "pub": "2027-01-01T23:37:00+00:00"
-   },
-   {
-    "h": "노현정, KBS ‘옥탑방의 문제아들’로 20년 만 방송 복귀",
-    "src": "주간경향",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aazM3VS1lZDhsRmwtekFxeEVVUGZZT21BU3kyaXlSSkFkY3dxZDBtNXRieEVSY2lDeFZ5NWlkN1BvR2lyQlFJTXBRVlBqN1I4UE1yLXBTZHBlTWdoMkE?oc=5",
-    "pub": "2027-01-02T03:02:00+00:00"
    },
    {
     "h": "끝내 미얀마 공연한 비…“피 묻은 돈, 기부라도” 유엔 특별보고관 비판",
@@ -337,22 +337,16 @@
     "pub": "2027-01-02T00:14:00+00:00"
    },
    {
+    "h": "&#x27;문무&#x27; 굳은 이현욱, 웃는 정웅인..권력 판도 재편 속 김강우 &#x27;따끔&#x27; 가르침",
+    "src": "미주중앙일보",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9tclh6cXJFOUQ2XzNWQU9YUkxNYndWc21iU1lTNzFhaGlMUk5mTmVpVVUtVF9Cb0tFLS1JQVZ6T1o2Vk5FeEdYVDJzVWlGZ0pJMGg0SU1hUXJMNkpCNEdmZEl3?oc=5",
+    "pub": "2027-01-02T00:18:00+00:00"
+   },
+   {
     "h": "[AI박스오피스] &#x27;어벤져스: 둠스데이&#x27; &#x27;듄3&#x27; 흥행 지속…새해에도 특수관 열풍",
     "src": "뉴스핌",
     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZSjhmQVIxcWRQbTlkSXhkcjZxTlpkblJvOTVUVDRTQ2JFUzJxck5CNXRocndNRHZTVU52NFdIakFwRTBmVzBDYnZQSGd6akE4WHUzdmEtaXBGdk9C?oc=5",
     "pub": "2027-01-01T22:00:00+00:00"
-   },
-   {
-    "h": "&#x27;문무&#x27; 이현욱, 김강우 훈계와 마주하다...결연한 의지",
-    "src": "머니투데이",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE13M3VieE1ZS1FFMzBZRmlDejBxT2tsOVVWRlB0cVQtYnJudzgtOU1lcjZ0R3ZDVXFtdk5xd1lmYTlZRk4tT1pFTlc3amQzTXRTbWR3alZrcjNoR2ZPSDBUdF9YZ2VMZ2tXLVp2eGdyMTRZa03SAXhBVV95cUxNcEtPTk5SaGZlYTF0aEo3bDE4OXZ0dlYxN1pxc2xscmhyLTR0NHJTT1FwMWVEbEtHTjFFR0o1X3YyUUd1UmtnNWM0WUFuekZYRFNtZ0J4THhoaDZFMlQ3N1YyTUhqTVJyX1Bpb1Y1U2NZWEw3Q056MHQ?oc=5",
-    "pub": "2027-01-01T23:43:55+00:00"
-   },
-   {
-    "h": "&#x27;남창희♥&#x27; 한강 아이유, 아들맘 된다..&quot;1월 13일 출산&quot; 유재석도 축하 [핫피플]",
-    "src": "Chosunbiz",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbHpNaVpaM1hTMnBhWEhBNFRwX0pBQTJLWWVRaExEdkIxRXppQmMxX0dBMGJudE5PaDhYM2tjdWVLVURqVHNPLUZGdUlfbkVIV0VCZzBrSUdLYWFfNEZWMlFoMEloeXp5QWRoc2l1MExlUHdXVy1OdDVPSXJTN29XdVFxQTRCZ0UtcDZ1SDEwZ19NamPSAacBQVVfeXFMUGNfRTJScnV6T0lyd1puR3BFNDU5cjJVT1pYTHBkNVNHX0t2eWlEN2NuN25RRWxxb3UzcF9rMHRqWnFwQVRCMEhfTUhOUnYzWUxxdV8xZV82YUpnQ3k2WjJRQWZiTXpKQnFRc3I4dUM4RGRFMjJpbTZDMGp2S0dwbnVwa05GdU94TENncEdmVWNnSWZNNHU1Q1hPdndZMC1XMlNBZDl0TEE?oc=5",
-    "pub": "2027-01-01T00:54:00+00:00"
    },
    {
     "h": "&#x27;엄마가 미쳤어요&#x27; 70회, 전진희(강경헌)의 뻔뻔한 누명 씌우기",
@@ -361,16 +355,22 @@
     "pub": "2027-01-01T10:15:00+00:00"
    },
    {
-    "h": "혜은이, 80억대 빚 아니었다…“현찰만 300억 원이야”",
-    "src": "스포츠동아",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBrOHhJdDljUE5PUEVVcUxFT2ktd1hXX3d0ejF6YllDSUEwWENrcjdpV1dFWFdoNzJYRmRhdmpqOExKc0UzQUpISlhUYWwzUVE2TDR1cmdYVEI5eG1OM3U2VUhVQnREd0tWN1FnN2Vn?oc=5",
-    "pub": "2027-01-01T23:34:13+00:00"
+    "h": "2027년 새해 인사말 센스 있는 상황별 문구 70가지",
+    "src": "위키트리",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kVTBiU0pVZHJxMmQ5UnA2NzduU01IUXRBZDFKazFjdGlLdkdtX0Zob1Y2Q0UxWHhZTy1DT1cwVDJYZllBWXpQTzlSd3JYTTg0eV9nQ3hR?oc=5",
+    "pub": "2026-12-31T19:00:00+00:00"
    },
    {
-    "h": "남궁민, 지상파 3사 연기대상 석권…고두심 이후 26년 만에 해냈다",
-    "src": "한겨레",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5CT0lhY01HOWtkb1h6ZHpNSThnM1IzZVdfQmp3cDk4aUFoRDNHcHRGc29mY0dwZFg5THpjaEdveThIYVNZNV9KNHFCcDRRYlBfNkY5bU5RMDdIZmhEZW5rdkliU0lTUmpuRk9IbFRvVngwZw?oc=5",
-    "pub": "2027-01-02T00:17:00+00:00"
+    "h": "임윤찬, 올해 세계 3대 오케스트라와 협연...베를린필·빈필 등",
+    "src": "YTN",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NTlcwSzIxZUlsOW93bUJUYmhaTWliU0ZJbzVrQXZ5RWo3eG4tSDlzVkJkbUx4c0pPZ25QaDRJWjdhYkdMR1d0LUE3YURtcVpfWVM2Um54M2w4WnVmRlE?oc=5",
+    "pub": "2027-01-02T02:33:00+00:00"
+   },
+   {
+    "h": "12년째 변함없는 이정재·임세령…새해 함께 맞은 ‘황금 인맥’ 보니",
+    "src": "주간조선",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12T19tbHZWRnNFekNMcUxuQXFXcTFZZVRjYkptb0w3UGRzUEo5QWFrSGFXVmF6NjlEYXRXNUJha3p3RE42bzBTMlNYWXFaYTNxMGt3TVVSLUlERmZYdHJTWmgyYkNzOHpuOUQ0?oc=5",
+    "pub": "2027-01-02T00:54:28+00:00"
    }
   ]
  }
